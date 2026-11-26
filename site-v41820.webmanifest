@@ -1,0 +1,24 @@
+{
+  "name": "FOR-e 寢具訂購",
+  "short_name": "FOR-e 寢具",
+  "description": "FOR-e 寢具訂購管理系統",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#241f1a",
+  "theme_color": "#8b5e3c",
+  "icons": [
+    {
+      "src": "/pwa-icon-v41820-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-icon-v41820-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
