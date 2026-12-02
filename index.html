@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOR-e寢具訂購 V4.18.22</title>
+  <title>FOR-e寢具訂購 V4.18.23</title>
   <meta name="theme-color" content="#c49767" />
   <link rel="icon" href="/favicon-v41820.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-v41820-32x32.png" />
@@ -516,10 +516,112 @@ body.bedding-light .link-btn{color:#8e5935}
 @media(max-width:1050px){.records-grid{border:0;background:none;border-radius:0;display:grid;gap:9px}.records-grid-head{display:none}.records-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;border:1px solid #e3d9cf;border-radius:10px;background:#fff!important;padding:3px 5px}.records-row>div{padding:9px 10px}.records-row>div+div{border-left:none}.records-row>div[data-label]::before{content:attr(data-label);display:block;font-size:11px;color:#8b7868;margin-bottom:4px;font-weight:650}.records-row .record-items{grid-column:1/-1;border-top:1px solid #eee4da}.records-row .record-view-btn{align-self:end}.records-row .record-view-btn button{max-width:150px}.records-export{margin-left:0}}
 @media(max-width:600px){.records-filters{gap:9px}.records-search-wrap{max-width:none;flex-basis:100%}.records-filter-group>label select{min-width:85px}.records-filter-group{gap:6px}.records-export{width:100%;justify-content:flex-start}.detail-info-columns{grid-template-columns:1fr}.detail-summary-hero{align-items:flex-start;flex-direction:column;gap:10px;padding:12px}.detail-summary-hero .detail-total{text-align:left}.detail-info-row{grid-template-columns:96px minmax(0,1fr);gap:7px}.bedding-record-detail-modal .modal-body{padding:10px}.bedding-record-detail-modal .modal-head .detail-head-status{margin-left:0}.bedding-record-detail-modal #cancelModalBtn{margin-right:0}.records-row .record-employer{font-size:14px}}
 
+/* V4.18.23 unified warm light workspace and compact active order management */
+html{background:#f6f3ee}
+body.bedding-light{background:#f6f3ee;color:#49372e;color-scheme:light}
+body.bedding-light .app,body.bedding-light .main,body.bedding-light .content{background:transparent}
+body.bedding-light .stat,body.bedding-light .accounting-overview .big-stat{background:#fff;border-color:#e3d9cf;box-shadow:var(--shadow)}
+body.bedding-light .stat .num,body.bedding-light .accounting-overview .big-stat b{color:#8e5935}
+body.bedding-light .accounting-overview .big-stat span{color:#807166}
+body.bedding-light .person-name{color:#49372e!important}
+body.bedding-light .order-row-summary,body.bedding-light .batch-account-meta{color:#786556}
+body.bedding-light .batch-account-meta b,body.bedding-light .accounting-amount,body.bedding-light .record-total{color:#8e5935}
+body.bedding-light .kind-badge{background:#f7ecdd;border-color:#e4d2bc;color:#8a5d38}
+body.bedding-light .accounting-zone{border-color:#e3d9cf;background:#fff}
+body.bedding-light .accounting-zone.pending{background:#fcf4e8;border-color:#e0c8a6}
+body.bedding-light .accounting-zone.completed{background:#edf1f5;border-color:#b9c8d4}
+body.bedding-light .accounting-zone-head{border-color:#ded8d0}
+body.bedding-light .accounting-zone.pending .accounting-zone-head h2{color:#8e592a}
+body.bedding-light .accounting-zone.completed .accounting-zone-head h2{color:#496478}
+body.bedding-light .accounting-zone-count{background:#fff;color:#715b4b;border:1px solid #dfd6ce}
+body.bedding-light .account-batch.batch-pending{background:#fff;border-color:#e3c6a1;box-shadow:none}
+body.bedding-light .account-batch.batch-completed{background:#fff;border-color:#bccbd6;box-shadow:none}
+body.bedding-light .account-batch[open] summary{background:#faf7f3}
+body.bedding-light .accounting-status-badge.pending{background:#fff0d9;color:#8c602e;border-color:#e1c49a}
+body.bedding-light .accounting-status-badge.completed{background:#e8eff5;color:#486779;border-color:#bbcbd8}
+body.bedding-light .batch-hero{background:#f7eee2;border-color:#e0c4a8;color:#8e5935;box-shadow:none}
+body.bedding-light .batch-hero span{color:#87674f}
+body.bedding-light .pill.ok,body.bedding-light .summary-chip.ok{background:#e8eff5;color:#496779;border-color:#bbcbd8}
+body.bedding-light .summary-chip.warn{background:#fff3db;color:#98652b;border-color:#e5cca6}
+body.bedding-light .summary-chip.bad{background:#fff0eb;color:#a45748;border-color:#e7c4bb}
+body.bedding-light .summary-chip.stock{background:#eeebe6;color:#78614e;border-color:#d9cdbf}
+body.bedding-light .summary-chip.add-stock{background:#fff3de;color:#92632d;border-color:#e9d1a8}
+body.bedding-light .matrix-cell .return-line{color:#a55749}
+body.bedding-light .matrix-cell .stock-line,body.bedding-light .matrix-cell .remaining-line{color:#795b43}
+body.bedding-light .worker-change-block{background:#fff5ef;border-color:#e7c6bb}
+body.bedding-light .settings-intro{background:#fff;border-color:#e3d9cf}
+body.bedding-light .settings-intro h2,body.bedding-light .settings-heading h2,body.bedding-light .contact-main{color:#49372e}
+body.bedding-light .settings-eyebrow,body.bedding-light .settings-sync-card b{color:#8e5935}
+body.bedding-light .settings-sync-card,body.bedding-light .settings-field,body.bedding-light .backup-panel{background:#faf7f3;border-color:#e3d9cf}
+body.bedding-light .settings-nav a{background:#fff;color:#71543e;border-color:#dfd2c5}
+body.bedding-light .settings-nav a:hover{background:#f6eee5;color:#8e5935}
+body.bedding-light .settings-step{background:#ead9c8;color:#805b3c}
+body.bedding-light .settings-field label,body.bedding-light .backup-panel h3{color:#79543a}
+body.bedding-light .danger-panel{background:#fff1ed;border-color:#e5bfb5}
+body.bedding-light .danger-panel h3{color:#a55749}
+body.bedding-light .worker-card,body.bedding-light .special-bed-section{background:#fffdf9;border-color:#e5d4c3}
+body.bedding-light .worker-card-head h4,body.bedding-light .bulk-worker-panel h4,body.bedding-light .order-entry-table .item-name{color:#594331}
+body.bedding-light .entry-summary,body.bedding-light .order-entry-hint{color:#807166}
+body.bedding-light .entry-summary strong{color:#8e5935}
+body.bedding-light .entry-toolbar .preset-btn{background:#f6e9db;color:#805333;border-color:#e0c5a9}
+body.bedding-light .qty-stepper,body.bedding-light .qty-stepper input,body.bedding-light .qty-stepper button{background:#fff;color:#49372e;border-color:#d9cdc2}
+body.bedding-light .employer-field label{color:#79543a}
+body.bedding-light .order-no-ribbon{background:#faf7f3;border-color:#e3d9cf}
+body.bedding-light .order-no-ribbon span,body.bedding-light .order-no-ribbon b{color:#79543a}
+body.bedding-light .kbd,body.bedding-light .user-chip{background:#f3ebe3;color:#71543e}
+body.bedding-light .user-chip b{color:#49372e}
+body.bedding-light button.return-btn{background:#fff4e7;color:#956032;border-color:#e4c4a3}
+body.bedding-light button.link-btn{border:0;background:transparent;color:#8e5935}
+body.bedding-light .modal-backdrop{background:rgba(54,42,32,.48)}
+body.bedding-light .auth-shell{background:#f6f3ee}
+body.bedding-light .auth-card{background:#fff;border-color:#e3d9cf;color:#49372e}
+body.bedding-light .auth-card h1{color:#49372e}
+body.bedding-light .auth-error{background:#fff0eb;color:#a55749;border-color:#e5bfb5}
+.brand-loading{display:flex;flex-direction:column;align-items:center;text-align:center;gap:11px;color:#79543a;padding:28px}
+.brand-loading-logo{display:block;width:112px;height:112px;object-fit:contain;border-radius:24px;background:#fff;box-shadow:0 6px 20px rgba(96,65,40,.09);padding:7px;animation:brand-breathe 1.9s ease-in-out infinite}
+.brand-loading h1{margin:2px 0 0;font-size:23px;color:#49372e;font-weight:850;letter-spacing:.03em}
+.brand-loading-label{font-size:14px;color:#806b5b;margin:0}
+.brand-loading-dots{display:flex;gap:7px;margin-top:3px}
+.brand-loading-dots span{width:7px;height:7px;border-radius:50%;background:#ba8b63;animation:brand-dot 1.25s ease-in-out infinite}
+.brand-loading-dots span:nth-child(2){animation-delay:.16s}.brand-loading-dots span:nth-child(3){animation-delay:.32s}
+@keyframes brand-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes brand-dot{0%,80%,100%{opacity:.35;transform:scale(.85)}40%{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.brand-loading-logo,.brand-loading-dots span{animation:none}}
+.order-management-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.order-management-top .order-search{min-width:185px;max-width:420px;flex:1;font-size:14px}
+.order-management-top select{width:auto;min-width:120px;font-size:14px}
+.order-management-top button{min-height:36px}
+.order-management-status{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:11px}
+.order-management-status .bedding-status-tabs{margin:0}
+.order-management-count{color:#756354;font-size:13px}.order-management-count b{color:#49372e;font-size:15px}
+.order-batch-bar{display:flex;align-items:center;gap:13px 18px;flex-wrap:wrap;background:#f3ece3;border:1px solid #e3d5c6;border-radius:11px;padding:11px 12px;margin-bottom:12px}
+.order-batch-selection,.order-batch-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.order-batch-selection{padding-right:13px;border-right:1px solid #dfd1c3}.order-batch-selection .checkline{background:#fff;padding:6px 8px}
+.order-batch-selection .checkline input,.active-orders-grid input.orderCheck{width:16px;height:16px;min-height:0;accent-color:#ab744d;flex:none}
+.order-batch-selection .selected-count{font-weight:800;font-size:13px;color:#79543a;white-space:nowrap}
+.order-batch-group label{font-size:13px;margin:0;color:#71543e;white-space:nowrap}
+.order-batch-group input{width:142px;min-height:34px;font-size:13px}
+.order-batch-group button{min-height:34px;font-size:13px}
+.order-batch-group button:disabled{background:#e5ded6!important;border-color:#d7cec5!important;color:#8e8073!important;opacity:1}
+.active-orders-grid{--reccols:38px minmax(154px,1.28fr) minmax(125px,.85fr) minmax(135px,.9fr) minmax(185px,2fr) minmax(104px,.65fr) minmax(272px,1.45fr)}
+.active-orders-grid .records-grid-head>div,.active-orders-grid .records-row>div{padding:9px 10px}
+.active-orders-grid .order-select-cell{text-align:center}
+.active-orders-grid .order-select-cell input{display:inline-block;margin:0;vertical-align:middle}
+.active-orders-grid .order-action-stack{display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.active-orders-grid .order-action-row{display:flex;gap:5px;flex-wrap:wrap}
+.active-orders-grid .order-action-row button{font-size:12px;line-height:1.3;padding:6px 7px;min-height:31px}
+.active-orders-grid .records-row:has(.orderCheck:checked){background:#fff7e9}
+.active-orders-grid .record-action-cell{align-self:center}
+.record-nationality{font-size:12px;color:#807166;margin-top:4px;line-height:1.45}.record-nationality b{font-weight:650;color:#6e5847}
+.active-orders-grid .record-item-chips .muted{color:#a16a39;font-weight:750}
+@media(max-width:1230px){.active-orders-grid{--reccols:38px minmax(132px,1.16fr) minmax(106px,.85fr) minmax(116px,.9fr) minmax(145px,1.75fr) minmax(98px,.65fr) minmax(228px,1.45fr)}.active-orders-grid .records-grid-head>div,.active-orders-grid .records-row>div{padding:8px 7px}.active-orders-grid .order-action-row button{font-size:11px;padding:5px 6px}}
+@media(max-width:1050px){.active-orders-grid .records-row{grid-template-columns:32px minmax(0,1fr) minmax(0,1fr)}.active-orders-grid .record-dates{grid-column:2/3}.active-orders-grid .record-items{grid-column:1/-1}.active-orders-grid .record-action-cell{grid-column:1/-1;border-top:1px solid #eee4da;padding-top:9px}.active-orders-grid .prominent-amount{grid-column:3/4;grid-row:2}.active-orders-grid .order-select-cell{grid-row:1/3}.active-orders-grid .order-action-stack{flex-direction:row;flex-wrap:wrap}.order-batch-selection{border:0;padding:0}}
+@media(max-width:600px){.order-management-top .order-search{flex:1 1 100%;max-width:none}.order-management-top select{min-width:100px;flex:1}.order-batch-bar{gap:9px;padding:9px}.order-batch-group{width:100%;gap:6px}.order-batch-group input{flex:1;max-width:155px}.order-batch-group button{white-space:normal;line-height:1.25;flex:1}.active-orders-grid .records-row{grid-template-columns:25px minmax(0,1fr) minmax(0,1fr)}.active-orders-grid .records-row>div{padding:8px 6px}.active-orders-grid .order-action-row button{font-size:12px}.order-management-status .bedding-status-tabs{gap:5px}}
+
   </style>
 </head>
-<body>
-  <div id="app"></div>
+<body class="bedding-light">
+  <div id="app"><div class="auth-shell"><section class="brand-loading" role="status" aria-live="polite"><img class="brand-loading-logo" src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購 LOGO"><h1>FOR-e 寢具訂購</h1><div class="brand-loading-dots" aria-hidden="true"><span></span><span></span><span></span></div><p class="brand-loading-label">正在載入共用資料，請稍候…</p></section></div></div>
   <div id="modalRoot"></div>
   <div id="toast" class="toast"></div>
 <script type="module">
@@ -683,6 +785,7 @@ function applyEmployerPaymentRule(modal){
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
 const accountingStatusOptions = ['待對帳','對帳完成','帳務錯誤'];
 const versionNotes = [
+  {version:'V4.18.23', date:'2026/12/02', title:'統一淺色介面與緊湊訂購管理', items:['訂購管理改為緊湊對齊的列表及雙排六個原操作按鈕','批次收貨、請款分區並顯示已選數量，未勾選不可執行','國籍移至工人資訊，入境日與訂購日獨立','所有分頁統一暖白奶茶色，載入頁顯示原有可愛 LOGO']},
   {version:'V4.18.22', date:'2026/12/02', title:'訂購紀錄緊湊清單及訂單明細改版', items:['依訂購年份、月份篩選，支援雇主與入境日雙向排序','顯示目前和全部筆數，可清除搜尋或重設篩選','每筆訂單顯示品項及有效數量，退貨／加買有異動才顯示，可展開個別明細','訂單明細採摘要及雙欄資訊，原有操作及資料同步防護不變']},
   {version:'V4.18.21', date:'2026/12/02', title:'淺色訂購介面與批次工人訂購改版', items:['寢具訂購與訂購紀錄改為暖白卡片式介面','新增訂購單加入段落導覽及即時訂購摘要','工人寢具可批次套用，清單直接顯示實際品項與數量','個別調整及完整品項矩陣皆使用簡約數字輸入，保留原訂單儲存結構']},
   {version:'V4.18.20', date:'2026/11/26', title:'系統 Logo 更新', items:['頁首 Logo 更新為寢具專用圖示','同步更新瀏覽器頁籤圖示與手機捷徑圖示','採用新檔名避免瀏覽器快取持續顯示舊 Logo']},
@@ -971,7 +1074,7 @@ function parseCompanyInvoiceSettings(text){
 
 const defaultState = () => ({
   currentPage:'orders',
-  filters:{orders:'', records:'', recordsYear:'', recordsMonth:'', recordsSort:'order-desc', accounting:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
+  filters:{orders:'', ordersSort:'order-desc', records:'', recordsYear:'', recordsMonth:'', recordsSort:'order-desc', accounting:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
   settings:{
     departments:['一部','二部'],
     staff:['貝貝','阿金','明明'],
@@ -1692,7 +1795,7 @@ function bindStableSearchInput(inputId, filterKey, renderFn, root, persistFn=sav
 
 function pageAllowed(){ return true; }
 function render(){
-  document.body.classList.toggle('bedding-light', ['orders','records'].includes(state.currentPage));
+  document.body.classList.add('bedding-light');
   const visiblePages = pages;
   if(!visiblePages.some(p=>p.id===state.currentPage)) state.currentPage=visiblePages[0]?.id || 'orders';
   const page = visiblePages.find(p=>p.id===state.currentPage) || visiblePages[0];
@@ -1700,7 +1803,7 @@ function render(){
     <div class="app">
       <header class="app-header">
         <div class="brandbar">
-          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.22 Supabase 公開共用版</small></div></div>
+          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.23 Supabase 公開共用版</small></div></div>
           <div class="rolebar">
             <span class="sync-dot" id="syncDot"></span><span class="sync-label" id="syncLabel">已同步</span>
             <span class="version-badge">免登入｜全部功能</span>
@@ -1732,33 +1835,80 @@ function renderPage(){
 }
 
 function filteredOrders(){
-  const q = (state.filters.orders || '').trim().toLowerCase();
-  const status = state.filters.status || '全部';
-  return state.orders.filter(o=>{
-    if(o.accountingBatch) return false;
-    const hit = !q || [o.orderNo,o.employer,o.worker,o.nationality,o.dept,o.staff,o.companyTitle,o.deliveryPlace,itemSummary(o),entryDateDisplay(o),displayStatus(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
-    const st = status==='全部' || o.status===status || o.accountingStatus===status;
-    return hit && st;
-  }).sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||'')) || String(b.orderNo||'').localeCompare(String(a.orderNo||'')));
+  const status=state.filters.status||'全部';
+  const eligible=state.orders.filter(o=>!o.accountingBatch&&(status==='全部'||o.status===status||o.accountingStatus===status));
+  return filterRecordOrders(eligible,{records:state.filters.orders,recordsSort:state.filters.ordersSort||'order-desc'});
 }
-function beddingOrderCardHTML(o,records=false){
-  const special=isSpecialOnlyOrder(o), names=orderWorkers(o);
-  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:`<div class="bedding-order-people">${esc(names.join('、')||o.worker||'-')}</div>`;
-  return `<article class="bedding-order-card"><div class="bedding-order-head"><div><div class="bedding-order-heading">${records?'':`<input type="checkbox" class="orderCheck" value="${esc(o.id)}" aria-label="選取 ${esc(o.orderNo)}">`}<b>${esc(o.orderNo||'-')}</b><strong>${esc(o.employer||'-')}</strong>${statusPills(o)}</div>${people}</div><div class="prominent-amount">${orderAmountBreakdownHTML(o)}</div></div><div class="bedding-order-meta"><div><label>部門／承辦</label><b>${esc(o.dept||'-')}</b>　${esc(o.overseasStaff||o.staff||'-')}</div><div><label>入境日／國籍</label>${(o.isStockOrder||special)?'不適用':`${esc(entryDateDisplay(o)||'-')}　${esc(nationalityDisplay(o)||'-')}`}</div><div><label>訂購日</label>${orderRowDateSummary(o)}</div><div><label>${records?'訂購／異動品項':'購買品項'}</label><div class="compact-items">${purchaseItemsHTML(o)}</div>${records?`<div class="mini-note" style="margin-top:4px">退貨狀況：${returnSummary(o)}</div>`:''}</div></div><div class="bedding-order-actions">${records?`<button data-record-act="view" data-id="${esc(o.id)}">查看完整紀錄</button>`:`<button data-act="view" data-id="${esc(o.id)}">查看</button><button data-act="edit" data-id="${esc(o.id)}" ${can('orderWrite')?'':'disabled'}>修改</button><button data-act="image" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${downloadOrderButtonLabel(o)}</button><button class="primary" data-act="printBundle" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${combinedPrintButtonLabel(o)}</button><button class="line-action" data-act="line" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>LINE</button><button class="accounting-action" data-act="requestAccounting" data-id="${esc(o.id)}" ${can('requestPayment')?'':'disabled'}>請款／轉對帳</button>`}</div></article>`;
+function orderPeopleHTML(o,includeNationality=true){
+  const names=orderWorkers(o), special=isSpecialOnlyOrder(o), noEntry=o.isStockOrder||special;
+  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:esc(names[0]||o.worker||'-');
+  return `<div class="record-worker-name">${people}</div>${includeNationality&&!noEntry?`<div class="record-nationality">國籍：<b>${esc(nationalityDisplay(o)||'未填寫')}</b></div>`:''}<div class="record-staff">${esc(o.dept||'-')}／${esc(o.overseasStaff||o.staff||'-')}</div>`;
+}
+function orderDatesHTML(o){
+  return `<div><span class="record-date-label">入境</span><span>${(o.isStockOrder||isSpecialOnlyOrder(o))?'不適用':esc(entryDateDisplay(o)||'-')}</span></div><div><span class="record-date-label">訂購</span><span>${esc(dateSlash(o.orderDate)||'-')}</span></div>`;
+}
+function activeOrderRowHTML(o){
+  const id=esc(o.id);
+  return `<article class="records-row">
+    <div class="order-select-cell"><input type="checkbox" class="orderCheck" value="${id}" aria-label="選取 ${esc(o.orderNo)}"></div>
+    <div data-label="訂單／雇主"><strong class="record-employer">${esc(o.employer||'-')}</strong><span class="record-no">${esc(o.orderNo||'-')}</span>${statusPills(o)}</div>
+    <div data-label="工人／國籍／部門承辦">${orderPeopleHTML(o)}</div>
+    <div class="record-dates" data-label="入境／訂購日">${orderDatesHTML(o)}</div>
+    <div class="record-items" data-label="購買品項">${recordItemListHTML(o)}</div>
+    <div class="prominent-amount" data-label="訂單金額">${orderAmountBreakdownHTML(o)}</div>
+    <div class="record-action-cell" data-label="操作"><div class="order-action-stack"><div class="order-action-row">
+      <button data-act="view" data-id="${id}">查看</button>
+      <button data-act="edit" data-id="${id}" ${can('orderWrite')?'':'disabled'}>修改</button>
+      <button data-act="image" data-id="${id}" ${can('orderPrint')?'':'disabled'}>${downloadOrderButtonLabel(o)}</button>
+      </div><div class="order-action-row">
+      <button class="primary" data-act="printBundle" data-id="${id}" ${can('orderPrint')?'':'disabled'}>${combinedPrintButtonLabel(o)}</button>
+      <button class="line-action" data-act="line" data-id="${id}" ${can('orderPrint')?'':'disabled'}>LINE</button>
+      <button class="accounting-action" data-act="requestAccounting" data-id="${id}" ${can('requestPayment')?'':'disabled'}>請款／轉對帳</button>
+      </div></div></div>
+  </article>`;
+}
+function updateOrderSelection(root){
+  const checks=$all('.orderCheck',root), selected=checks.filter(c=>c.checked).length;
+  const all=$('#selectAllOrders',root);
+  if(all){all.checked=checks.length>0&&selected===checks.length;all.indeterminate=selected>0&&selected<checks.length;all.disabled=checks.length===0;}
+  const count=$('#selectedOrderCount',root);if(count)count.textContent=String(selected);
+  const receive=$('#applyReceiveBtn',root);if(receive)receive.disabled=!selected||!can('orderWrite');
+  const accounting=$('#requestAccountingBtn',root);if(accounting)accounting.disabled=!selected||!can('requestPayment');
 }
 function renderOrders(root){
- const orders=filteredOrders();
- const status=state.filters.status||'全部';
- const visibleStatuses=['全部','已下單','已收貨','待請款'];
- root.innerHTML=`<h1 class="bedding-page-heading">訂購管理</h1><div class="toolbar"><div class="toolbar-left"><button class="primary" id="newOrderBtn" ${can('orderWrite')?'':'disabled'}>＋新增訂購</button><input id="orderSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單／雇主／工人／品項" value="${esc(state.filters.orders||'')}"><select id="statusFilter"><option>全部</option>${statusOptions.map(s=>`<option ${status===s?'selected':''}>${s}</option>`).join('')}</select></div><div class="toolbar-right"><input type="date" id="batchReceiveDate" value="${todayInput()}"><button id="applyReceiveBtn" ${can('orderWrite')?'':'disabled'}>選取批次輸入收貨日</button><input type="date" id="batchBillingDate" value="${todayInput()}"><button class="accounting-action" id="requestAccountingBtn" ${can('requestPayment')?'':'disabled'}>選取批次請款／轉會計對帳</button></div></div><div class="bedding-status-tabs">${visibleStatuses.map(s=>`<button class="${status===s?'active':''}" data-order-status="${esc(s)}">${esc(s==='已下單'?'尚未收貨':s)}</button>`).join('')}</div><div class="card plain"><div class="card-title"><h2>訂購資料</h2><span class="version-badge">更新日期 ${esc(versionNotes[0].date)}｜${esc(versionNotes[0].version)}</span></div><div class="bedding-card-tools"><label class="checkline"><input type="checkbox" id="selectAllOrders"><strong>全選清單</strong></label><span class="subtle">${orders.length} 筆｜已轉入會計對帳的資料請至訂購紀錄查看</span></div>${orders.length?`<div class="bedding-card-list">${orders.map(o=>beddingOrderCardHTML(o)).join('')}</div>`:`<div class="empty">目前沒有符合條件的訂購資料。</div>`}</div>`;
- $('#newOrderBtn')?.addEventListener('click',()=>openOrderModal());
- bindStableSearchInput('orderSearch','orders',renderOrders,root);
- $('#statusFilter')?.addEventListener('change',e=>{state.filters.status=e.target.value;save();renderOrders(root);});
- $all('[data-order-status]',root).forEach(b=>b.addEventListener('click',()=>{state.filters.status=b.dataset.orderStatus;save();renderOrders(root);}));
- $('#selectAllOrders')?.addEventListener('change',e=>$all('.orderCheck').forEach(c=>c.checked=e.target.checked));
- $('#applyReceiveBtn')?.addEventListener('click',applyBatchReceiveDate);
- $('#requestAccountingBtn')?.addEventListener('click',requestSelectedAccounting);
- $all('[data-act]',root).forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.id;if(btn.dataset.act==='view')openRecordDetailModal(id);if(btn.dataset.act==='edit')openOrderModal(id);if(btn.dataset.act==='image')downloadOrderImage(id);if(btn.dataset.act==='printBundle')printOrderAndReceipt(id);if(btn.dataset.act==='requestAccounting')requestSingleAccounting(id);if(btn.dataset.act==='line')openLineModal(id);}));
+  const orders=filteredOrders(),f=state.filters,status=f.status||'全部',total=state.orders.filter(o=>!o.accountingBatch).length;
+  const visibleStatuses=['全部','已下單','已收貨','待請款'];
+  const active=Boolean(f.orders||status!=='全部');
+  root.innerHTML=`<h1 class="bedding-page-heading">訂購管理</h1>
+    <div class="order-management-top">
+      <button class="primary" id="newOrderBtn" ${can('orderWrite')?'':'disabled'}>＋新增訂購</button>
+      <input id="orderSearch" class="order-search" type="search" autocomplete="off" spellcheck="false" aria-label="搜尋訂購單／雇主／工人／品項" placeholder="搜尋訂購單／雇主／工人／品項" value="${esc(f.orders||'')}">
+      <button id="clearOrderSearch" ${f.orders?'':'disabled'}>清除搜尋</button>
+      <select id="statusFilter" aria-label="訂單狀態"><option>全部</option>${statusOptions.map(s=>`<option ${status===s?'selected':''}>${esc(s)}</option>`).join('')}</select>
+      <select id="ordersSort" aria-label="排序方式" title="多位工人依最早入境日排序；無入境日置底">${recordSortOptions().map(([v,label])=>`<option value="${esc(v)}" ${(f.ordersSort||'order-desc')===v?'selected':''}>${esc(label)}</option>`).join('')}</select>
+    </div>
+    <div class="order-management-status"><div class="bedding-status-tabs">${visibleStatuses.map(s=>`<button class="${status===s?'active':''}" data-order-status="${esc(s)}">${esc(s==='已下單'?'尚未收貨':s)}</button>`).join('')}</div><div class="order-management-count">顯示 <b>${orders.length}</b> 筆／共 <b>${total}</b> 筆${active?' <button class="small ghost" id="resetOrderFilters">重設篩選</button>':''}</div></div>
+    <div class="order-batch-bar"><div class="order-batch-selection"><label class="checkline"><input type="checkbox" id="selectAllOrders"><strong>全選清單</strong></label><span class="selected-count">已選 <b id="selectedOrderCount">0</b> 筆</span></div>
+      <div class="order-batch-group"><label for="batchReceiveDate">收貨日</label><input type="date" id="batchReceiveDate" value="${todayInput()}"><button id="applyReceiveBtn" disabled>批次收貨</button></div>
+      <div class="order-batch-group"><label for="batchBillingDate">請款日</label><input type="date" id="batchBillingDate" value="${todayInput()}"><button class="accounting-action" id="requestAccountingBtn" disabled>批次請款／轉會計對帳</button></div>
+      <span class="mini-note">已轉入會計對帳請至訂購紀錄查看</span>
+    </div>
+    ${orders.length?`<div class="records-grid active-orders-grid"><div class="records-grid-head" aria-hidden="true"><div>選取</div><div>訂單／雇主</div><div>工人／國籍／部門承辦</div><div>入境／訂購日</div><div>購買品項</div><div>訂單金額</div><div>操作</div></div>${orders.map(activeOrderRowHTML).join('')}</div>`:`<div class="empty">目前沒有符合條件的訂購資料。</div>`}
+    <div class="mini-note" style="margin-top:12px;text-align:right">更新日期 ${esc(versionNotes[0].date)}｜${esc(versionNotes[0].version)}</div>`;
+  $('#newOrderBtn',root)?.addEventListener('click',()=>openOrderModal());
+  bindStableSearchInput('orderSearch','orders',renderOrders,root,saveRecordView);
+  const refresh=()=>{saveRecordView();renderOrders(root);};
+  $('#clearOrderSearch',root)?.addEventListener('click',()=>{f.orders='';refresh();$('#orderSearch',root)?.focus();});
+  $('#resetOrderFilters',root)?.addEventListener('click',()=>{Object.assign(f,{orders:'',status:'全部',ordersSort:'order-desc'});refresh();});
+  $('#statusFilter',root)?.addEventListener('change',e=>{f.status=e.target.value;refresh();});
+  $('#ordersSort',root)?.addEventListener('change',e=>{f.ordersSort=e.target.value;refresh();});
+  $all('[data-order-status]',root).forEach(b=>b.addEventListener('click',()=>{f.status=b.dataset.orderStatus;refresh();}));
+  $('#selectAllOrders',root)?.addEventListener('change',e=>{$all('.orderCheck',root).forEach(c=>c.checked=e.target.checked);updateOrderSelection(root);});
+  $all('.orderCheck',root).forEach(c=>c.addEventListener('change',()=>updateOrderSelection(root)));
+  $('#applyReceiveBtn',root)?.addEventListener('click',applyBatchReceiveDate);
+  $('#requestAccountingBtn',root)?.addEventListener('click',requestSelectedAccounting);
+  $all('[data-act]',root).forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.id;if(btn.dataset.act==='view')openRecordDetailModal(id);if(btn.dataset.act==='edit')openOrderModal(id);if(btn.dataset.act==='image')downloadOrderImage(id);if(btn.dataset.act==='printBundle')printOrderAndReceipt(id);if(btn.dataset.act==='requestAccounting')requestSingleAccounting(id);if(btn.dataset.act==='line')openLineModal(id);}));
+  updateOrderSelection(root);
 }
 function orderRowDateSummary(o){
   return `<span class="nowrap">${esc(dateSlash(o.orderDate)||'-')}</span>`;
@@ -2430,7 +2580,7 @@ function orderFormHTML(o){
         <div class="form-row-wide"><label>送貨地址</label><input id="f_deliveryAddress" value="${esc(deliveryAddress(o)||'')}" placeholder="灃康人力自動帶地址，工廠/宿舍請手動輸入"></div>
       </div>
       <div class="bike-delivery-panel" style="margin-top:14px;border:1px solid rgba(196,151,103,.55);border-radius:14px;padding:12px;background:rgba(196,151,103,.08)">
-        <h4 style="margin:0 0 9px;color:#ffd49b">腳踏車訂購單專用送貨資訊（選填）</h4>
+        <h4 style="margin:0 0 9px;color:#79543a">腳踏車訂購單專用送貨資訊（選填）</h4>
         <div class="mini-note" style="margin-bottom:9px">可另外填寫腳踏車送貨資料；留白時自動沿用上方一般送貨資料。</div>
         <div class="grid">
           <div><label>腳踏車送達日期</label><input type="date" id="f_bicycleDeliveryDate" value="${esc(o.bicycleDeliveryDate||'')}"></div>
@@ -2606,7 +2756,7 @@ function filterRecordOrders(orders,filters){
     if(filters.hideClosed && ['對帳完成','帳務錯誤'].includes(displayStatus(o))) return false;
     if(!q) return true;
     const historyItems=(o.items||[]).filter(positiveLineQty).map(l=>itemLabel(l.code));
-    return [o.orderNo,o.dept,o.staff,o.overseasStaff,o.employer,o.worker,...orderWorkers(o),o.nationality,nationalityDisplay(o),entryDateDisplay(o),dateSlash(o.orderDate),displayStatus(o),itemSummary(o),...historyItems,deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
+    return [o.orderNo,o.dept,o.staff,o.overseasStaff,o.companyTitle,o.deliveryPlace,o.employer,o.worker,...orderWorkers(o),o.nationality,nationalityDisplay(o),entryDateDisplay(o),dateSlash(o.orderDate),displayStatus(o),itemSummary(o),...historyItems,deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
   }).map(o=>({o,orderDate:recordDateKey(o.orderDate),entry:sort.startsWith('entry-')?recordEntrySortKey(o):'',employer:String(o.employer||'').trim()}));
   const dir=sort.endsWith('-desc')?-1:1;
   return rows.sort((a,b)=>{
@@ -2629,12 +2779,10 @@ function recordItemListHTML(o){
   return `<div class="record-item-chips">${chips||`<span class="muted">${returned.length?'無保留品項':'尚未填品項'}</span>`}</div>${groups.filter(([,items])=>items.length).map(([label,items,cls])=>`<div class="record-change-line ${cls}"><b>${label}：</b>${esc(items.join('、'))}</div>`).join('')}${detail}`;
 }
 function recordCompactRowHTML(o){
-  const names=orderWorkers(o), special=isSpecialOnlyOrder(o), noEntry=o.isStockOrder||special;
-  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:esc(names[0]||o.worker||'-');
   return `<article class="records-row">
     <div data-label="訂單／雇主"><strong class="record-employer">${esc(o.employer||'-')}</strong><span class="record-no">${esc(o.orderNo||'-')}</span>${statusPills(o)}</div>
-    <div data-label="工人／部門承辦"><div class="record-worker-name">${people}</div><div class="record-staff">${esc(o.dept||'-')}／${esc(o.overseasStaff||o.staff||'-')}</div></div>
-    <div class="record-dates" data-label="入境／訂購日"><div><span class="record-date-label">入境</span><span>${noEntry?'不適用':`${esc(entryDateDisplay(o)||'-')}　${esc(nationalityDisplay(o)||'')}`}</span></div><div><span class="record-date-label">訂購</span><span>${esc(dateSlash(o.orderDate)||'-')}</span></div></div>
+    <div data-label="工人／國籍／部門承辦">${orderPeopleHTML(o)}</div>
+    <div class="record-dates" data-label="入境／訂購日">${orderDatesHTML(o)}</div>
     <div class="record-items" data-label="購買品項／異動">${recordItemListHTML(o)}</div>
     <div class="prominent-amount" data-label="訂單總額">${orderAmountBreakdownHTML(o)}</div>
     <div class="record-view-btn"><button data-record-act="view" data-id="${esc(o.id)}" aria-label="查看完整紀錄 ${esc(o.orderNo||'')}">查看</button></div>
@@ -2661,7 +2809,7 @@ function renderRecords(root){
       <div class="records-export">${exportDateFilterHTML()}<button id="exportRecordsBtn">匯出詳細 CSV</button></div>
     </div>
     <div class="records-countbar"><div>顯示 <b>${orders.length}</b> 筆／共 <b>${state.orders.length}</b> 筆${active.length?`　<span class="records-active">｜${esc(active.join('　／　'))}</span>`:''}</div>${active.length?'<button class="small ghost" id="resetRecordFilters">重設篩選</button>':''}</div>
-    ${orders.length?`<div class="records-grid"><div class="records-grid-head" aria-hidden="true"><div>訂單／雇主</div><div>工人／部門承辦</div><div>入境／訂購日</div><div>購買品項／異動</div><div>訂單總額</div><div>操作</div></div>${orders.map(recordCompactRowHTML).join('')}</div>`:`<div class="empty">${state.orders.length?'沒有符合篩選條件的訂購紀錄，請清除或重設篩選。':'尚無訂購紀錄。'}</div>`}`;
+    ${orders.length?`<div class="records-grid"><div class="records-grid-head" aria-hidden="true"><div>訂單／雇主</div><div>工人／國籍／部門承辦</div><div>入境／訂購日</div><div>購買品項／異動</div><div>訂單總額</div><div>操作</div></div>${orders.map(recordCompactRowHTML).join('')}</div>`:`<div class="empty">${state.orders.length?'沒有符合篩選條件的訂購紀錄，請清除或重設篩選。':'尚無訂購紀錄。'}</div>`}`;
   bindStableSearchInput('recordsSearch','records',renderRecords,root,saveRecordView);
   const refresh=()=>{saveRecordView();renderRecords(root);};
   $('#clearRecordsSearch',root)?.addEventListener('click',()=>{f.records='';refresh();$('#recordsSearch',root)?.focus();});
@@ -2857,7 +3005,7 @@ function recordDetailOverviewHTML(o){
   const missing=(value,fallback)=>value?{value,missing:false}:{value:fallback,missing:true};
   const rows=(pairs)=>pairs.map(([label,details])=>{const d=typeof details==='object'?details:{value:details,missing:false};return `<div class="detail-info-row"><dt>${esc(label)}</dt><dd ${d.missing?'class="detail-missing"':''}>${esc(d.value||'-')}</dd></div>`;}).join('');
   const orderInfo=[['訂購日',missing(dateSlash(o.orderDate),'未填寫')],['收貨日',missing(dateSlash(o.receivedDate),'尚未收貨')],['請款日',missing(dateSlash(o.billingDate),'尚未請款')],['公司別',missing(o.companyTitle,'未填寫')],['發票開立抬頭',missing(orderInvoiceTitle(o),'未填寫')],['支付對象',missing(paymentTargetLabel(effectivePaymentTarget(o)),'未填寫')]];
-  const deliveryInfo=[['工人',noEntry?'不適用':missing(orderWorkers(o).join('、')||o.worker,'未填寫')],['國籍／入境日',noEntry?'不適用':missing([nationalityDisplay(o),entryDateDisplay(o)].filter(Boolean).join('／'),'未填寫')],['收貨聯絡人',missing(deliveryContact(o),'未填寫')],['送貨地點',missing(o.deliveryPlace,'未填寫')],['送貨地址',missing(deliveryAddress(o),'未填寫')]];
+  const deliveryInfo=[['工人',noEntry?'不適用':missing(orderWorkers(o).join('、')||o.worker,'未填寫')],['國籍',noEntry?'不適用':missing(nationalityDisplay(o),'未填寫')],['入境日',noEntry?'不適用':missing(entryDateDisplay(o),'未填寫')],['收貨聯絡人',missing(deliveryContact(o),'未填寫')],['送貨地點',missing(o.deliveryPlace,'未填寫')],['送貨地址',missing(deliveryAddress(o),'未填寫')]];
   return `<div class="detail-summary-hero"><div><div class="detail-employer">${esc(o.employer||'-')}</div><div class="detail-subtitle">${esc(o.dept||'-')}／${esc(o.staff||'-')}　·　${esc(badge)}</div></div><div class="detail-total"><span class="subtle">訂單總額</span><strong>${money(orderAmount(o))}</strong><div class="detail-amount-caption">寢具及用品 ${money(orderBeddingAmount(o))}　腳踏車 ${money(orderBicycleAmount(o))}</div></div></div>
     <div class="detail-info-columns"><section class="detail-info-panel"><h3>訂單資訊</h3><dl>${rows(orderInfo)}</dl></section><section class="detail-info-panel"><h3>送貨資訊</h3><dl>${rows(deliveryInfo)}</dl></section></div>`;
 }
@@ -3511,9 +3659,9 @@ function itemStatsHTML(orders=state.orders){
 function renderVersionInfo(root){
   root.innerHTML = `
     <div class="card plain">
-      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.22｜緊湊紀錄與明細改版</span></div>
+      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.23｜統一淺色與訂購管理改版</span></div>
       <div class="split">
-        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.22 訂購紀錄新增年、月篩選、雇主及入境日排序；緊湊清單與分區式明細。</p></div>
+        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.23 統一全站暖白奶茶色、緊湊訂購管理、國籍與日期分開、品牌載入畫面。</p></div>
         <div class="card" style="margin:0"><h3>資料提醒</h3><p class="mini-note">正式資料儲存在 Supabase，並會同步給其他開啟系統的人員。重大調整前仍建議下載備份 JSON。</p></div>
       </div>
     </div>
@@ -4437,14 +4585,14 @@ downloadOrderImage=async function(orderId){
 
 function renderConfigError(message=''){
   $('#app').innerHTML = `<div class="auth-shell"><div class="auth-card">
-    <h1>FOR-e 寢具訂購</h1>
-    <div class="auth-subtitle">V4.18.22 Supabase 公開共用正式版</div>
+    <img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購 LOGO" width="64" height="64" style="object-fit:contain;border-radius:12px;margin-bottom:10px"><h1>FOR-e 寢具訂購</h1>
+    <div class="auth-subtitle">V4.18.23 Supabase 公開共用正式版</div>
     <div class="auth-error">${esc(message || '尚未設定 VITE_SUPABASE_URL 與 VITE_SUPABASE_ANON_KEY，請先完成 .env.local 或 Vercel 環境變數。')}</div>
   </div></div>`;
 }
 async function bootstrap(){
   if(!supabase){ renderConfigError(); return; }
-  $('#app').innerHTML = '<div class="auth-shell"><div class="auth-card system-message">正在載入 Supabase 共用資料…</div></div>';
+  // 品牌載入畫面已直接放在 HTML，等待原有 Supabase 載入完成。
   try{
     await loadRemoteState();
     subscribeRemoteState();
