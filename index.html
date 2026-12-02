@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOR-e寢具訂購 V4.18.20</title>
+  <title>FOR-e寢具訂購 V4.18.21</title>
   <meta name="theme-color" content="#c49767" />
   <link rel="icon" href="/favicon-v41820.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-v41820-32x32.png" />
@@ -375,6 +375,73 @@
     .system-message{padding:36px;text-align:center;color:var(--muted)}
     @media print{.app-header,.topbar,.toolbar,.no-print{display:none!important}.content{padding:0}.card{box-shadow:none;border:0;background:#fff;color:#111}}
   
+
+/* V4.18.21 scoped light ordering workspace */
+body.bedding-light{--bg:#f6f3ee;--bg2:#f2ede7;--panel:#fff;--panel2:#faf7f3;--field:#fff;--text:#49372e;--muted:#807166;--line:#e3d9cf;--soft:#f3ebe3;--accent:#ab744d;--accent2:#8e5935;--danger:#a95b4d;--warn:#9c6529;--ok:#6b765d;--shadow:0 5px 18px rgba(70,46,28,.075);background:#f6f3ee;color:var(--text)}
+body.bedding-light .app-header{background:rgba(255,255,255,.98);box-shadow:0 2px 14px rgba(70,46,28,.06);backdrop-filter:none}
+body.bedding-light .brand,body.bedding-light .brand strong{color:#49372e}
+body.bedding-light .brand img{box-shadow:none}
+body.bedding-light .top-nav-wrap{border-color:#e3d9cf}
+body.bedding-light .nav button{color:#756254}
+body.bedding-light .nav button:hover,body.bedding-light .nav button.active{background:#f6eee5;color:#8e5935}
+body.bedding-light .nav button.active::after{background:#ab744d}
+body.bedding-light button:not(.line-action),.bedding-order-modal button:not(.line-action){background:#fff;border-color:#d9c9ba;color:#684b36;box-shadow:none}
+body.bedding-light button:not(.line-action):hover,.bedding-order-modal button:not(.line-action):hover{background:#f7efe6}
+body.bedding-light button.primary,.bedding-order-modal button.primary{background:#ab744d;border-color:#ab744d;color:#fff;font-weight:800}
+body.bedding-light button.accounting-action{background:#f0c88e;color:#67421e;border-color:#e4bc83}
+body.bedding-light button.danger,.bedding-order-modal button.danger{background:#fff5f2;color:#a95b4d;border-color:#e8c6bf}
+body.bedding-light button.ghost,.bedding-order-modal button.ghost{background:#faf8f5}
+body.bedding-light input,body.bedding-light select,body.bedding-light textarea,.bedding-order-modal input,.bedding-order-modal select,.bedding-order-modal textarea{background:#fff;color:#49372e;border-color:#d9cdc2}
+body.bedding-light input[readonly],.bedding-order-modal input[readonly]{background:#f7f4f0;color:#75665a}
+body.bedding-light .card,body.bedding-light .record-card{background:#fff;box-shadow:var(--shadow);border-color:#e3d9cf}
+body.bedding-light .card-title h2,body.bedding-light .card-title h3,body.bedding-light .record-title{color:#49372e}
+body.bedding-light .version-badge{background:#f8eee3;color:#8e5935;border-color:#e5cdb8}
+body.bedding-light table,.bedding-order-modal table{background:#fff;border-color:#e3d9cf}
+body.bedding-light th,.bedding-order-modal th{background:#f1e9df;color:#735946}
+body.bedding-light tr:nth-child(even) td,.bedding-order-modal tr:nth-child(even) td{background:#fcfaf7}
+body.bedding-light .pill,.bedding-order-modal .pill{background:#f4ebe1;color:#8c6041;border-color:#e4cdb8}
+body.bedding-light .pill.ok{background:#ecece5;color:#626b50;border-color:#dadbd0}
+body.bedding-light .pill.warn{background:#fff0d8;color:#946022;border-color:#e8cda0}
+body.bedding-light .pill.bad{background:#fff0eb;color:#a45748;border-color:#e8c5bb}
+body.bedding-light .empty{background:#faf7f3;border-color:#dfd5ca}
+body.bedding-light .checkline,.bedding-order-modal .checkline{background:#faf7f3;border-color:#e3d9cf}
+body.bedding-light .checkline strong,.bedding-order-modal .checkline strong{color:#684b36}
+body.bedding-light .prominent-amount,body.bedding-light .prominent-amount b{color:#8e5935!important}
+body.bedding-light .prominent-amount .amount-category.bedding{color:#815e46!important}
+body.bedding-light .prominent-amount .amount-category.bicycle{color:#9a6b38!important}
+body.bedding-light .plain-item-line.stock{color:#786048} body.bedding-light .plain-item-line.add{color:#a66a2b} body.bedding-light .plain-item-line.return,body.bedding-light .return-count,body.bedding-light .return-plain{color:#a55749}
+body.bedding-light .returned-item{color:#9d8c7e}
+body.bedding-light .modal,.bedding-order-modal{--bg:#f6f3ee;--panel:#fff;--field:#fff;--text:#49372e;--muted:#807166;--line:#e3d9cf;--accent:#ab744d;--accent2:#8e5935;--danger:#a95b4d;background:#fff;color:#49372e;border-color:#e3d9cf;box-shadow:0 20px 55px rgba(50,35,25,.25)}
+body.bedding-light .modal-head,.bedding-order-modal .modal-head{background:#fff;border-color:#e3d9cf;padding:14px 21px}
+body.bedding-light .modal-head h2,.bedding-order-modal .modal-head h2{color:#49372e}
+body.bedding-light .modal-foot,.bedding-order-modal .modal-foot{background:#faf7f3;border-color:#e3d9cf}
+body.bedding-light .modal-body,.bedding-order-modal .modal-body{background:#f8f5f1}
+body.bedding-light .form-section,.bedding-order-modal .form-section{background:#fff;border:1px solid #e3d9cf;padding:14px;border-radius:12px;margin-bottom:12px}
+body.bedding-light .form-section h3,.bedding-order-modal .form-section h3{color:#593e2c;font-size:16px}
+body.bedding-light .section-title,body.bedding-light .record-worker-section h4{color:#79543a}
+body.bedding-light .meta-box,body.bedding-light .detail-pill,body.bedding-light .summary-chip{background:#f6eee5;color:#71543e;border-color:#e4d5c7}
+body.bedding-light .meta-box b{color:#49372e}
+body.bedding-light .worker-item-matrix th:first-child,body.bedding-light .worker-item-matrix td:first-child{background:#f7f0e8}
+body.bedding-light .matrix-cell .order-qty,body.bedding-light .matrix-cell .amount,body.bedding-light .matrix-cell .mini,body.bedding-light .matrix-item-price{color:#8e5935}
+body.bedding-light .return-detail-block{background:#fff4ef;border-color:#e7c6bb}
+body.bedding-light .return-detail-block .section-title{color:#a55749}
+body.bedding-light .return-status.full,body.bedding-light .return-status.partial,body.bedding-light .return-status.none{background:#f7eee6;color:#86563c;border-color:#e2cbb7}
+body.bedding-light .line-preview{background:#fff;color:#49372e;border-color:#e3d9cf}
+body.bedding-light .link-btn{color:#8e5935}
+.bedding-page-heading{font-size:22px;margin:0 0 14px;padding-left:12px;border-left:4px solid #ab744d;color:#49372e}
+.bedding-card-list{display:grid;gap:10px}.bedding-order-card{background:#fff;border:1px solid #e3d9cf;border-radius:13px;padding:13px 15px;box-shadow:0 3px 12px rgba(70,46,28,.045)}
+.bedding-order-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:10px}.bedding-order-heading{display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-width:0}.bedding-order-heading input{width:auto;min-height:0;accent-color:#ab744d}.bedding-order-heading b{font-size:16px;color:#49372e}.bedding-order-heading strong{font-size:17px}.bedding-order-meta{display:grid;grid-template-columns:minmax(100px,.7fr) minmax(150px,1fr) minmax(105px,.7fr) minmax(210px,2.4fr);gap:8px;border:1px solid #eee3d7;background:#faf7f3;border-radius:9px;padding:9px 12px}
+.bedding-order-meta>div{min-width:0;border-right:1px solid #e4d8cc;padding-right:8px}.bedding-order-meta>div:last-child{border:0;padding:0}.bedding-order-meta label{font-size:11px;color:#8b7463;margin-bottom:5px}.bedding-order-meta .compact-items{display:flex;gap:5px 12px;flex-wrap:wrap}.bedding-order-meta .plain-item-line{margin:0}.bedding-order-actions{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin-top:9px}.bedding-order-people{margin:5px 0 0;font-size:12px;color:#807166}.bedding-order-people summary{cursor:pointer;color:#79543a;font-weight:700}.bedding-order-people div{padding-top:5px;line-height:1.6}.bedding-status-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}.bedding-status-tabs button{padding:8px 12px}.bedding-status-tabs button.active{background:#e9d4c1!important;border-color:#ca9d77!important;color:#75492a!important;font-weight:800}.bedding-card-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.bedding-card-tools .checkline{padding:6px 10px}
+.bedding-order-modal .modal-body{max-height:78vh;padding:16px}.bedding-form-nav{position:sticky;top:-16px;z-index:3;display:flex;gap:6px;flex-wrap:wrap;background:#f8f5f1;padding:7px 0 12px}.bedding-form-nav button{flex:1 1 120px;background:#f0e8df;font-size:12px;font-weight:750}.bedding-form-layout{display:grid;grid-template-columns:minmax(0,1fr) 242px;gap:12px;align-items:start}.bedding-form-main{min-width:0}.bedding-form-main>.form-section{scroll-margin-top:55px}.bedding-form-summary{position:sticky;top:55px;background:#fff;border:1px solid #e3d9cf;border-radius:12px;overflow:hidden;padding:12px}.bedding-form-summary h3{margin:0 0 7px;color:#49372e;font-size:16px}.bedding-summary-row{display:flex;justify-content:space-between;gap:9px;padding:10px 0;border-bottom:1px solid #eee5dc;font-size:12px}.bedding-summary-row span{color:#807166}.bedding-summary-total{margin-top:12px;color:#8e5935;font-size:23px;font-weight:900}.bedding-form-summary .mini-note{background:#f7f0e9;border-radius:8px;padding:8px;margin-top:8px}
+.bedding-order-modal .order-no-ribbon{background:#faf7f3;border-color:#e3d9cf}.bedding-order-modal .order-no-ribbon b,.bedding-order-modal .order-no-ribbon span{color:#7b573e}.bedding-order-modal .employer-field{grid-column:1/-1;background:#fff7e8;border-color:#ecd5b9}.bedding-order-modal .employer-field label{color:#79543a}.bedding-order-modal .employer-field input{background:#fff;color:#49372e;border-color:#d9b995}.bedding-order-modal .stock-toggle-field .order-type-toggle{background:#fff}.bedding-order-modal .bike-delivery-panel{background:#faf7f3!important;border:1px solid #e9d9c8!important}.bedding-order-modal .bike-delivery-panel h4{color:#79543a!important}.bedding-order-modal .bike-delivery-panel summary{cursor:pointer;font-weight:800;color:#79543a;padding:3px 0}.bedding-order-modal .bike-delivery-panel[open] summary{margin-bottom:9px}
+.bedding-order-modal .bulk-worker-panel{background:#faf7f3;border-color:#e3d9cf}.bedding-order-modal .bulk-worker-panel h4{color:#593e2c}.bedding-order-modal .bulk-worker-panel .worker-textarea{min-height:65px}.bedding-order-modal .bulk-worker-panel .grid{grid-template-columns:2fr 1fr 1fr}.bedding-order-modal .bulk-worker-panel .name-field{grid-column:auto}.bedding-order-modal .bulk-worker-panel .bulk-actions{justify-content:flex-end}
+.bedding-batch-preset{border:1px solid #e3d9cf;border-radius:11px;background:#faf7f3;padding:12px;margin:10px 0}.bedding-batch-preset h4,.bedding-worker-summary h4{color:#593e2c;margin:0;font-size:15px}.bedding-batch-head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:9px}.bedding-batch-head .actions{gap:5px}.bedding-preset-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:7px}.bedding-preset-item{display:flex;gap:6px;align-items:center;border:1px solid #e6dacd;background:#fff;border-radius:9px;padding:7px;font-size:12px}.bedding-preset-item:has(.bedding-preset-check:checked){background:#fff5e3;border-color:#e9cfaa}.bedding-preset-item .bedding-preset-check{width:15px;min-height:0;accent-color:#ab744d;flex:none}.bedding-preset-item span{flex:1;overflow-wrap:anywhere}.bedding-preset-item .bedding-preset-qty{width:48px;min-height:29px;padding:3px;text-align:center}.bedding-batch-foot{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:10px}.bedding-batch-foot .selected-count{font-size:12px;font-weight:800;margin-right:4px}.bedding-mode{display:inline-flex;gap:3px}.bedding-mode button.active{background:#ab744d!important;color:#fff!important;border-color:#ab744d!important}
+.bedding-worker-summary{margin-top:14px}.bedding-worker-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}.bedding-worker-layout.editing{grid-template-columns:minmax(0,1fr) minmax(300px,390px)}.bedding-worker-summary .table-wrap{overflow:auto}.bedding-worker-table{table-layout:fixed;min-width:500px}.bedding-worker-table th,.bedding-worker-table td{font-size:12px;padding:8px;vertical-align:middle}.bedding-worker-table th:nth-child(1){width:34px}.bedding-worker-table th:nth-child(2){width:120px}.bedding-worker-table th:nth-child(4){width:95px}.bedding-worker-table th:nth-child(5){width:100px}.bedding-worker-table input[type=checkbox]{width:auto;min-height:0;accent-color:#ab744d}.bedding-worker-table .worker-meta{font-size:11px;color:#847366;line-height:1.5}.bedding-worker-table .worker-name{font-weight:800}.bedding-worker-table .active-worker td{background:#fff7e8!important}.bedding-worker-table .worker-chips{display:flex;gap:4px;flex-wrap:wrap}.bedding-worker-chip{display:inline-flex;padding:3px 6px;border-radius:999px;background:#f1e8de;color:#81624c;border:1px solid #e6d8c9;font-size:11px;font-weight:700;white-space:normal}.bedding-worker-chip.extra{background:#fff1d9;color:#9b6325;border-color:#e8cda0}.bedding-worker-chip.stock{background:#ece9e5;color:#695a50;border-color:#d8cfc4}.bedding-worker-chip.return,.bedding-worker-chip.missing{background:#fff0e9;color:#a55749;border-color:#e7c5b8}.bedding-worker-table .worker-total{font-weight:850;color:#8e5935}
+.bedding-worker-layout #workerCards{min-width:0;display:none}.bedding-worker-layout.editing #workerCards{display:block}.bedding-worker-layout .worker-card{background:#fff;border-color:#dfc9b6;margin:0;padding:9px}.bedding-worker-layout .worker-card:not(.bedding-worker-active){display:none!important}.bedding-worker-layout .worker-card-head h4{color:#79543a}.bedding-worker-layout .worker-card .grid.three{grid-template-columns:1fr}.bedding-worker-layout .worker-card .entry-toolbar{background:#faf7f3;border-color:#e3d9cf}.bedding-worker-layout .worker-card .entry-summary,.bedding-worker-layout .worker-card .entry-summary strong{color:#8e5935}.bedding-worker-layout .worker-card .order-entry-hint{display:none}.bedding-worker-layout .worker-card .entry-toolbar .preset-btn{background:#f3e6d8;color:#8e5935;border-color:#dfc7b1}.bedding-worker-layout .worker-card .order-entry-table{table-layout:auto;min-width:0}.bedding-worker-layout .worker-card .order-entry-table th,.bedding-worker-layout .worker-card .order-entry-table td{width:auto!important;min-width:0!important;font-size:12px;padding:7px 5px}.bedding-worker-layout .worker-card .order-entry-table th:first-child{width:65%!important}.bedding-worker-layout .worker-card .item-table input{min-width:0!important}.bedding-worker-layout .worker-card .item-table .line-note{min-width:75px!important}.bedding-worker-layout .worker-card .order-entry-table .item-name{color:#49372e}.bedding-worker-layout .worker-card[data-qty-mode=order] .order-entry-table :is(th,td):nth-child(5),.bedding-worker-layout .worker-card[data-qty-mode=stock] .order-entry-table :is(th,td):nth-child(4){display:none}.bedding-worker-layout .worker-card:not([data-details=yes]) .order-entry-table :is(th,td):is(:nth-child(2),:nth-child(3),:nth-child(6)){display:none}.bedding-worker-layout .worker-card .worker-mode-row{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin:8px 0}.bedding-worker-layout .worker-card .worker-mode-row button{font-size:11px}
+.bedding-order-modal .item-name{color:#49372e}.bedding-order-modal .qty-direct{appearance:textfield;-moz-appearance:textfield;width:100%;max-width:90px;text-align:center;font-weight:800;min-height:31px;border-radius:7px}.bedding-order-modal .qty-direct::-webkit-inner-spin-button,.bedding-order-modal .qty-direct::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.bedding-order-modal .qty-direct[value="0"]{color:#ac9e91}.bedding-order-modal .order-entry-table tr.has-qty td{background:#fff7e8}.bedding-order-modal .order-entry-table tr.has-qty td:first-child{box-shadow:none}.bedding-matrix-panel{margin-top:10px;background:#fff;border:1px solid #e3d9cf;border-radius:10px;padding:10px}.bedding-matrix-panel .table-wrap{margin-top:8px}.bedding-matrix-table{min-width:780px;table-layout:auto}.bedding-matrix-table th,.bedding-matrix-table td{font-size:11px;padding:6px;text-align:center;vertical-align:middle}.bedding-matrix-table th:first-child,.bedding-matrix-table td:first-child{position:sticky;left:0;background:#f9f4ee;text-align:left;z-index:1}.bedding-matrix-table input{width:65px;text-align:center;min-height:29px;font-weight:800}.bedding-order-modal .special-bed-section{background:#fff;border-color:#e4d9cd}
+@media(max-width:1200px){.bedding-form-layout{grid-template-columns:minmax(0,1fr)}.bedding-form-summary{position:static;order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}.bedding-form-summary h3,.bedding-form-summary .mini-note{grid-column:1/-1}.bedding-summary-row{padding:5px 4px}.bedding-summary-total{font-size:18px;margin:0}.bedding-worker-layout.editing{grid-template-columns:minmax(0,1fr) minmax(290px,360px)}}
+@media(max-width:760px){.bedding-order-head{display:block}.bedding-order-head .prominent-amount{margin-top:7px}.bedding-order-meta{grid-template-columns:1fr 1fr;padding:8px}.bedding-order-meta>div{border:0;padding:4px}.bedding-order-meta>div:last-child{grid-column:1/-1}.bedding-order-actions{justify-content:flex-start}.bedding-order-modal .modal-body{padding:9px}.bedding-form-nav{position:static}.bedding-form-nav button{flex:1 1 95px}.bedding-form-summary{grid-template-columns:1fr 1fr}.bedding-order-modal .bulk-worker-panel .grid{grid-template-columns:1fr}.bedding-worker-layout.editing{grid-template-columns:1fr}.bedding-worker-layout.editing #workerCards{order:-1}.bedding-worker-table{min-width:490px}.bedding-worker-table th:nth-child(2){width:105px}.bedding-worker-table th:nth-child(5){width:83px}.bedding-preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bedding-order-modal .worker-card .order-entry-table{min-width:0!important}}
+
   </style>
 </head>
 <body>
@@ -542,6 +609,7 @@ function applyEmployerPaymentRule(modal){
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
 const accountingStatusOptions = ['待對帳','對帳完成','帳務錯誤'];
 const versionNotes = [
+  {version:'V4.18.21', date:'2026/12/02', title:'淺色訂購介面與批次工人訂購改版', items:['寢具訂購與訂購紀錄改為暖白卡片式介面','新增訂購單加入段落導覽及即時訂購摘要','工人寢具可批次套用，清單直接顯示實際品項與數量','個別調整及完整品項矩陣皆使用簡約數字輸入，保留原訂單儲存結構']},
   {version:'V4.18.20', date:'2026/11/26', title:'系統 Logo 更新', items:['頁首 Logo 更新為寢具專用圖示','同步更新瀏覽器頁籤圖示與手機捷徑圖示','採用新檔名避免瀏覽器快取持續顯示舊 Logo']},
   {version:'V4.18.19', date:'2026/11/18', title:'支付對象列印一致性修正', items:['修正表單選擇仲介支付後，儲存時又被品項規則改回工人支付的問題','人工確認並儲存的支付對象優先於自動品項規則','訂購單表頭與品項支付對象統一使用最後儲存值']},
   {version:'V4.18.19', date:'2026/10/19', title:'訂購數量輸入介面簡約優化', items:['訂購與拿庫存改為減號、數量、加號的直覺輸入方式','一般訂購畫面隱藏退貨與加買欄位，既有資料完整保留並改由專用功能操作','每位工人可一鍵套用基本寢具或清空數量','有數量的品項自動反亮，並即時計算已選品項、總件數與小計','按 Enter 可依序往下填寫同一數量欄位，提升大量輸入效率']},
@@ -1548,6 +1616,7 @@ function bindStableSearchInput(inputId, filterKey, renderFn, root){
 
 function pageAllowed(){ return true; }
 function render(){
+  document.body.classList.toggle('bedding-light', ['orders','records'].includes(state.currentPage));
   const visiblePages = pages;
   if(!visiblePages.some(p=>p.id===state.currentPage)) state.currentPage=visiblePages[0]?.id || 'orders';
   const page = visiblePages.find(p=>p.id===state.currentPage) || visiblePages[0];
@@ -1555,7 +1624,7 @@ function render(){
     <div class="app">
       <header class="app-header">
         <div class="brandbar">
-          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.20 Supabase 公開共用版</small></div></div>
+          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.21 Supabase 公開共用版</small></div></div>
           <div class="rolebar">
             <span class="sync-dot" id="syncDot"></span><span class="sync-label" id="syncLabel">已同步</span>
             <span class="version-badge">免登入｜全部功能</span>
@@ -1596,68 +1665,24 @@ function filteredOrders(){
     return hit && st;
   }).sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||'')) || String(b.orderNo||'').localeCompare(String(a.orderNo||'')));
 }
+function beddingOrderCardHTML(o,records=false){
+  const special=isSpecialOnlyOrder(o), names=orderWorkers(o);
+  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:`<div class="bedding-order-people">${esc(names.join('、')||o.worker||'-')}</div>`;
+  return `<article class="bedding-order-card"><div class="bedding-order-head"><div><div class="bedding-order-heading">${records?'':`<input type="checkbox" class="orderCheck" value="${esc(o.id)}" aria-label="選取 ${esc(o.orderNo)}">`}<b>${esc(o.orderNo||'-')}</b><strong>${esc(o.employer||'-')}</strong>${statusPills(o)}</div>${people}</div><div class="prominent-amount">${orderAmountBreakdownHTML(o)}</div></div><div class="bedding-order-meta"><div><label>部門／承辦</label><b>${esc(o.dept||'-')}</b>　${esc(o.overseasStaff||o.staff||'-')}</div><div><label>入境日／國籍</label>${(o.isStockOrder||special)?'不適用':`${esc(entryDateDisplay(o)||'-')}　${esc(nationalityDisplay(o)||'-')}`}</div><div><label>訂購日</label>${orderRowDateSummary(o)}</div><div><label>${records?'訂購／異動品項':'購買品項'}</label><div class="compact-items">${purchaseItemsHTML(o)}</div>${records?`<div class="mini-note" style="margin-top:4px">退貨狀況：${returnSummary(o)}</div>`:''}</div></div><div class="bedding-order-actions">${records?`<button data-record-act="view" data-id="${esc(o.id)}">查看完整紀錄</button>`:`<button data-act="view" data-id="${esc(o.id)}">查看</button><button data-act="edit" data-id="${esc(o.id)}" ${can('orderWrite')?'':'disabled'}>修改</button><button data-act="image" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${downloadOrderButtonLabel(o)}</button><button class="primary" data-act="printBundle" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${combinedPrintButtonLabel(o)}</button><button class="line-action" data-act="line" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>LINE</button><button class="accounting-action" data-act="requestAccounting" data-id="${esc(o.id)}" ${can('requestPayment')?'':'disabled'}>請款／轉對帳</button>`}</div></article>`;
+}
 function renderOrders(root){
-  const orders = filteredOrders();
-  root.innerHTML = `
-    <div class="toolbar">
-      <div class="toolbar-left">
-        <button class="primary" id="newOrderBtn" ${can('orderWrite')?'':'disabled'}>＋新增訂購</button>
-        <input id="orderSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單 / 雇主 / 工人 / 品項" value="${esc(state.filters.orders||'')}">
-        <select id="statusFilter"><option>全部</option>${statusOptions.map(s=>`<option ${state.filters.status===s?'selected':''}>${s}</option>`).join('')}</select>
-      </div>
-      <div class="toolbar-right">
-        <input type="date" id="batchReceiveDate" value="${todayInput()}">
-        <button id="applyReceiveBtn" ${can('orderWrite')?'':'disabled'}>選取批次輸入收貨日</button>
-        <input type="date" id="batchBillingDate" value="${todayInput()}">
-        <button class="accounting-action" id="requestAccountingBtn" ${can('requestPayment')?'':'disabled'}>選取批次請款 / 轉會計對帳</button>
-      </div>
-    </div>
-    <div class="card plain">
-      <div class="card-title"><h2>訂購資料</h2><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end"><span class="subtle">已轉入會計對帳的資料會從此清單移除；完整狀態請點「查看」</span><span class="version-badge">更新日期 ${esc(versionNotes[0].date)}｜${esc(versionNotes[0].version)}</span></div></div>
-      ${orders.length ? `
-      <div class="table-wrap"><table class="adaptive-table orders-list-table">
-        <thead><tr>
-          <th class="select-col"><input type="checkbox" id="selectAllOrders"></th>
-          <th class="dept-staff-col">部門 / 承辦</th><th class="current-status-col">目前狀況</th><th>訂購單 / 雇主 / 工人</th><th class="entry-nationality-col">入境日 / 國籍</th><th class="order-date-compact-col">訂購日</th><th>購買品項</th><th class="fit-col">訂購金額</th><th class="fit-col">操作</th>
-        </tr></thead>
-        <tbody>
-          ${orders.map(o=>`
-            <tr>
-              <td class="select-col"><input type="checkbox" class="orderCheck" value="${esc(o.id)}"></td>
-              <td class="dept-staff-col">${esc(o.dept||'-')}<br><span class="muted">${esc(o.overseasStaff||o.staff||'-')}</span></td>
-              <td class="current-status-cell status-cell">${statusPills(o)}</td>
-              <td class="order-person-cell"><div class="order-no-line"><b>${esc(o.orderNo)}</b></div><div class="employer-line person-name">${esc(o.employer||'-')}</div><div class="worker-line person-name">${o.isStockOrder?'庫存訂購':(isSpecialOnlyOrder(o)?'特殊訂購項目':`工人：${esc(orderWorkers(o).join('、')||'-')}`)}</div></td>
-              <td class="entry-nationality-col">${(o.isStockOrder||isSpecialOnlyOrder(o))?'<span class="muted">不適用</span>':`${esc(entryDateDisplay(o)||'-')}<br><span class="muted">${esc(nationalityDisplay(o)||'-')}</span>`}</td>
-              <td class="order-date-compact-col">${orderRowDateSummary(o)}</td>
-              <td class="items-cell"><div class="compact-items">${purchaseItemsHTML(o)}</div></td>
-              <td class="fit-col prominent-amount">${orderAmountBreakdownHTML(o)}</td>
-              <td class="fit-col"><div class="actions">
-                <button class="small" data-act="view" data-id="${esc(o.id)}">查看</button>
-                <button class="small" data-act="edit" data-id="${esc(o.id)}" ${can('orderWrite')?'':'disabled'}>修改</button>
-                <button class="small" data-act="image" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${downloadOrderButtonLabel(o)}</button>
-                <button class="small primary" data-act="printBundle" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>${combinedPrintButtonLabel(o)}</button>
-                <button class="small line-action" data-act="line" data-id="${esc(o.id)}" ${can('orderPrint')?'':'disabled'}>LINE</button>
-                <button class="small accounting-action" data-act="requestAccounting" data-id="${esc(o.id)}" ${can('requestPayment')?'':'disabled'}>請款/轉對帳</button>
-              </div></td>
-            </tr>`).join('')}
-        </tbody>
-      </table></div>` : `<div class="empty">目前沒有訂購資料，請先新增第一筆。</div>`}
-    </div>`;
-  $('#newOrderBtn')?.addEventListener('click',()=>openOrderModal());
-  bindStableSearchInput('orderSearch','orders',renderOrders,root);
-  $('#statusFilter')?.addEventListener('change', e=>{state.filters.status=e.target.value;save();renderOrders(root);});
-  $('#selectAllOrders')?.addEventListener('change', e=>$all('.orderCheck').forEach(c=>c.checked=e.target.checked));
-  $('#applyReceiveBtn')?.addEventListener('click', applyBatchReceiveDate);
-  $('#requestAccountingBtn')?.addEventListener('click', requestSelectedAccounting);
-  $all('[data-act]').forEach(btn=>btn.addEventListener('click',()=>{
-    const id=btn.dataset.id;
-    if(btn.dataset.act==='view') openRecordDetailModal(id);
-    if(btn.dataset.act==='edit') openOrderModal(id);
-    if(btn.dataset.act==='image') downloadOrderImage(id);
-    if(btn.dataset.act==='printBundle') printOrderAndReceipt(id);
-    if(btn.dataset.act==='requestAccounting') requestSingleAccounting(id);
-    if(btn.dataset.act==='line') openLineModal(id);
-  }));
+ const orders=filteredOrders();
+ const status=state.filters.status||'全部';
+ const visibleStatuses=['全部','已下單','已收貨','待請款'];
+ root.innerHTML=`<h1 class="bedding-page-heading">訂購管理</h1><div class="toolbar"><div class="toolbar-left"><button class="primary" id="newOrderBtn" ${can('orderWrite')?'':'disabled'}>＋新增訂購</button><input id="orderSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單／雇主／工人／品項" value="${esc(state.filters.orders||'')}"><select id="statusFilter"><option>全部</option>${statusOptions.map(s=>`<option ${status===s?'selected':''}>${s}</option>`).join('')}</select></div><div class="toolbar-right"><input type="date" id="batchReceiveDate" value="${todayInput()}"><button id="applyReceiveBtn" ${can('orderWrite')?'':'disabled'}>選取批次輸入收貨日</button><input type="date" id="batchBillingDate" value="${todayInput()}"><button class="accounting-action" id="requestAccountingBtn" ${can('requestPayment')?'':'disabled'}>選取批次請款／轉會計對帳</button></div></div><div class="bedding-status-tabs">${visibleStatuses.map(s=>`<button class="${status===s?'active':''}" data-order-status="${esc(s)}">${esc(s==='已下單'?'尚未收貨':s)}</button>`).join('')}</div><div class="card plain"><div class="card-title"><h2>訂購資料</h2><span class="version-badge">更新日期 ${esc(versionNotes[0].date)}｜${esc(versionNotes[0].version)}</span></div><div class="bedding-card-tools"><label class="checkline"><input type="checkbox" id="selectAllOrders"><strong>全選清單</strong></label><span class="subtle">${orders.length} 筆｜已轉入會計對帳的資料請至訂購紀錄查看</span></div>${orders.length?`<div class="bedding-card-list">${orders.map(o=>beddingOrderCardHTML(o)).join('')}</div>`:`<div class="empty">目前沒有符合條件的訂購資料。</div>`}</div>`;
+ $('#newOrderBtn')?.addEventListener('click',()=>openOrderModal());
+ bindStableSearchInput('orderSearch','orders',renderOrders,root);
+ $('#statusFilter')?.addEventListener('change',e=>{state.filters.status=e.target.value;save();renderOrders(root);});
+ $all('[data-order-status]',root).forEach(b=>b.addEventListener('click',()=>{state.filters.status=b.dataset.orderStatus;save();renderOrders(root);}));
+ $('#selectAllOrders')?.addEventListener('change',e=>$all('.orderCheck').forEach(c=>c.checked=e.target.checked));
+ $('#applyReceiveBtn')?.addEventListener('click',applyBatchReceiveDate);
+ $('#requestAccountingBtn')?.addEventListener('click',requestSelectedAccounting);
+ $all('[data-act]',root).forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.id;if(btn.dataset.act==='view')openRecordDetailModal(id);if(btn.dataset.act==='edit')openOrderModal(id);if(btn.dataset.act==='image')downloadOrderImage(id);if(btn.dataset.act==='printBundle')printOrderAndReceipt(id);if(btn.dataset.act==='requestAccounting')requestSingleAccounting(id);if(btn.dataset.act==='line')openLineModal(id);}));
 }
 function orderRowDateSummary(o){
   return `<span class="nowrap">${esc(dateSlash(o.orderDate)||'-')}</span>`;
@@ -1755,6 +1780,7 @@ function openOrderModal(orderId){
       updateOrderNoPreview(modal, !!existing, order.id);
       updateInvoiceTitlePreview(modal);
       applyEmployerPaymentRule(modal);
+      enhanceBeddingOrderForm(modal);
       bindOrderEntryUX(modal);
       ['input','change','blur'].forEach(evt=>modal.querySelector('#f_employer')?.addEventListener(evt,()=>applyEmployerPaymentRule(modal)));
       modal.addEventListener('input',e=>{
@@ -1822,7 +1848,7 @@ function openOrderModal(orderId){
     footer:`
       ${existing?'<button class="danger" id="deleteOrderBtn">刪除</button>':''}
       <button id="cancelModalBtn">取消</button>
-      <button class="primary" id="saveOrderBtn">儲存</button>`
+      <button class="primary" id="saveOrderBtn">儲存訂購單</button>`
   });
 }
 function toggleStockOrderFields(modal){
@@ -1985,13 +2011,7 @@ function applyConfiguredContact(modal){
   if(selected.deliveryPlace && Array.from(place.options).some(opt=>opt.value===selected.deliveryPlace)) place.value=selected.deliveryPlace;
   if(selected.address) address.value=selected.address;
 }
-function qtyStepperHTML(className, value, label){
-  return `<div class="qty-stepper" role="group" aria-label="${esc(label)}">
-    <button type="button" class="qty-step" data-delta="-1" tabindex="-1" aria-label="減少${esc(label)}">−</button>
-    <input type="number" inputmode="numeric" step="1" min="0" class="${className}" value="${num(value)}" aria-label="${esc(label)}">
-    <button type="button" class="qty-step" data-delta="1" tabindex="-1" aria-label="增加${esc(label)}">＋</button>
-  </div>`;
-}
+function qtyStepperHTML(className,value,label){return `<input type="number" inputmode="numeric" step="1" min="0" class="qty-direct ${className}" value="${num(value)}" aria-label="${esc(label)}">`;}
 function itemRowsHTML(items, filterFn=null, options={}){
   const activeItems = state.settings.items.filter(i=>i.active!==false && (!filterFn || filterFn(i)));
   const itemMap = new Map((items||[]).map(l=>[l.code,l]));
@@ -2060,8 +2080,137 @@ function setBasicItemsForCard(card){
   });
   updateEntrySummary(card);
 }
+function shortBeddingItem(code){return ({MATTRESS:'床墊',QUILT:'棉被',PILLOW:'枕頭',CLOSET:'衣櫥',TOILETRIES:'盥洗用具',FAN:'電風扇'})[code]||itemLabel(code);}
+function beddingWorkerCards(modal){return $all('#workerCards .worker-card',modal);}
+function beddingWorkerLine(card,code){return $all('tr[data-code]',card).find(r=>r.dataset.code===code);}
+function beddingWorkerValues(card){
+  return $all('tr[data-code]',card).map(tr=>({code:tr.dataset.code,order:Math.max(0,num($('.line-order',tr)?.value)),stock:Math.max(0,num($('.line-use-stock',tr)?.value)),add:Math.max(0,num($('.line-add',tr)?.value)),returned:Math.max(0,num($('.line-return',tr)?.value)),price:num($('.line-price',tr)?.value)}));
+}
+function beddingWorkerTotal(card){return beddingWorkerValues(card).reduce((s,v)=>s+Math.max(0,v.order+v.stock+v.add-v.returned)*v.price,0);}
+function refreshBeddingFormSummary(modal){
+ const summary=$('.bedding-form-summary',modal); if(!summary)return;
+ const stock=!!$('#f_isStockOrder',modal)?.checked;
+ const cards=beddingWorkerCards(modal);
+ const allLines=stock?$all('.stock-item-section tr[data-code]',modal):[...$all('#workerCards .worker-card tr[data-code]',modal),...$all('.special-bed-section tr[data-code]',modal)];
+ let total=0,qty=0,special=0;
+ allLines.forEach(tr=>{const n=Math.max(0,num($('.line-order',tr)?.value)+num($('.line-use-stock',tr)?.value)+num($('.line-add',tr)?.value)-num($('.line-return',tr)?.value));qty+=n;total+=n*num($('.line-price',tr)?.value);if(isSpecialItem(tr.dataset.code))special+=n;});
+ summary.innerHTML=`<h3>訂購摘要</h3><div class="bedding-summary-row"><span>雇主</span><b>${esc($('#f_employer',modal)?.value||'尚未選擇')}</b></div><div class="bedding-summary-row"><span>訂購工人</span><b>${stock?'庫存訂購':cards.filter(c=>workerCardHasData(c)).length+' 位'}</b></div><div class="bedding-summary-row"><span>一般品項</span><b>${Math.max(0,qty-special)} 件／組</b></div><div class="bedding-summary-row"><span>特殊訂購</span><b>${special} 件／組</b></div><div class="bedding-summary-row"><span>支付對象</span><b>${esc($('#f_paymentTarget',modal)?.value||'-')}</b></div><div class="bedding-summary-total">${money(total)}</div><div class="mini-note">訂購金額即時統計，儲存前可直接核對。</div>`;
+}
+function updateBeddingSelected(modal){
+ const selected=modal.__beddingSelected||new Set();
+ const count=$('.bedding-batch-preset .selected-count',modal);
+ if(count)count.textContent=`已選 ${selected.size} 位工人`;
+ const all=$('.bedding-select-workers',modal);if(all){const cards=beddingWorkerCards(modal);all.checked=cards.length>0&&cards.every(c=>selected.has(c.dataset.groupId));all.indeterminate=selected.size>0&&!all.checked;}
+}
+function addBeddingWorkerControls(card){
+ if(card.dataset.beddingPrepared==='yes')return;card.dataset.beddingPrepared='yes';card.dataset.qtyMode='order';card.dataset.details='no';
+ const head=$('.worker-card-head',card);if(head){const close=document.createElement('button');close.type='button';close.className='small ghost';close.dataset.beddingCloseWorker='1';close.textContent='收合';head.appendChild(close);}
+ const hint=$('.order-entry-hint',card);const control=document.createElement('div');control.className='worker-mode-row bedding-mode';control.innerHTML=`<button type="button" class="active" data-worker-qty-mode="order">訂購數量</button><button type="button" data-worker-qty-mode="stock">拿庫存</button><button type="button" data-worker-details="1">單價／備註</button>`;
+ if(hint)hint.before(control);
+}
+function refreshBeddingWorkerOverview(modal,rebuildMatrix=true){
+ const summary=$('.bedding-worker-summary',modal),layout=$('.bedding-worker-layout',modal);
+ if(!summary||!layout){refreshBeddingFormSummary(modal);return;}
+ const cards=beddingWorkerCards(modal), ids=new Set(cards.map(c=>c.dataset.groupId));
+ if(!modal.__beddingSelected)modal.__beddingSelected=new Set(ids);
+ const known=modal.__beddingKnown||new Set();
+ cards.forEach(c=>{if(!known.has(c.dataset.groupId))modal.__beddingSelected.add(c.dataset.groupId);addBeddingWorkerControls(c);updateEntrySummary(c);});
+ modal.__beddingSelected=new Set([...modal.__beddingSelected].filter(id=>ids.has(id)));modal.__beddingKnown=ids;
+ if(modal.__beddingActive&&!ids.has(modal.__beddingActive))modal.__beddingActive=null;
+ const newBlank=cards.find(c=>!known.has(c.dataset.groupId)&&!workerCardHasData(c));
+ if(newBlank)modal.__beddingActive=newBlank.dataset.groupId;
+ cards.forEach(c=>c.classList.toggle('bedding-worker-active',c.dataset.groupId===modal.__beddingActive));
+ layout.classList.toggle('editing',!!modal.__beddingActive);
+ const tbody=$('.bedding-worker-table tbody',summary);
+ const standard=new Set(['MATTRESS','QUILT','PILLOW','CLOSET','TOILETRIES']);
+ if(tbody)tbody.innerHTML=cards.length?cards.map((c,i)=>{
+   const id=c.dataset.groupId, values=beddingWorkerValues(c),name=$('.wg-name',c)?.value?.trim()||`工人 ${i+1}（未填姓名）`;
+   const chips=[];
+   values.forEach(v=>{
+     const label=shortBeddingItem(v.code);
+     if(v.order>0)chips.push(`<span class="bedding-worker-chip ${standard.has(v.code)?'':'extra'}">${esc(label)}×${v.order}</span>`);
+     if(v.stock>0)chips.push(`<span class="bedding-worker-chip stock">${esc(label)} 庫存×${v.stock}</span>`);
+     if(v.add>0)chips.push(`<span class="bedding-worker-chip extra">加購 ${esc(label)}×${v.add}</span>`);
+     if(v.returned>0)chips.push(`<span class="bedding-worker-chip return">退 ${esc(label)}×${v.returned}</span>`);
+     if(modal.__beddingBaseline?.get(id)?.has(v.code)&&v.order+v.stock===0)chips.push(`<span class="bedding-worker-chip missing">${esc(label)}不訂</span>`);
+   });
+   return `<tr class="${id===modal.__beddingActive?'active-worker':''}"><td><input type="checkbox" class="bedding-worker-check" data-worker-id="${esc(id)}" ${modal.__beddingSelected.has(id)?'checked':''} aria-label="選取 ${esc(name)}"></td><td><div class="worker-name">${esc(name)}</div><div class="worker-meta">${esc($('.wg-nationality',c)?.value||'-')} · ${esc($('.wg-entryDate',c)?.value||'-')}</div></td><td><div class="worker-chips">${chips.join('')||'<span class="muted">尚未填入品項</span>'}</div></td><td class="worker-total">${money(beddingWorkerTotal(c))}</td><td><button type="button" class="small" data-bedding-edit-worker="${esc(id)}">調整品項</button></td></tr>`;
+ }).join(''):`<tr><td colspan="5" class="muted">目前沒有工人，請批次新增或單筆新增。</td></tr>`;
+ const total=$('.bedding-workers-total',summary);if(total)total.textContent=`${cards.length} 位工人｜合計 ${money(cards.reduce((s,c)=>s+beddingWorkerTotal(c),0))}`;
+ const chosen=cards.find(c=>c.dataset.groupId===modal.__beddingActive);if(chosen){const title=$('.worker-card-head h4',chosen);if(title)title.textContent=`${$('.wg-name',chosen)?.value?.trim()||'工人'}｜個別調整`;}
+ updateBeddingSelected(modal);refreshBeddingFormSummary(modal);
+ if(rebuildMatrix&&modal.__beddingMatrixOpen)renderBeddingWorkerMatrix(modal);
+}
+function renderBeddingWorkerMatrix(modal){
+ const panel=$('.bedding-matrix-panel',modal);if(!panel)return;
+ panel.classList.toggle('hidden',!modal.__beddingMatrixOpen);if(!modal.__beddingMatrixOpen)return;
+ const items=state.settings.items.filter(i=>i.active!==false&&isGeneralItem(i));
+ const cards=beddingWorkerCards(modal),mode=modal.__beddingMatrixMode||'order',cls=mode==='stock'?'.line-use-stock':'.line-order';
+ panel.innerHTML=`<div class="bedding-batch-head"><h4>完整品項矩陣</h4><div class="bedding-mode"><button type="button" class="${mode==='order'?'active':''}" data-bedding-matrix-mode="order">訂購數量</button><button type="button" class="${mode==='stock'?'active':''}" data-bedding-matrix-mode="stock">拿庫存</button><button type="button" data-bedding-toggle-matrix="1">關閉</button></div></div><div class="mini-note">直接輸入數字，Enter 往下一位工人；個別單價及備註可於個別調整中修改。</div><div class="table-wrap"><table class="bedding-matrix-table"><thead><tr><th>工人姓名</th>${items.map(i=>`<th>${esc(shortBeddingItem(i.code))}</th>`).join('')}<th>小計</th></tr></thead><tbody>${cards.map(c=>`<tr><td>${esc($('.wg-name',c)?.value||'未填姓名')}</td>${items.map(i=>`<td><input class="bedding-matrix-qty" type="number" min="0" step="1" inputmode="numeric" data-matrix-worker="${esc(c.dataset.groupId)}" data-matrix-item="${esc(i.code)}" value="${num(beddingWorkerLine(c,i.code)?.querySelector(cls)?.value)}" aria-label="${esc($('.wg-name',c)?.value||'工人')} ${esc(i.name)}"></td>`).join('')}<td class="bedding-matrix-subtotal" data-worker-total="${esc(c.dataset.groupId)}">${money(beddingWorkerTotal(c))}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function setupBeddingBatchUI(modal){
+ const section=$('.worker-order-section',modal),holder=$('#workerCards',modal),bulk=$('.bulk-worker-panel',modal);if(!section||!holder||!bulk)return;
+ const items=state.settings.items.filter(i=>i.active!==false&&isGeneralItem(i));const base=new Set(['MATTRESS','QUILT','PILLOW','CLOSET','TOILETRIES']);
+ const preset=document.createElement('div');preset.className='bedding-batch-preset';
+ preset.innerHTML=`<div class="bedding-batch-head"><div><h4>批次設定寢具</h4><div class="mini-note">勾選需要套用的品項及共同數量；其他品項不會被覆蓋。</div></div><div class="actions"><button type="button" data-bedding-basic="1">套用基本寢具設定</button><button type="button" data-bedding-clear="1">清除設定</button></div></div><div class="bedding-preset-grid">${items.map(i=>`<div class="bedding-preset-item"><input class="bedding-preset-check" type="checkbox" data-preset-code="${esc(i.code)}" ${base.has(i.code)?'checked':''} aria-label="${esc(i.name)}"><span>${esc(i.name)}</span><input class="bedding-preset-qty" data-preset-qty="${esc(i.code)}" type="number" min="0" step="1" inputmode="numeric" value="${base.has(i.code)?1:0}" aria-label="${esc(i.name)}數量"></div>`).join('')}</div><div class="bedding-batch-foot"><span class="selected-count"></span><div class="bedding-mode"><button type="button" class="active" data-bedding-batch-mode="order">訂購</button><button type="button" data-bedding-batch-mode="stock">拿庫存</button></div><button type="button" class="primary" data-bedding-apply="selected">套用至勾選工人</button><button type="button" data-bedding-apply="all">套用全部</button><span class="bedding-legacy-actions actions"></span></div>`;
+ const oldActions=$('.bulk-actions',bulk);const legacy=$('.bedding-legacy-actions',preset);
+ ['#applyWorkerMetaBtn','#copyFirstItemsBtn'].forEach(s=>{const b=$(s,bulk);if(b)legacy.appendChild(b);});
+ const oldBasic=$('#applyBasicSet',bulk);if(oldBasic)oldBasic.style.display='none';
+ const layout=document.createElement('div');layout.className='bedding-worker-layout';
+ const summary=document.createElement('div');summary.className='bedding-worker-summary';
+ summary.innerHTML=`<div class="bedding-batch-head"><div><h4>工人訂購清單</h4><div class="mini-note">每位工人的實際品項與數量直接顯示，個別調整才展開。</div></div><div class="actions"><button type="button" data-bedding-toggle-matrix="1">完整品項矩陣</button><span class="bedding-single-add"></span></div></div><div class="table-wrap"><table class="bedding-worker-table"><thead><tr><th><input type="checkbox" class="bedding-select-workers" aria-label="全選工人"></th><th>工人姓名</th><th>訂購內容</th><th>小計</th><th>操作</th></tr></thead><tbody></tbody></table></div><div class="bedding-workers-total right" style="font-weight:850;color:#8e5935;margin-top:9px"></div>`;
+ const add=$('#addWorkerGroupBtn',bulk);if(add)$('.bedding-single-add',summary).appendChild(add);
+ holder.before(preset,layout);layout.append(summary,holder);const matrix=document.createElement('div');matrix.className='bedding-matrix-panel hidden';layout.after(matrix);
+ modal.__beddingBatchMode='order';modal.__beddingBaseline=new Map();
+ modal.addEventListener('change',e=>{
+   const el=e.target;if(el.matches('.bedding-worker-check')){if(el.checked)modal.__beddingSelected.add(el.dataset.workerId);else modal.__beddingSelected.delete(el.dataset.workerId);updateBeddingSelected(modal);}
+   if(el.matches('.bedding-select-workers')){modal.__beddingSelected=new Set(el.checked?beddingWorkerCards(modal).map(c=>c.dataset.groupId):[]);$all('.bedding-worker-check',modal).forEach(x=>x.checked=el.checked);updateBeddingSelected(modal);}
+ });
+ modal.addEventListener('click',e=>{
+   const b=e.target.closest('button');if(!b)return;
+   if(b.dataset.beddingBatchMode){modal.__beddingBatchMode=b.dataset.beddingBatchMode;$all('[data-bedding-batch-mode]',modal).forEach(x=>x.classList.toggle('active',x===b));return;}
+   if(b.dataset.beddingBasic||b.dataset.beddingClear){const useBasic=!!b.dataset.beddingBasic;$all('.bedding-preset-check',modal).forEach(x=>x.checked=useBasic&&base.has(x.dataset.presetCode));$all('.bedding-preset-qty',modal).forEach(x=>x.value=String(useBasic&&base.has(x.dataset.presetQty)?1:0));return;}
+   if(b.dataset.beddingApply){
+     const cards=beddingWorkerCards(modal).filter(c=>b.dataset.beddingApply==='all'||modal.__beddingSelected?.has(c.dataset.groupId));
+     if(!cards.length)return toast('請先選擇要套用品項的工人');
+     const selected=$all('.bedding-preset-check:checked',modal);if(!selected.length)return toast('請勾選要套用的寢具品項');
+     const field=modal.__beddingBatchMode==='stock'?'.line-use-stock':'.line-order';
+     cards.forEach(c=>{const baseline=modal.__beddingBaseline.get(c.dataset.groupId)||new Set();selected.forEach(x=>{const code=x.dataset.presetCode,qty=$all('.bedding-preset-qty',modal).find(n=>n.dataset.presetQty===code),tr=beddingWorkerLine(c,code),input=tr?$(field,tr):null;if(input){const n=Math.max(0,Math.floor(num(qty?.value)));input.value=String(n);if(n>0)baseline.add(code);}});modal.__beddingBaseline.set(c.dataset.groupId,baseline);});
+     applyEmployerPaymentRule(modal);refreshBeddingWorkerOverview(modal);toast(`已更新 ${cards.length} 位工人，其他品項未變更`);return;
+   }
+   if(b.dataset.beddingEditWorker){modal.__beddingActive=modal.__beddingActive===b.dataset.beddingEditWorker?null:b.dataset.beddingEditWorker;refreshBeddingWorkerOverview(modal);return;}
+   if(b.dataset.beddingCloseWorker){modal.__beddingActive=null;refreshBeddingWorkerOverview(modal);return;}
+   if(b.dataset.workerQtyMode){const c=b.closest('.worker-card');if(c){c.dataset.qtyMode=b.dataset.workerQtyMode;$all('[data-worker-qty-mode]',c).forEach(x=>x.classList.toggle('active',x===b));}return;}
+   if(b.dataset.workerDetails){const c=b.closest('.worker-card');if(c){c.dataset.details=c.dataset.details==='yes'?'no':'yes';b.classList.toggle('active',c.dataset.details==='yes');}return;}
+   if(b.dataset.beddingToggleMatrix){modal.__beddingMatrixOpen=!modal.__beddingMatrixOpen;renderBeddingWorkerMatrix(modal);return;}
+   if(b.dataset.beddingMatrixMode){modal.__beddingMatrixMode=b.dataset.beddingMatrixMode;renderBeddingWorkerMatrix(modal);return;}
+   if(['bulkAddWorkersBtn','applyWorkerMetaBtn','copyFirstItemsBtn','addWorkerGroupBtn','applyBasicSet'].includes(b.id)||b.matches('.card-basic-set,.card-clear-items,.remove-worker-card'))setTimeout(()=>refreshBeddingWorkerOverview(modal),0);
+ });
+ modal.addEventListener('input',e=>{
+   const el=e.target;if(el.matches('.bedding-matrix-qty')){
+     const card=beddingWorkerCards(modal).find(c=>c.dataset.groupId===el.dataset.matrixWorker),tr=card&&beddingWorkerLine(card,el.dataset.matrixItem);
+     if(tr){const target=$(modal.__beddingMatrixMode==='stock'?'.line-use-stock':'.line-order',tr);if(target)target.value=String(Math.max(0,Math.floor(num(el.value))));applyEmployerPaymentRule(modal);refreshBeddingWorkerOverview(modal,false);const cell=$all('.bedding-matrix-subtotal',modal).find(x=>x.dataset.workerTotal===el.dataset.matrixWorker);if(cell)cell.textContent=money(beddingWorkerTotal(card));}return;
+   }
+   if(el.matches('.wg-name,.wg-nationality,.wg-entryDate,.line-order,.line-use-stock,.line-add,.line-return,.line-price'))refreshBeddingWorkerOverview(modal);
+   else if(el.matches('#f_employer,#f_paymentTarget,#f_isStockOrder'))refreshBeddingFormSummary(modal);
+ });
+ modal.addEventListener('change',e=>{if(e.target.matches('.wg-nationality,.wg-entryDate,.line-order,.line-use-stock,.line-price,#f_isStockOrder,#f_paymentTarget'))refreshBeddingWorkerOverview(modal);});
+ modal.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.bedding-matrix-qty')){e.preventDefault();const same=$all('.bedding-matrix-qty',modal).filter(x=>x.dataset.matrixItem===e.target.dataset.matrixItem);const next=same[same.indexOf(e.target)+1];if(next){next.focus();next.select();}}});
+}
+function enhanceBeddingOrderForm(modal){
+ modal.classList.add('bedding-order-modal');const body=$('.modal-body',modal);if(!body)return;
+ const sections=Array.from(body.children).filter(el=>el.classList.contains('form-section'));if(!sections.length)return;
+ const base=sections[0],grid=$('.grid',base),employer=$('.employer-field',base);if(grid&&employer)grid.prepend(employer);
+ const bike=$('.bike-delivery-panel',modal);if(bike){const details=document.createElement('details');details.className=bike.className;details.style.cssText=bike.style.cssText;const sum=document.createElement('summary');sum.textContent='腳踏車訂購單專用送貨資訊（選填）';bike.querySelector('h4')?.remove();details.appendChild(sum);while(bike.firstChild)details.appendChild(bike.firstChild);details.open=$all('input,select',details).some(x=>String(x.value||'').trim());bike.replaceWith(details);}
+ const nav=document.createElement('div');nav.className='bedding-form-nav';const labels=['基本資料','發票與送貨','訂購狀態','工人與品項','特殊訂購','備註與確認'];nav.innerHTML=labels.map((s,i)=>`<button type="button" data-bedding-nav="${i}">${esc(s)}</button>`).join('');
+ const layout=document.createElement('div');layout.className='bedding-form-layout';const main=document.createElement('div');main.className='bedding-form-main';const side=document.createElement('aside');side.className='bedding-form-summary';
+ body.prepend(nav,layout);layout.append(main,side);sections.forEach(s=>main.appendChild(s));
+ nav.addEventListener('click',e=>{const b=e.target.closest('[data-bedding-nav]');if(!b)return;const i=Number(b.dataset.beddingNav);const target=i===0?sections[0]:i===1?sections[1]:i===2?sections[2]:i===3?($('#f_isStockOrder',modal)?.checked?$('.stock-item-section',modal):$('.worker-order-section',modal)):i===4?$('.special-bed-section:not(.hidden)',modal):sections[sections.length-1];target?.scrollIntoView({block:'start',behavior:'smooth'});});
+ setupBeddingBatchUI(modal);refreshBeddingFormSummary(modal);
+}
 function bindOrderEntryUX(modal){
   $all('.worker-card',modal).forEach(updateEntrySummary);
+  refreshBeddingWorkerOverview(modal);
 }
 
 function parseWorkerNames(value){
@@ -2343,24 +2492,14 @@ function deleteOrder(id){
 }
 
 function renderRecords(root){
-  const q = (state.filters.records || '').trim().toLowerCase();
-  const hideClosed = !!state.filters.hideClosed;
-  const orders = state.orders.filter(o=>{
-    const hit = !q || [o.orderNo,o.dept,o.staff,o.employer,o.worker,o.nationality,entryDateDisplay(o),displayStatus(o),itemSummary(o),deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
-    const show = !hideClosed || !['對帳完成','帳務錯誤'].includes(displayStatus(o));
-    return hit && show;
-  }).sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||'')) || String(b.orderNo||'').localeCompare(String(a.orderNo||'')));
-  root.innerHTML = `
-    <div class="toolbar"><div class="toolbar-left"><input id="recordsSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單 / 部門 / 承辦 / 雇主 / 工人 / 品項" value="${esc(state.filters.records||'')}"><label class="checkline"><input type="checkbox" id="hideClosedRecords" ${hideClosed?'checked':''}><strong>隱藏對帳完成 / 帳務錯誤</strong></label></div><div class="toolbar-right">${exportDateFilterHTML()}<button id="exportRecordsBtn">匯出詳細 CSV</button></div></div>
-    <div class="card plain">
-      <div class="card-title"><h2>訂購紀錄</h2><span class="subtle">點選訂購單號即可查看；其他操作請進入訂單後使用</span></div>
-      ${orders.length ? `<div class="table-wrap"><table class="record-table adaptive-table"><thead><tr><th class="dept-staff-col">部門 / 承辦</th><th class="current-status-col">目前狀況</th><th>訂購單 / 雇主 / 工人</th><th class="entry-date-col">入境日</th><th class="nationality-col">國籍</th><th class="items-cell">訂購／異動品項</th><th>退貨狀況</th><th class="fit-col">金額</th></tr></thead><tbody>${orders.map(o=>workerRecordHTML(o)).join('')}</tbody></table></div>` : `<div class="empty">尚無訂購紀錄。</div>`}
-    </div>`;
-  bindStableSearchInput('recordsSearch','records',renderRecords,root);
-  $('#hideClosedRecords')?.addEventListener('change',e=>{state.filters.hideClosed=e.target.checked;save();renderRecords(root);});
-  $('#exportRecordsBtn')?.addEventListener('click', exportRecordsCSV);
-  bindExportDateFilter(renderRecords, root);
-  $all('[data-record-act="view"]').forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.id)));
+ const q=(state.filters.records||'').trim().toLowerCase(),hideClosed=!!state.filters.hideClosed;
+ const orders=state.orders.filter(o=>{const hit=!q||[o.orderNo,o.dept,o.staff,o.employer,o.worker,o.nationality,entryDateDisplay(o),displayStatus(o),itemSummary(o),deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));return hit&&(!hideClosed||!['對帳完成','帳務錯誤'].includes(displayStatus(o)));}).sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||''))||String(b.orderNo||'').localeCompare(String(a.orderNo||'')));
+ root.innerHTML=`<h1 class="bedding-page-heading">訂購紀錄</h1><div class="toolbar"><div class="toolbar-left"><input id="recordsSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單／部門／承辦／雇主／工人／品項" value="${esc(state.filters.records||'')}"><label class="checkline"><input type="checkbox" id="hideClosedRecords" ${hideClosed?'checked':''}><strong>隱藏對帳完成／帳務錯誤</strong></label></div><div class="toolbar-right">${exportDateFilterHTML()}<button id="exportRecordsBtn">匯出詳細 CSV</button></div></div><div class="card plain"><div class="card-title"><h2>訂購紀錄</h2><span class="subtle">${orders.length} 筆｜點選「查看完整紀錄」檢視所有資訊</span></div>${orders.length?`<div class="bedding-card-list">${orders.map(o=>beddingOrderCardHTML(o,true)).join('')}</div>`:`<div class="empty">尚無訂購紀錄。</div>`}</div>`;
+ bindStableSearchInput('recordsSearch','records',renderRecords,root);
+ $('#hideClosedRecords')?.addEventListener('change',e=>{state.filters.hideClosed=e.target.checked;save();renderRecords(root);});
+ $('#exportRecordsBtn')?.addEventListener('click',exportRecordsCSV);
+ bindExportDateFilter(renderRecords,root);
+ $all('[data-record-act="view"]',root).forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.id)));
 }
 function workerRecordHTML(o){
   const specialOnly = isSpecialOnlyOrder(o);
@@ -3202,9 +3341,9 @@ function itemStatsHTML(orders=state.orders){
 function renderVersionInfo(root){
   root.innerHTML = `
     <div class="card plain">
-      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.20｜系統 Logo 更新</span></div>
+      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.21｜淺色訂購與批次改版</span></div>
       <div class="split">
-        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.20 已更新頁首、瀏覽器頁籤與手機捷徑 Logo，並以新檔名避免舊快取。</p></div>
+        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.21 訂購／訂購紀錄改為暖白卡片，新增批次套用、品項一覽與個別調整。</p></div>
         <div class="card" style="margin:0"><h3>資料提醒</h3><p class="mini-note">正式資料儲存在 Supabase，並會同步給其他開啟系統的人員。重大調整前仍建議下載備份 JSON。</p></div>
       </div>
     </div>
@@ -4129,7 +4268,7 @@ downloadOrderImage=async function(orderId){
 function renderConfigError(message=''){
   $('#app').innerHTML = `<div class="auth-shell"><div class="auth-card">
     <h1>FOR-e 寢具訂購</h1>
-    <div class="auth-subtitle">V4.18.20 Supabase 公開共用正式版</div>
+    <div class="auth-subtitle">V4.18.21 Supabase 公開共用正式版</div>
     <div class="auth-error">${esc(message || '尚未設定 VITE_SUPABASE_URL 與 VITE_SUPABASE_ANON_KEY，請先完成 .env.local 或 Vercel 環境變數。')}</div>
   </div></div>`;
 }
