@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOR-e寢具訂購 V4.18.21</title>
+  <title>FOR-e寢具訂購 V4.18.22</title>
   <meta name="theme-color" content="#c49767" />
   <link rel="icon" href="/favicon-v41820.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-v41820-32x32.png" />
@@ -442,6 +442,80 @@ body.bedding-light .link-btn{color:#8e5935}
 @media(max-width:1200px){.bedding-form-layout{grid-template-columns:minmax(0,1fr)}.bedding-form-summary{position:static;order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}.bedding-form-summary h3,.bedding-form-summary .mini-note{grid-column:1/-1}.bedding-summary-row{padding:5px 4px}.bedding-summary-total{font-size:18px;margin:0}.bedding-worker-layout.editing{grid-template-columns:minmax(0,1fr) minmax(290px,360px)}}
 @media(max-width:760px){.bedding-order-head{display:block}.bedding-order-head .prominent-amount{margin-top:7px}.bedding-order-meta{grid-template-columns:1fr 1fr;padding:8px}.bedding-order-meta>div{border:0;padding:4px}.bedding-order-meta>div:last-child{grid-column:1/-1}.bedding-order-actions{justify-content:flex-start}.bedding-order-modal .modal-body{padding:9px}.bedding-form-nav{position:static}.bedding-form-nav button{flex:1 1 95px}.bedding-form-summary{grid-template-columns:1fr 1fr}.bedding-order-modal .bulk-worker-panel .grid{grid-template-columns:1fr}.bedding-worker-layout.editing{grid-template-columns:1fr}.bedding-worker-layout.editing #workerCards{order:-1}.bedding-worker-table{min-width:490px}.bedding-worker-table th:nth-child(2){width:105px}.bedding-worker-table th:nth-child(5){width:83px}.bedding-preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bedding-order-modal .worker-card .order-entry-table{min-width:0!important}}
 
+/* V4.18.22 compact records and shared order details */
+.records-filters{display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px 12px;margin-bottom:10px}
+.records-filter-group{display:flex;flex-wrap:wrap;align-items:flex-end;gap:7px;min-width:0}
+.records-filter-group>label{display:grid;gap:4px;margin:0;font-size:12px;font-weight:700;color:#79675a}
+.records-filter-group>label select{width:auto;min-width:100px;font-size:14px;min-height:36px}
+.records-search-wrap{display:flex;align-items:flex-end;gap:6px;flex:1 1 320px;min-width:0;max-width:470px}
+.records-search-wrap input{min-width:0;flex:1;min-height:36px;font-size:14px}
+.records-filters .checkline{align-self:flex-end;margin:0;padding:8px 10px;min-height:36px;white-space:normal}
+.records-filter-group>.checkline{display:flex;align-items:center;gap:6px}.records-filter-group .checkline input{width:auto;min-height:0;accent-color:#ab744d}
+.records-filter-group .checkline strong{font-size:12px}
+.records-export{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap;margin-left:auto}
+.records-export .export-filter{gap:5px}.records-export .export-filter select,.records-export .export-filter input{font-size:13px;width:auto;min-width:90px}
+.records-countbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:9px 0 13px;color:#756354;font-size:13px}
+.records-countbar b{font-size:15px;color:#49372e}.records-countbar .records-active{color:#8e5935;overflow-wrap:anywhere}
+.records-grid{--reccols:minmax(150px,1.4fr) minmax(124px,.9fr) minmax(150px,1fr) minmax(240px,2.5fr) minmax(120px,.85fr) 76px;background:#fff;border:1px solid #e3d9cf;border-radius:12px;overflow:hidden}
+.records-grid-head,.records-row{display:grid;grid-template-columns:var(--reccols);gap:0;align-items:center}
+.records-grid-head{background:#f1e9df;color:#735946;font-weight:800;font-size:13px}
+.records-grid-head>div,.records-row>div{min-width:0;padding:10px 12px;overflow-wrap:anywhere}
+.records-row>div+div,.records-grid-head>div+div{border-left:1px solid #eee4da}
+.records-row{border-top:1px solid #e8ded3;font-size:14px;line-height:1.45}
+.records-row:nth-of-type(even){background:#fcfaf7}
+.records-row .record-employer{display:block;font-size:16px;font-weight:800;color:#49372e;line-height:1.3;margin-bottom:4px}
+.records-row .record-no{font-size:12px;color:#705b4d;display:inline-block;margin-right:3px;font-weight:650}
+.records-row .pill{font-size:11px;padding:2px 7px;white-space:nowrap}
+.records-row .record-worker-name{font-weight:750}.records-row .record-staff{color:#7b6a5f;font-size:13px;margin-top:4px}
+.records-row .bedding-order-people{margin:0;font-size:14px;color:#49372e}.records-row .bedding-order-people summary{font-weight:750}
+.records-row .record-dates{display:grid;gap:5px}.records-row .record-dates>div{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}.record-date-label{font-size:12px;color:#8b7868;min-width:26px}
+.records-row .record-item-chips{display:flex;gap:5px;flex-wrap:wrap}
+.records-row .record-item-chip{display:inline-flex;align-items:baseline;gap:4px;padding:3px 7px;background:#f4eee7;border:1px solid #eee4da;border-radius:6px;color:#5d493b;font-size:13px;line-height:1.35;max-width:100%}
+.records-row .record-item-chip b{color:#684b36;white-space:nowrap}
+.record-change-line{font-size:12px;margin-top:6px;padding:5px 8px;border-radius:6px;line-height:1.55;color:#995444;background:#fff0eb}
+.record-change-line.add{color:#8c602e;background:#fff3de}.record-change-line.stock{color:#776252;background:#f1ede8}
+.record-change-line b{font-weight:800}.record-change-detail{font-size:12px;color:#8e5935;margin-top:6px}.record-change-detail summary{cursor:pointer;font-weight:700}.record-change-detail ul{padding-left:18px;margin:5px 0 0;line-height:1.5;color:#715747}
+.records-row .prominent-amount b{font-size:18px!important;line-height:1.3}.records-row .prominent-amount .amount-category{font-size:11px;line-height:1.45;white-space:normal}
+.records-row .record-view-btn button{width:100%;font-size:13px;padding:7px 3px}
+.bedding-record-detail-modal{--bg:#f6f3ee;--panel:#fff;--panel2:#faf7f3;--field:#fff;--text:#49372e;--muted:#807166;--line:#e3d9cf;--accent:#ab744d;--accent2:#8e5935;--danger:#a95b4d;background:#fff!important;color:#49372e!important;border-color:#e3d9cf!important}
+.bedding-record-detail-modal .modal-head,.bedding-record-detail-modal .modal-foot{background:#fff;border-color:#e3d9cf;flex-wrap:wrap}
+.bedding-record-detail-modal .modal-head h2{color:#49372e}.bedding-record-detail-modal .modal-head .detail-head-status{display:inline-flex;gap:5px;align-items:center;flex-wrap:wrap;margin:0 auto 0 9px}
+.bedding-record-detail-modal .modal-body{background:#faf8f5;padding:17px;max-height:78vh}
+.bedding-record-detail-modal button{background:#fff!important;border-color:#d9c9ba!important;color:#684b36!important;box-shadow:none!important}
+.bedding-record-detail-modal button.primary{background:#ab744d!important;border-color:#ab744d!important;color:#fff!important}
+.bedding-record-detail-modal button.danger{background:#fff5f2!important;color:#a95b4d!important;border-color:#e8c6bf!important}
+.bedding-record-detail-modal #cancelModalBtn{margin-right:auto}
+.bedding-record-detail-modal .pill{background:#f4ebe1;color:#8c6041;border-color:#e4cdb8}
+.bedding-record-detail-modal .pill.ok{background:#ecece8;color:#656550;border-color:#dadbd0}
+.bedding-record-detail-modal .pill.warn{background:#fff0d8;color:#946022;border-color:#e8cda0}
+.bedding-record-detail-modal .pill.bad{background:#fff0eb;color:#a45748;border-color:#e8c5bb}
+.detail-summary-hero{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 18px;border-radius:11px;background:#f3ece4;border:1px solid #e3d4c4;margin-bottom:12px}
+.detail-summary-hero .detail-employer{font-size:25px;line-height:1.25;font-weight:900;overflow-wrap:anywhere}
+.detail-summary-hero .detail-subtitle{color:#756052;font-size:13px;margin-top:5px}
+.detail-summary-hero .detail-total{text-align:right;flex-shrink:0}.detail-summary-hero .detail-total>strong{font-size:29px;line-height:1.15;font-weight:900;color:#8e5935;display:block}
+.detail-summary-hero .detail-amount-caption{font-size:12px;color:#79675a;margin-top:5px}
+.detail-info-columns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:17px}
+.detail-info-panel{border:1px solid #e3d9cf;border-radius:10px;overflow:hidden;background:#fff;min-width:0}
+.detail-info-panel h3{margin:0;background:#f1e8de;color:#79543a;padding:9px 13px;font-size:15px}
+.detail-info-panel dl{margin:0;padding:4px 12px}.detail-info-row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;border-bottom:1px solid #eee6de;padding:8px 0;font-size:14px;line-height:1.45}.detail-info-row:last-child{border-bottom:0}
+.detail-info-row dt{margin:0;color:#817066;font-size:12px;font-weight:700}.detail-info-row dd{margin:0;color:#49372e;font-weight:600;overflow-wrap:anywhere;white-space:pre-wrap}
+.detail-info-row dd.detail-missing{color:#a19083;font-weight:500}
+.bedding-record-detail-modal .section-title,.bedding-record-detail-modal .record-worker-section h4{color:#79543a;font-size:16px}
+.bedding-record-detail-modal table{background:#fff;border-color:#e3d9cf}
+.bedding-record-detail-modal th{background:#f1e9df;color:#735946}.bedding-record-detail-modal td{color:#49372e}
+.bedding-record-detail-modal tr:nth-child(even) td{background:#fcfaf7}
+.bedding-record-detail-modal .return-detail-block,.bedding-record-detail-modal .worker-change-block{background:#fff4ef;border-color:#e7c6bb}
+.bedding-record-detail-modal .return-detail-block .section-title,.bedding-record-detail-modal .return-plain,.bedding-record-detail-modal .matrix-cell .return-line{color:#a55749}
+.bedding-record-detail-modal .return-status.full,.bedding-record-detail-modal .return-status.partial{background:#fff0eb;color:#a55749;border-color:#e8c5bb}
+.bedding-record-detail-modal .return-status.none{background:#f5eee7;color:#86563c;border-color:#e2cbb7}
+.bedding-record-detail-modal .worker-item-matrix th:first-child,.bedding-record-detail-modal .worker-item-matrix td:first-child{background:#f7f0e8}
+.bedding-record-detail-modal .matrix-cell .order-qty,.bedding-record-detail-modal .matrix-cell .mini,.bedding-record-detail-modal .matrix-cell .stock-line,.bedding-record-detail-modal .matrix-cell .remaining-line,.bedding-record-detail-modal .matrix-item-price{color:#8e5935}
+.bedding-record-detail-modal .empty{background:#f7f2ec;border-color:#e3d9cf}
+.detail-foot-summary{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px;margin-top:10px;border-top:1px solid #e3d9cf}
+.detail-foot-summary .detail-bottom-total{font-weight:850;color:#8e5935;font-size:19px}.detail-foot-summary .subtle{font-size:12px}
+@media(max-width:1050px){.records-grid{border:0;background:none;border-radius:0;display:grid;gap:9px}.records-grid-head{display:none}.records-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;border:1px solid #e3d9cf;border-radius:10px;background:#fff!important;padding:3px 5px}.records-row>div{padding:9px 10px}.records-row>div+div{border-left:none}.records-row>div[data-label]::before{content:attr(data-label);display:block;font-size:11px;color:#8b7868;margin-bottom:4px;font-weight:650}.records-row .record-items{grid-column:1/-1;border-top:1px solid #eee4da}.records-row .record-view-btn{align-self:end}.records-row .record-view-btn button{max-width:150px}.records-export{margin-left:0}}
+@media(max-width:600px){.records-filters{gap:9px}.records-search-wrap{max-width:none;flex-basis:100%}.records-filter-group>label select{min-width:85px}.records-filter-group{gap:6px}.records-export{width:100%;justify-content:flex-start}.detail-info-columns{grid-template-columns:1fr}.detail-summary-hero{align-items:flex-start;flex-direction:column;gap:10px;padding:12px}.detail-summary-hero .detail-total{text-align:left}.detail-info-row{grid-template-columns:96px minmax(0,1fr);gap:7px}.bedding-record-detail-modal .modal-body{padding:10px}.bedding-record-detail-modal .modal-head .detail-head-status{margin-left:0}.bedding-record-detail-modal #cancelModalBtn{margin-right:0}.records-row .record-employer{font-size:14px}}
+
   </style>
 </head>
 <body>
@@ -609,6 +683,7 @@ function applyEmployerPaymentRule(modal){
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
 const accountingStatusOptions = ['待對帳','對帳完成','帳務錯誤'];
 const versionNotes = [
+  {version:'V4.18.22', date:'2026/12/02', title:'訂購紀錄緊湊清單及訂單明細改版', items:['依訂購年份、月份篩選，支援雇主與入境日雙向排序','顯示目前和全部筆數，可清除搜尋或重設篩選','每筆訂單顯示品項及有效數量，退貨／加買有異動才顯示，可展開個別明細','訂單明細採摘要及雙欄資訊，原有操作及資料同步防護不變']},
   {version:'V4.18.21', date:'2026/12/02', title:'淺色訂購介面與批次工人訂購改版', items:['寢具訂購與訂購紀錄改為暖白卡片式介面','新增訂購單加入段落導覽及即時訂購摘要','工人寢具可批次套用，清單直接顯示實際品項與數量','個別調整及完整品項矩陣皆使用簡約數字輸入，保留原訂單儲存結構']},
   {version:'V4.18.20', date:'2026/11/26', title:'系統 Logo 更新', items:['頁首 Logo 更新為寢具專用圖示','同步更新瀏覽器頁籤圖示與手機捷徑圖示','採用新檔名避免瀏覽器快取持續顯示舊 Logo']},
   {version:'V4.18.19', date:'2026/11/18', title:'支付對象列印一致性修正', items:['修正表單選擇仲介支付後，儲存時又被品項規則改回工人支付的問題','人工確認並儲存的支付對象優先於自動品項規則','訂購單表頭與品項支付對象統一使用最後儲存值']},
@@ -896,7 +971,7 @@ function parseCompanyInvoiceSettings(text){
 
 const defaultState = () => ({
   currentPage:'orders',
-  filters:{orders:'', records:'', accounting:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
+  filters:{orders:'', records:'', recordsYear:'', recordsMonth:'', recordsSort:'order-desc', accounting:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
   settings:{
     departments:['一部','二部'],
     staff:['貝貝','阿金','明明'],
@@ -1553,7 +1628,7 @@ function toast(msg){
   setTimeout(()=>t.classList.remove('show'),2200);
 }
 
-function bindStableSearchInput(inputId, filterKey, renderFn, root){
+function bindStableSearchInput(inputId, filterKey, renderFn, root, persistFn=save){
   const input=$('#'+inputId);
   if(!input) return;
   let isComposing=false;
@@ -1565,10 +1640,10 @@ function bindStableSearchInput(inputId, filterKey, renderFn, root){
     state.filters[filterKey]=value;
     clearTimeout(renderTimer);
     const execute=()=>{
-      if(isComposing) return;
+      if(isComposing || !input.isConnected) return;
       const start=input.selectionStart ?? value.length;
       const end=input.selectionEnd ?? start;
-      save();
+      persistFn();
       renderFn(root);
       requestAnimationFrame(()=>{
         const next=$('#'+inputId);
@@ -1609,8 +1684,9 @@ function bindStableSearchInput(inputId, filterKey, renderFn, root){
   input.addEventListener('paste',()=>{ isComposing=false; });
   input.addEventListener('blur',()=>{
     isComposing=false;
+    if(!input.isConnected) return;
     state.filters[filterKey]=input.value;
-    save();
+    persistFn();
   });
 }
 
@@ -1624,7 +1700,7 @@ function render(){
     <div class="app">
       <header class="app-header">
         <div class="brandbar">
-          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.21 Supabase 公開共用版</small></div></div>
+          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.22 Supabase 公開共用版</small></div></div>
           <div class="rolebar">
             <span class="sync-dot" id="syncDot"></span><span class="sync-label" id="syncLabel">已同步</span>
             <span class="version-badge">免登入｜全部功能</span>
@@ -2506,15 +2582,97 @@ function deleteOrder(id){
   save(); closeModal(); toast('已刪除，可於控管資訊救回'); render();
 }
 
+function recordDateKey(value){
+  const m=String(value||'').trim().match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:$|[T\s])/);
+  return m && Number(m[2])>=1 && Number(m[2])<=12 && Number(m[3])>=1 && Number(m[3])<=31 ? `${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`:'';
+}
+function recordEntrySortKey(o){
+  if(o.isStockOrder||isSpecialOnlyOrder(o)) return '';
+  const dates=(Array.isArray(o.workerGroups)&&o.workerGroups.length?o.workerGroups.map(g=>g.entryDate||o.entryDate):[o.entryDate]).map(recordDateKey).filter(Boolean).sort();
+  return dates[0]||'';
+}
+function recordSortOptions(){
+  return [['order-desc','訂購日：新到舊'],['order-asc','訂購日：舊到新'],['employer-asc','雇主：正向'],['employer-desc','雇主：反向'],['entry-asc','入境日：早到晚'],['entry-desc','入境日：晚到早']];
+}
+function filterRecordOrders(orders,filters){
+  const q=String(filters.records||'').trim().toLowerCase();
+  const year=String(filters.recordsYear||''),month=String(filters.recordsMonth||'');
+  const sort=recordSortOptions().some(([key])=>key===filters.recordsSort)?filters.recordsSort:'order-desc';
+  const compare=(a,b,dir=1)=>!a&&!b?0:!a?1:!b?-1:dir*a.localeCompare(b,'zh-Hant-TW',{numeric:true,sensitivity:'base'});
+  const rows=orders.filter(o=>{
+    const date=recordDateKey(o.orderDate);
+    if(year && date.slice(0,4)!==year) return false;
+    if(month && date.slice(5,7)!==month) return false;
+    if(filters.hideClosed && ['對帳完成','帳務錯誤'].includes(displayStatus(o))) return false;
+    if(!q) return true;
+    const historyItems=(o.items||[]).filter(positiveLineQty).map(l=>itemLabel(l.code));
+    return [o.orderNo,o.dept,o.staff,o.overseasStaff,o.employer,o.worker,...orderWorkers(o),o.nationality,nationalityDisplay(o),entryDateDisplay(o),dateSlash(o.orderDate),displayStatus(o),itemSummary(o),...historyItems,deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
+  }).map(o=>({o,orderDate:recordDateKey(o.orderDate),entry:sort.startsWith('entry-')?recordEntrySortKey(o):'',employer:String(o.employer||'').trim()}));
+  const dir=sort.endsWith('-desc')?-1:1;
+  return rows.sort((a,b)=>{
+    const primary=sort.startsWith('employer-')?compare(a.employer,b.employer,dir):sort.startsWith('entry-')?compare(a.entry,b.entry,dir):compare(a.orderDate,b.orderDate,dir);
+    return primary || compare(a.orderDate,b.orderDate,-1) || compare(String(a.o.orderNo||''),String(b.o.orderNo||''),-1);
+  }).map(r=>r.o);
+}
+function recordItemListHTML(o){
+  const lines=orderedLines(o.items||[]).filter(positiveLineQty);
+  const chips=lines.filter(l=>lineQty(l)>0).map(l=>`<span class="record-item-chip">${esc(itemLabel(l.code))} <b>×${lineQty(l)}</b></span>`).join('');
+  const returned=lines.filter(l=>isGeneralItem(l.code)&&num(l.returnQty)>0).map(l=>`${itemLabel(l.code)} ×${num(l.returnQty)}`);
+  const isAddOrder=String(o.note||'').includes('加買來源：');
+  const added=lines.filter(l=>num(l.addQty)>0||(isAddOrder&&num(l.orderQty)>0)).map(l=>`${itemLabel(l.code)} ×${num(l.addQty)+(isAddOrder?num(l.orderQty):0)}`);
+  const stock=lines.filter(l=>isGeneralItem(l.code)&&num(l.useStockQty)>0).map(l=>`${itemLabel(l.code)} ×${num(l.useStockQty)}`);
+  const changes=workerChangeDetails(o);
+  const addStock=changes.filter(r=>r.type==='加買拿庫存').reduce((map,r)=>{map.set(r.item,(map.get(r.item)||0)+num(r.qty));return map;},new Map());
+  const addStockText=Array.from(addStock.entries()).map(([item,qty])=>`${item} ×${qty}`);
+  const groups=[['退貨',returned,''],['加買',added.concat(addStockText.map(s=>`${s}（庫存）`)),'add'],['拿庫存',stock,'stock']];
+  const detail=changes.length?`<details class="record-change-detail"><summary>${changes.every(r=>r.type==='退貨入庫')?'退貨明細':'異動明細'}（${changes.length} 筆）</summary><ul>${changes.map(r=>`<li>${esc(r.worker)}｜${esc(r.item)}｜${esc(r.type)} ×${num(r.qty)}${r.note?`｜${esc(r.note)}`:''}</li>`).join('')}</ul></details>`:'';
+  return `<div class="record-item-chips">${chips||`<span class="muted">${returned.length?'無保留品項':'尚未填品項'}</span>`}</div>${groups.filter(([,items])=>items.length).map(([label,items,cls])=>`<div class="record-change-line ${cls}"><b>${label}：</b>${esc(items.join('、'))}</div>`).join('')}${detail}`;
+}
+function recordCompactRowHTML(o){
+  const names=orderWorkers(o), special=isSpecialOnlyOrder(o), noEntry=o.isStockOrder||special;
+  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:esc(names[0]||o.worker||'-');
+  return `<article class="records-row">
+    <div data-label="訂單／雇主"><strong class="record-employer">${esc(o.employer||'-')}</strong><span class="record-no">${esc(o.orderNo||'-')}</span>${statusPills(o)}</div>
+    <div data-label="工人／部門承辦"><div class="record-worker-name">${people}</div><div class="record-staff">${esc(o.dept||'-')}／${esc(o.overseasStaff||o.staff||'-')}</div></div>
+    <div class="record-dates" data-label="入境／訂購日"><div><span class="record-date-label">入境</span><span>${noEntry?'不適用':`${esc(entryDateDisplay(o)||'-')}　${esc(nationalityDisplay(o)||'')}`}</span></div><div><span class="record-date-label">訂購</span><span>${esc(dateSlash(o.orderDate)||'-')}</span></div></div>
+    <div class="record-items" data-label="購買品項／異動">${recordItemListHTML(o)}</div>
+    <div class="prominent-amount" data-label="訂單總額">${orderAmountBreakdownHTML(o)}</div>
+    <div class="record-view-btn"><button data-record-act="view" data-id="${esc(o.id)}" aria-label="查看完整紀錄 ${esc(o.orderNo||'')}">查看</button></div>
+  </article>`;
+}
+function saveRecordView(){
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
+}
 function renderRecords(root){
- const q=(state.filters.records||'').trim().toLowerCase(),hideClosed=!!state.filters.hideClosed;
- const orders=state.orders.filter(o=>{const hit=!q||[o.orderNo,o.dept,o.staff,o.employer,o.worker,o.nationality,entryDateDisplay(o),displayStatus(o),itemSummary(o),deliveryContact(o),deliveryAddress(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));return hit&&(!hideClosed||!['對帳完成','帳務錯誤'].includes(displayStatus(o)));}).sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||''))||String(b.orderNo||'').localeCompare(String(a.orderNo||'')));
- root.innerHTML=`<h1 class="bedding-page-heading">訂購紀錄</h1><div class="toolbar"><div class="toolbar-left"><input id="recordsSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋訂購單／部門／承辦／雇主／工人／品項" value="${esc(state.filters.records||'')}"><label class="checkline"><input type="checkbox" id="hideClosedRecords" ${hideClosed?'checked':''}><strong>隱藏對帳完成／帳務錯誤</strong></label></div><div class="toolbar-right">${exportDateFilterHTML()}<button id="exportRecordsBtn">匯出詳細 CSV</button></div></div><div class="card plain"><div class="card-title"><h2>訂購紀錄</h2><span class="subtle">${orders.length} 筆｜點選「查看完整紀錄」檢視所有資訊</span></div>${orders.length?`<div class="bedding-card-list">${orders.map(o=>beddingOrderCardHTML(o,true)).join('')}</div>`:`<div class="empty">尚無訂購紀錄。</div>`}</div>`;
- bindStableSearchInput('recordsSearch','records',renderRecords,root);
- $('#hideClosedRecords')?.addEventListener('change',e=>{state.filters.hideClosed=e.target.checked;save();renderRecords(root);});
- $('#exportRecordsBtn')?.addEventListener('click',exportRecordsCSV);
- bindExportDateFilter(renderRecords,root);
- $all('[data-record-act="view"]',root).forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.id)));
+  const f=state.filters,orders=filterRecordOrders(state.orders,f);
+  const years=[...new Set(state.orders.map(o=>recordDateKey(o.orderDate).slice(0,4)).filter(Boolean).concat(f.recordsYear?[String(f.recordsYear)]:[]))].sort().reverse();
+  const monthList=Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0'));
+  const active=[f.records?`搜尋：${f.records}`:'',f.recordsYear?`${f.recordsYear} 年`:'',f.recordsMonth?`${Number(f.recordsMonth)} 月`:'',f.hideClosed?'已隱藏對帳完成／帳務錯誤':''].filter(Boolean);
+  const options=(rows,selected)=>rows.map(([value,label])=>`<option value="${esc(value)}" ${String(selected||'')===value?'selected':''}>${esc(label)}</option>`).join('');
+  root.innerHTML=`<h1 class="bedding-page-heading">訂購紀錄</h1>
+    <div class="records-filters">
+      <div class="records-search-wrap"><input id="recordsSearch" type="search" autocomplete="off" spellcheck="false" aria-label="搜尋訂購單／部門／承辦／雇主／工人／品項" placeholder="搜尋訂購單／雇主／工人／品項" value="${esc(f.records||'')}"><button class="primary" id="clearRecordsSearch" ${f.records?'':'disabled'}>清除搜尋</button></div>
+      <div class="records-filter-group">
+        <label>訂購年份<select id="recordsYear">${options([['','全部年份'],...years.map(y=>[y,`${y} 年`])],f.recordsYear)}</select></label>
+        <label>訂購月份<select id="recordsMonth">${options([['','全部月份'],...monthList.map(m=>[m,`${Number(m)} 月`])],f.recordsMonth)}</select></label>
+        <label>排序方式<select id="recordsSort" title="多位工人依最早入境日排序，無入境日的訂單置底">${options(recordSortOptions(),f.recordsSort||'order-desc')}</select></label>
+        <label class="checkline"><input type="checkbox" id="hideClosedRecords" ${f.hideClosed?'checked':''}><strong>隱藏對帳完成／帳務錯誤</strong></label>
+      </div>
+      <div class="records-export">${exportDateFilterHTML()}<button id="exportRecordsBtn">匯出詳細 CSV</button></div>
+    </div>
+    <div class="records-countbar"><div>顯示 <b>${orders.length}</b> 筆／共 <b>${state.orders.length}</b> 筆${active.length?`　<span class="records-active">｜${esc(active.join('　／　'))}</span>`:''}</div>${active.length?'<button class="small ghost" id="resetRecordFilters">重設篩選</button>':''}</div>
+    ${orders.length?`<div class="records-grid"><div class="records-grid-head" aria-hidden="true"><div>訂單／雇主</div><div>工人／部門承辦</div><div>入境／訂購日</div><div>購買品項／異動</div><div>訂單總額</div><div>操作</div></div>${orders.map(recordCompactRowHTML).join('')}</div>`:`<div class="empty">${state.orders.length?'沒有符合篩選條件的訂購紀錄，請清除或重設篩選。':'尚無訂購紀錄。'}</div>`}`;
+  bindStableSearchInput('recordsSearch','records',renderRecords,root,saveRecordView);
+  const refresh=()=>{saveRecordView();renderRecords(root);};
+  $('#clearRecordsSearch',root)?.addEventListener('click',()=>{f.records='';refresh();$('#recordsSearch',root)?.focus();});
+  $('#resetRecordFilters',root)?.addEventListener('click',()=>{Object.assign(f,{records:'',recordsYear:'',recordsMonth:'',hideClosed:false,recordsSort:'order-desc'});refresh();});
+  for(const [id,key] of [['recordsYear','recordsYear'],['recordsMonth','recordsMonth'],['recordsSort','recordsSort']]){
+    $('#'+id,root)?.addEventListener('change',e=>{f[key]=e.target.value;refresh();});
+  }
+  $('#hideClosedRecords',root)?.addEventListener('change',e=>{f.hideClosed=e.target.checked;refresh();});
+  $('#exportRecordsBtn',root)?.addEventListener('click',exportRecordsCSV);
+  bindExportDateFilter(renderRecords,root);
+  $all('[data-record-act="view"]',root).forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.id)));
 }
 function workerRecordHTML(o){
   const specialOnly = isSpecialOnlyOrder(o);
@@ -2668,7 +2826,7 @@ function openAddFromStockModal(orderId){
 function openRecordDetailModal(orderId){
   const o=state.orders.find(x=>x.id===orderId); if(!o) return;
   showModal(`訂單明細｜${o.orderNo}`, recordDetailHTML(o), {
-    width:'1120px',
+    width:'1160px',
     footer:`<button id="cancelModalBtn">關閉</button>
       <button id="addBuyFromRecordBtn" ${can('orderWrite')?'':'disabled'}>加買</button>
       <button class="return-btn" id="returnFromRecordBtn" ${(can('orderWrite')&&hasEditableReturnItems(o))?'':'disabled'}>${hasReturn(o)?'修改退貨入庫':'退貨入庫'}</button>
@@ -2677,6 +2835,8 @@ function openRecordDetailModal(orderId){
       <button id="editFromRecordBtn" ${can('orderWrite')?'':'disabled'}>修改</button>
       <button class="danger" id="deleteFromRecordBtn" ${can('orderWrite')?'':'disabled'}>刪除</button>`,
     onOpen:(modal)=>{
+      modal.classList.add('bedding-record-detail-modal');
+      $('.modal-head h2',modal)?.insertAdjacentHTML('afterend',`<div class="detail-head-status">${statusPills(o)}<span class="pill">會計：${esc(o.accountingStatus||'未轉入')}</span></div>`);
       $('#cancelModalBtn',modal).addEventListener('click',closeModal);
       $('#addBuyFromRecordBtn',modal)?.addEventListener('click',()=>openAddPurchaseFlow(orderId));
       $('#returnFromRecordBtn',modal)?.addEventListener('click',()=>{closeModal();openReturnToStockModal(orderId);});
@@ -2691,6 +2851,16 @@ function specialRecordItemRow(l){
   const it=getItem(l.code);
   return `<tr><td><b>${esc(it.name)}</b><br><span class="muted">${esc(it.spec||'')}</span></td><td class="right">${money(l.price)}</td><td class="right">${num(l.orderQty)}</td><td class="right"><b>${money(lineAmount(l))}</b></td><td>${esc(l.note||'')}</td></tr>`;
 }
+function recordDetailOverviewHTML(o){
+  const special=isSpecialOnlyOrder(o), noEntry=o.isStockOrder||special;
+  const badge=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':`${orderWorkers(o).length||0} 位工人`;
+  const missing=(value,fallback)=>value?{value,missing:false}:{value:fallback,missing:true};
+  const rows=(pairs)=>pairs.map(([label,details])=>{const d=typeof details==='object'?details:{value:details,missing:false};return `<div class="detail-info-row"><dt>${esc(label)}</dt><dd ${d.missing?'class="detail-missing"':''}>${esc(d.value||'-')}</dd></div>`;}).join('');
+  const orderInfo=[['訂購日',missing(dateSlash(o.orderDate),'未填寫')],['收貨日',missing(dateSlash(o.receivedDate),'尚未收貨')],['請款日',missing(dateSlash(o.billingDate),'尚未請款')],['公司別',missing(o.companyTitle,'未填寫')],['發票開立抬頭',missing(orderInvoiceTitle(o),'未填寫')],['支付對象',missing(paymentTargetLabel(effectivePaymentTarget(o)),'未填寫')]];
+  const deliveryInfo=[['工人',noEntry?'不適用':missing(orderWorkers(o).join('、')||o.worker,'未填寫')],['國籍／入境日',noEntry?'不適用':missing([nationalityDisplay(o),entryDateDisplay(o)].filter(Boolean).join('／'),'未填寫')],['收貨聯絡人',missing(deliveryContact(o),'未填寫')],['送貨地點',missing(o.deliveryPlace,'未填寫')],['送貨地址',missing(deliveryAddress(o),'未填寫')]];
+  return `<div class="detail-summary-hero"><div><div class="detail-employer">${esc(o.employer||'-')}</div><div class="detail-subtitle">${esc(o.dept||'-')}／${esc(o.staff||'-')}　·　${esc(badge)}</div></div><div class="detail-total"><span class="subtle">訂單總額</span><strong>${money(orderAmount(o))}</strong><div class="detail-amount-caption">寢具及用品 ${money(orderBeddingAmount(o))}　腳踏車 ${money(orderBicycleAmount(o))}</div></div></div>
+    <div class="detail-info-columns"><section class="detail-info-panel"><h3>訂單資訊</h3><dl>${rows(orderInfo)}</dl></section><section class="detail-info-panel"><h3>送貨資訊</h3><dl>${rows(deliveryInfo)}</dl></section></div>`;
+}
 function recordDetailHTML(o){
   const lines = orderedLines(o.items||[]).filter(l=>lineQty(l)>0 || supplierQty(l)>0 || (isGeneralItem(l.code) && (num(l.useStockQty)>0 || num(l.returnQty)>0 || num(l.addQty)>0)));
   const generalLines=lines.filter(l=>isGeneralItem(l.code));
@@ -2700,27 +2870,12 @@ function recordDetailHTML(o){
   const itemTable = generalTable || specialTable ? generalTable+specialTable : `<div class="empty">此筆尚未填寫品項。</div>`;
   const err = o.errorNotice ? `<span class="pill bad">${esc(o.errorNotice.type)}｜${esc(o.errorNotice.note||'')}</span>` : '<span class="muted">無</span>';
   const groupHTML = (!o.isStockOrder && orderWorkerGroups(o).length>1) ? workerItemMatrixHTML(o) : '';
-  return `<div class="record-meta">
-      <div class="meta-box"><span>部門 / 承辦</span><b>${esc(o.dept||'-')} / ${esc(o.staff||'-')}</b></div>
-      <div class="meta-box"><span>雇主</span><b>${esc(o.employer||'-')}</b></div>
-      <div class="meta-box"><span>工人</span><b>${(o.isStockOrder||isSpecialOnlyOrder(o))?'不適用':esc(orderWorkers(o).join('、')||'-')}</b></div>
-      <div class="meta-box"><span>國籍 / 入境日</span><b>${(o.isStockOrder||isSpecialOnlyOrder(o))?'不適用':`${esc(nationalityDisplay(o)||'-')} / ${esc(entryDateDisplay(o)||'-')}`}</b></div>
-      <div class="meta-box"><span>寢具及用品費用</span><b>${money(orderBeddingAmount(o))}</b></div><div class="meta-box"><span>腳踏車費用</span><b>${money(orderBicycleAmount(o))}</b></div><div class="meta-box"><span>總金額</span><b>${money(orderAmount(o))}</b></div>
-      <div class="meta-box"><span>訂購日期</span><b>${esc(dateSlash(o.orderDate)||'-')}</b></div>
-      <div class="meta-box"><span>收貨日</span><b>${esc(dateSlash(o.receivedDate)||'-')}</b></div>
-      <div class="meta-box"><span>請款日</span><b>${esc(dateSlash(o.billingDate)||'-')}</b></div>
-      <div class="meta-box"><span>目前狀態</span><b>${esc(displayStatus(o))}</b></div>
-      <div class="meta-box"><span>會計狀態</span><b>${esc(o.accountingStatus||'未轉入')}</b></div>
-      <div class="meta-box"><span>公司別</span><b>${esc(o.companyTitle||'-')}</b></div>
-      <div class="meta-box"><span>發票開立抬頭</span><b>${esc(orderInvoiceTitle(o)||'-')}</b></div>
-      <div class="meta-box"><span>收貨聯絡人</span><b>${esc(deliveryContact(o)||'-')}</b></div>
-      <div class="meta-box" style="grid-column:span 6"><span>送貨地點 / 地址</span><b>${esc(deliveryDisplay(o)||'-')}</b></div>
-    </div>
-    ${returnDetailHTML(o)}
+  return `${recordDetailOverviewHTML(o)}
     ${itemTable}
+    ${returnDetailHTML(o)}
     ${groupHTML}
     ${workerChangeHTML(o)}
-    <div style="margin-top:12px"><span class="subtle">帳務錯誤通知：</span>${err}</div>
+    <div class="detail-foot-summary"><div><span class="subtle">帳務錯誤通知：</span>${err}</div><div class="detail-bottom-total"><span class="subtle">訂單總額　</span>${money(orderAmount(o))}</div></div>
     ${o.note?`<div style="margin-top:8px"><span class="subtle">備註：</span>${esc(o.note)}</div>`:''}`;
 }
 
@@ -3356,9 +3511,9 @@ function itemStatsHTML(orders=state.orders){
 function renderVersionInfo(root){
   root.innerHTML = `
     <div class="card plain">
-      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.21｜淺色訂購與批次改版</span></div>
+      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.22｜緊湊紀錄與明細改版</span></div>
       <div class="split">
-        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.21 訂購／訂購紀錄改為暖白卡片，新增批次套用、品項一覽與個別調整。</p></div>
+        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.22 訂購紀錄新增年、月篩選、雇主及入境日排序；緊湊清單與分區式明細。</p></div>
         <div class="card" style="margin:0"><h3>資料提醒</h3><p class="mini-note">正式資料儲存在 Supabase，並會同步給其他開啟系統的人員。重大調整前仍建議下載備份 JSON。</p></div>
       </div>
     </div>
@@ -4283,7 +4438,7 @@ downloadOrderImage=async function(orderId){
 function renderConfigError(message=''){
   $('#app').innerHTML = `<div class="auth-shell"><div class="auth-card">
     <h1>FOR-e 寢具訂購</h1>
-    <div class="auth-subtitle">V4.18.21 Supabase 公開共用正式版</div>
+    <div class="auth-subtitle">V4.18.22 Supabase 公開共用正式版</div>
     <div class="auth-error">${esc(message || '尚未設定 VITE_SUPABASE_URL 與 VITE_SUPABASE_ANON_KEY，請先完成 .env.local 或 Vercel 環境變數。')}</div>
   </div></div>`;
 }
