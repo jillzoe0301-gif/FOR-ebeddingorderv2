@@ -603,7 +603,7 @@ function applyEmployerPaymentRule(modal){
   const rule=matchedEmployerPaymentRule(employer);
   const select=$('#f_paymentTarget',modal);
   const hint=$('#paymentRulePreview',modal);
-  if(rule && select) select.value=paymentTargets.includes(rule.target)?rule.target:'工人';
+  if(rule && select && !modal.__beddingManualPaymentTarget) select.value=paymentTargets.includes(rule.target)?rule.target:'工人';
   if(hint) hint.textContent=paymentRuleHint(employer);
 }
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
@@ -1779,6 +1779,8 @@ function openOrderModal(orderId){
       toggleStockOrderFields(modal);
       updateOrderNoPreview(modal, !!existing, order.id);
       updateInvoiceTitlePreview(modal);
+      modal.__beddingManualPaymentTarget=!!(existing&&order.paymentTargetManual===true);
+      modal.querySelector('#f_paymentTarget')?.addEventListener('change',()=>{modal.__beddingManualPaymentTarget=true;refreshBeddingFormSummary(modal);});
       applyEmployerPaymentRule(modal);
       enhanceBeddingOrderForm(modal);
       bindOrderEntryUX(modal);
@@ -2148,6 +2150,19 @@ function renderBeddingWorkerMatrix(modal){
  const cards=beddingWorkerCards(modal),mode=modal.__beddingMatrixMode||'order',cls=mode==='stock'?'.line-use-stock':'.line-order';
  panel.innerHTML=`<div class="bedding-batch-head"><h4>完整品項矩陣</h4><div class="bedding-mode"><button type="button" class="${mode==='order'?'active':''}" data-bedding-matrix-mode="order">訂購數量</button><button type="button" class="${mode==='stock'?'active':''}" data-bedding-matrix-mode="stock">拿庫存</button><button type="button" data-bedding-toggle-matrix="1">關閉</button></div></div><div class="mini-note">直接輸入數字，Enter 往下一位工人；個別單價及備註可於個別調整中修改。</div><div class="table-wrap"><table class="bedding-matrix-table"><thead><tr><th>工人姓名</th>${items.map(i=>`<th>${esc(shortBeddingItem(i.code))}</th>`).join('')}<th>小計</th></tr></thead><tbody>${cards.map(c=>`<tr><td>${esc($('.wg-name',c)?.value||'未填姓名')}</td>${items.map(i=>`<td><input class="bedding-matrix-qty" type="number" min="0" step="1" inputmode="numeric" data-matrix-worker="${esc(c.dataset.groupId)}" data-matrix-item="${esc(i.code)}" value="${num(beddingWorkerLine(c,i.code)?.querySelector(cls)?.value)}" aria-label="${esc($('.wg-name',c)?.value||'工人')} ${esc(i.name)}"></td>`).join('')}<td class="bedding-matrix-subtotal" data-worker-total="${esc(c.dataset.groupId)}">${money(beddingWorkerTotal(c))}</td></tr>`).join('')}</tbody></table></div>`;
 }
+function applyBeddingPresetToCards(cards,presets,mode,baselineMap){
+ const field=mode==='stock'?'.line-use-stock':'.line-order';
+ for(const card of cards){
+   const baseline=baselineMap.get(card.dataset.groupId)||new Set();
+   for(const preset of presets){
+     const tr=beddingWorkerLine(card,preset.code),input=tr?$(field,tr):null;
+     if(!input)continue;
+     const n=Math.max(0,Math.floor(num(preset.qty)));input.value=String(n);
+     if(n>0)baseline.add(preset.code);
+   }
+   baselineMap.set(card.dataset.groupId,baseline);
+ }
+}
 function setupBeddingBatchUI(modal){
  const section=$('.worker-order-section',modal),holder=$('#workerCards',modal),bulk=$('.bulk-worker-panel',modal);if(!section||!holder||!bulk)return;
  const items=state.settings.items.filter(i=>i.active!==false&&isGeneralItem(i));const base=new Set(['MATTRESS','QUILT','PILLOW','CLOSET','TOILETRIES']);
@@ -2174,8 +2189,8 @@ function setupBeddingBatchUI(modal){
      const cards=beddingWorkerCards(modal).filter(c=>b.dataset.beddingApply==='all'||modal.__beddingSelected?.has(c.dataset.groupId));
      if(!cards.length)return toast('請先選擇要套用品項的工人');
      const selected=$all('.bedding-preset-check:checked',modal);if(!selected.length)return toast('請勾選要套用的寢具品項');
-     const field=modal.__beddingBatchMode==='stock'?'.line-use-stock':'.line-order';
-     cards.forEach(c=>{const baseline=modal.__beddingBaseline.get(c.dataset.groupId)||new Set();selected.forEach(x=>{const code=x.dataset.presetCode,qty=$all('.bedding-preset-qty',modal).find(n=>n.dataset.presetQty===code),tr=beddingWorkerLine(c,code),input=tr?$(field,tr):null;if(input){const n=Math.max(0,Math.floor(num(qty?.value)));input.value=String(n);if(n>0)baseline.add(code);}});modal.__beddingBaseline.set(c.dataset.groupId,baseline);});
+     const presets=selected.map(x=>({code:x.dataset.presetCode,qty:$all('.bedding-preset-qty',modal).find(n=>n.dataset.presetQty===x.dataset.presetCode)?.value}));
+     applyBeddingPresetToCards(cards,presets,modal.__beddingBatchMode,modal.__beddingBaseline);
      applyEmployerPaymentRule(modal);refreshBeddingWorkerOverview(modal);toast(`已更新 ${cards.length} 位工人，其他品項未變更`);return;
    }
    if(b.dataset.beddingEditWorker){modal.__beddingActive=modal.__beddingActive===b.dataset.beddingEditWorker?null:b.dataset.beddingEditWorker;refreshBeddingWorkerOverview(modal);return;}
