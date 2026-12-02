@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOR-e寢具訂購 V4.18.24</title>
+  <title>FOR-e寢具訂購 V4.18.25</title>
   <meta name="theme-color" content="#c49767" />
   <link rel="icon" href="/favicon-v41820.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-v41820-32x32.png" />
@@ -692,6 +692,23 @@ body.bedding-light button.account-batch-toggle:hover{color:#8e5935!important}
 @media(max-width:900px){.accounting-page-overview{display:block}.accounting-page-overview .bedding-page-heading{margin-bottom:10px}.accounting-compact-overview .big-stat{min-width:105px;flex:1 1 120px}.accounting-compact-overview .big-stat b{font-size:20px!important}.accounting-compact-export{margin-left:0;justify-content:flex-start}.account-batch-summary{flex-basis:100%}.account-batch-compact-actions{justify-content:flex-start;width:100%}.account-batch-compact-actions button{font-size:12px}}
 @media(max-width:600px){.accounting-filter-search{flex-basis:100%;max-width:none}.accounting-filter-dates{width:100%}.accounting-filter-dates label{flex:1}.accounting-filter-dates select{width:100%}.accounting-compact-zone .accounting-zone-content{padding:8px}.accounting-compact-zone .accounting-zone-head{padding:9px 10px}.account-batch-compact-head{padding:8px}.account-batch-summary{gap:6px 9px}.account-batch-fact{font-size:12px}.account-batch-compact-actions button{flex:1 1 40%;white-space:normal}.account-batch-panel .batch-body{padding:7px}}
 
+/* V4.18.25 inventory and accounting detail tables */
+.stock-page-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.stock-page-head .bedding-page-heading{margin:0}.stock-page-actions{display:flex;gap:8px;flex-wrap:wrap}
+.stock-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+body.bedding-light .stock-stat{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;min-height:85px;padding:13px 18px;border:1px solid #ded6ca;border-radius:11px;background:#fff;color:#4e3b2d;text-align:left;box-shadow:0 2px 7px #523a2510}
+.stock-stat>span{font-size:13px;color:#786557}.stock-stat>b{font-size:27px;line-height:1.1;font-variant-numeric:tabular-nums}.stock-stat>b small{font-size:13px}
+body.bedding-light .stock-stat-attention{background:#fff5e6;border-color:#e0b77e;color:#925b25}.stock-stat .stock-stat-link{position:absolute;right:13px;bottom:13px;font-size:12px;color:#925b25}
+.stock-alert{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:#f8ead4;color:#865723;border:1px solid #ecd5ae;padding:9px 13px;border-radius:9px;margin-bottom:12px;font-size:13px;line-height:1.55}.stock-alert>span:nth-child(2){flex:1}.stock-alert button{margin-left:auto}.stock-alert.stock-error{background:#fff0eb;color:#a64b3c;border-color:#e8c1b6}
+.stock-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:13px 0}.stock-search{display:flex;align-items:center;gap:6px;flex:1 1 260px;max-width:365px}.stock-search input{min-width:0;flex:1;min-height:35px}.stock-filters{display:flex;gap:5px;flex-wrap:wrap}.stock-filters button{min-height:34px;font-weight:650}body.bedding-light .stock-filters button.is-selected{background:#aa7850;color:white;border-color:#aa7850}.stock-history-button{margin-left:auto;font-size:13px}
+.stock-table-card{padding:0!important;overflow:hidden}.stock-table-card .table-wrap{margin:0;border:0;border-radius:0}.stock-table{table-layout:fixed;min-width:950px}.stock-table th{font-size:12px;text-align:left}.stock-table th:nth-child(n+2):nth-child(-n+5),.stock-table td:nth-child(n+2):nth-child(-n+5){text-align:center}.stock-table td,.stock-table th{padding:9px 10px;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}.stock-table td{font-size:13px}.stock-table .stock-item-row td:first-child{padding-left:12px}.stock-table .stock-item-row:nth-of-type(even){background:#fcfaf7}
+body.bedding-light .stock-item-toggle{display:flex;align-items:center;gap:10px;white-space:normal;text-align:left;border:0;background:transparent;padding:0;width:100%;color:#45352a}.stock-item-toggle strong{display:block;font-size:15px;line-height:1.45}.stock-item-toggle small{display:block;font-size:12px;color:#85786b;line-height:1.45;margin-top:2px}.stock-caret{width:7px;height:7px;border-right:2px solid #80634d;border-bottom:2px solid #80634d;transform:rotate(-45deg);flex:none}.stock-item-toggle[aria-expanded=true] .stock-caret{transform:rotate(45deg)}
+.stock-quantity{display:inline-flex;align-items:baseline;justify-content:center;gap:4px;padding:4px 10px;border-radius:8px;min-width:64px;white-space:nowrap;color:#7a746e;background:#efefed}.stock-quantity b{font-size:19px;font-variant-numeric:tabular-nums;line-height:1.15}.stock-quantity.positive{background:#f5ead7;color:#765330}.stock-quantity.negative{background:#fbe9e5;color:#a94f3d}.stock-pending-qty{color:#9d622a;font-size:17px;font-variant-numeric:tabular-nums}.stock-price{font-variant-numeric:tabular-nums;white-space:nowrap!important}.stock-price>span{color:#b2a69a;margin:0 3px}.stock-worker-price{display:flex;flex-direction:column;align-items:center;gap:4px;font-variant-numeric:tabular-nums}.stock-price-warning{display:inline-block;font-size:11px;border:1px solid #e3c393;border-radius:6px;color:#986026;background:#fff4e1;padding:2px 5px;white-space:nowrap}.stock-row-actions{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:center}.stock-row-actions button{font-size:12px;padding:5px 7px;white-space:nowrap}.stock-table .stock-detail-row td{padding:0 12px 9px;border-top:0;text-align:left}.stock-breakdown{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;background:#f2ede5;border:1px solid #e9dfd0;padding:9px 10px;border-radius:8px;color:#756354;font-size:12px;margin:5px 0}.stock-breakdown span{padding:0 10px;border-right:1px solid #d9cfc1;white-space:nowrap}.stock-breakdown span:last-child{border-right:0}.stock-breakdown b{color:#4b392e;font-variant-numeric:tabular-nums}.stock-breakdown-total{font-weight:800!important;color:#8d5c36!important}.stock-table-footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 14px;color:#817264;font-size:12px;border-top:1px solid #e8dfd6}
+.stock-history-filter{display:flex;align-items:center;gap:10px;margin:10px 0}.stock-history-filter select{width:auto;min-width:140px}.stock-history-table{min-width:680px}.stock-history-table td{overflow-wrap:anywhere}.stock-positive-text{color:#8b5c35}.stock-negative-text,.stock-error-text{color:#a64b3c}.stock-error-text{min-height:20px;font-size:13px;margin-top:8px}.stock-adjust-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}.stock-adjust-summary>div{display:grid;gap:8px;border:1px solid #e5d9cb;background:#f6f1e9;border-radius:10px;padding:13px 15px}.stock-adjust-summary span{font-size:12px;color:#7e6d60}.stock-adjust-summary b{font-size:24px;color:#795237}
+.accounting-compact-table.account-detail-table{min-width:850px}.account-detail-table td{vertical-align:top;padding:12px 10px}.account-detail-table .account-person .employer-line{font-size:15px}.account-detail-meta{display:flex;flex-wrap:wrap;gap:2px 8px;color:#85776a;font-size:11px;margin-top:6px;line-height:1.5}.account-pay-chip{display:inline-block;padding:4px 8px;border:1px solid #e5d8ca;background:#f7f1e8;color:#79553a;font-size:13px;border-radius:6px;font-weight:700}.account-detail-products,.account-detail-changes{display:flex;flex-wrap:wrap;align-items:flex-start;gap:5px}.account-detail-changes{margin-top:5px}.account-detail-changes:empty,.account-detail-products:empty{display:none}.account-detail-chip{display:inline-block;border:1px solid #e7dfd6;background:#faf7f2;border-radius:5px;padding:3px 6px;font-size:12px;line-height:1.45;color:#55483e;overflow-wrap:anywhere}.account-detail-chip.fully-returned{text-decoration:line-through;color:#92867d}.account-detail-chip.stock{background:#eaf0f5;border-color:#d2dee8;color:#516d84}.account-detail-chip.return{background:#fbeee9;border-color:#e9cbbf;color:#a35a48}.account-detail-chip.add{background:#fff2dc;border-color:#eed4a7;color:#916023}.account-detail-table .accounting-amount{font-size:19px;color:#865b37;font-weight:850}.account-detail-money-parts{display:grid;gap:3px;font-size:11px;color:#857567;line-height:1.45;margin-top:4px}.account-detail-adjust{color:#a35a48}.account-detail-note,.account-detail-error{font-size:12px;line-height:1.45;margin-top:7px;overflow-wrap:anywhere}.account-detail-note{color:#776353}.account-detail-error{background:#fff0eb;border:1px solid #ecd0c7;color:#a35a48;padding:5px 6px;border-radius:6px}
+@media(max-width:900px){.stock-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stock-toolbar .stock-history-button{margin-left:0}.stock-table{min-width:900px}.stock-stat .stock-stat-link{position:static}.stock-table-footer{padding:9px 12px}.account-detail-table{min-width:850px}}
+@media(max-width:540px){.stock-page-actions{width:100%}.stock-stats{gap:8px}.stock-stat{min-height:74px!important;padding:10px 12px!important}.stock-stat>b{font-size:23px}.stock-search{flex-basis:100%;max-width:none}.stock-filters{width:100%}.stock-alert{padding:9px 10px}.stock-alert button{margin-left:0}.stock-table-card{border-radius:10px!important}.stock-breakdown span{padding:0 6px}.stock-adjust-summary{gap:8px}}
+
   </style>
 </head>
 <body class="bedding-light">
@@ -859,6 +876,7 @@ function applyEmployerPaymentRule(modal){
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
 const accountingStatusOptions = ['待對帳','對帳完成','帳務錯誤'];
 const versionNotes = [
+  {version:'V4.18.25', date:'2026/12/02', title:'庫存管理與對帳明細改版', items:['庫存總覽新增現有庫存、待收貨、搜尋與狀態篩選，待收貨不計入現有庫存','可展開庫存計算及訂單、退貨、拿庫存、手動異動明細','手動庫存調整需填原因、預覽數量並防止負庫存；收貨前提醒核對是否重複入庫','會計對帳明細合併為五欄，僅在有異動、金額分類或備註時顯示，保留原有操作及資料同步防護']},
   {version:'V4.18.24', date:'2026/12/02', title:'會計對帳緊湊批次總覽', items:['對帳總覽新增尚未與已對帳批次數及分區金額','支援請款年份、月份、清除搜尋及重設篩選','搜尋或篩選會保留符合條件訂單的完整批次，避免批次金額與實際作業不一致','尚未對帳優先，已對帳區預設收合；明細合併異動及金額欄位，原功能不變']},
   {version:'V4.18.23', date:'2026/12/02', title:'統一淺色介面與緊湊訂購管理', items:['訂購管理改為緊湊對齊的列表及雙排六個原操作按鈕','批次收貨、請款分區並顯示已選數量，未勾選不可執行','國籍移至工人資訊，入境日與訂購日獨立','所有分頁統一暖白奶茶色，載入頁顯示原有可愛 LOGO']},
   {version:'V4.18.22', date:'2026/12/02', title:'訂購紀錄緊湊清單及訂單明細改版', items:['依訂購年份、月份篩選，支援雇主與入境日雙向排序','顯示目前和全部筆數，可清除搜尋或重設篩選','每筆訂單顯示品項及有效數量，退貨／加買有異動才顯示，可展開個別明細','訂單明細採摘要及雙欄資訊，原有操作及資料同步防護不變']},
@@ -1878,7 +1896,7 @@ function render(){
     <div class="app">
       <header class="app-header">
         <div class="brandbar">
-          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.24 Supabase 公開共用版</small></div></div>
+          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.25 Supabase 公開共用版</small></div></div>
           <div class="rolebar">
             <span class="sync-dot" id="syncDot"></span><span class="sync-label" id="syncLabel">已同步</span>
             <span class="version-badge">免登入｜全部功能</span>
@@ -2004,6 +2022,8 @@ function applyBatchReceiveDate(){
   const ids = getSelectedOrderIds();
   const date = $('#batchReceiveDate')?.value || todayInput();
   if(!ids.length) return toast('請先勾選要批次輸入收貨日的資料');
+  const newlyReceived=state.orders.filter(o=>ids.includes(o.id)&&o.isStockOrder&&!o.receivedDate);
+  if(newlyReceived.length&&!confirmStockReceipt(newlyReceived)) return;
   state.orders.forEach(o=>{ if(ids.includes(o.id)){ o.receivedDate=date; if(o.status!=='對帳完成') o.status='已收貨'; }});
   save(); toast(`已更新 ${ids.length} 筆收貨日`); render();
 }
@@ -2755,6 +2775,11 @@ function saveOrderFromModal(id, isExisting, modal){
   const order = isExisting ? (state.orders.find(o=>o.id===id) || createBlankOrder()) : createBlankOrder();
   const beforeOrder = isExisting ? snapshotOrder(order) : null;
   const oldItems = order.items || [];
+  const receivingStock=!!$('#f_isStockOrder',modal)?.checked&&!!$('#f_receivedDate',modal)?.value;
+  if(receivingStock&&!(beforeOrder?.isStockOrder&&beforeOrder.receivedDate)){
+    const receiptLines=readLinesFromRoot($('.stock-item-section',modal));
+    if(!confirmStockReceipt([{items:receiptLines}]))return;
+  }
   order.isStockOrder = !!$('#f_isStockOrder', modal)?.checked;
   const fields = ['dept','staff','employer','orderDate','companyTitle','paymentTarget','deliveryDate','deliveryHour','deliveryPlace','contact','deliveryAddress','bicycleDeliveryDate','bicycleDeliveryHour','bicycleContact','bicycleDeliveryAddress','receivedDate','status','note'];
   const map = {dept:'f_dept',staff:'f_staff',employer:'f_employer',orderDate:'f_orderDate',companyTitle:'f_companyTitle',paymentTarget:'f_paymentTarget',deliveryDate:'f_deliveryDate',deliveryHour:'f_deliveryHour',deliveryPlace:'f_deliveryPlace',contact:'f_contact',deliveryAddress:'f_deliveryAddress',bicycleDeliveryDate:'f_bicycleDeliveryDate',bicycleDeliveryHour:'f_bicycleDeliveryHour',bicycleContact:'f_bicycleContact',bicycleDeliveryAddress:'f_bicycleDeliveryAddress',receivedDate:'f_receivedDate',status:'f_status',note:'f_note'};
@@ -3204,37 +3229,121 @@ function returnSummary(o){
   return rows.length ? rows.map(r=>`<span class="return-plain">${esc(r.worker)}｜${esc(r.item)} 退${r.qty}</span>`).join('') : '<span class="muted">無退貨</span>';
 }
 
-function renderInventory(root){
-  const items = state.settings.items.filter(i=>i.active!==false && isGeneralItem(i));
-  root.innerHTML = `
-    <div class="toolbar"><div class="toolbar-left"><button class="primary" id="addItemBtn" ${can('stockWrite')?'':'disabled'}>＋新增品項</button></div><div class="toolbar-right"><button id="exportInventoryBtn">匯出庫存 CSV</button></div></div>
-    <div class="card plain">
-      <div class="card-title"><h2>目前庫存</h2><span class="subtle">庫存 = 期初庫存 + 已收貨的訂庫存 - 拿庫存 + 手動調整；特殊訂購項目不列入庫存管理</span></div>
-      <div class="table-wrap"><table>
-        <thead><tr><th>品項</th><th>規格</th><th>單位</th><th class="right">廠商訂購價（未稅）</th><th class="right">含稅價（自動）</th><th class="right">工人訂購價</th><th class="right">期初</th><th class="right">目前庫存</th><th>快速調整</th><th class="nowrap">操作</th></tr></thead>
-        <tbody>${items.map(i=>`<tr>
-          <td><b>${esc(i.name)}</b><br><span class="muted">${esc(i.code)}</span></td><td>${esc(i.spec||'')}</td><td>${esc(i.unit||'')}</td><td class="right">${money(i.vendorPrice ?? i.price)}</td><td class="right">${money(vendorTaxIncludedPrice(i.vendorPrice ?? i.price))}</td><td class="right">${money(i.price)}</td><td class="right">${num(i.openingStock)}</td><td class="right"><b>${currentStock(i.code)}</b></td>
-          <td><div style="display:flex;gap:6px;min-width:220px"><input type="number" class="stockAdjQty" data-code="${esc(i.code)}" placeholder="+入 / -出"><input class="stockAdjNote" data-code="${esc(i.code)}" placeholder="備註"></div></td>
-          <td><div class="actions"><button class="small" data-edit-item="${esc(i.code)}" ${can('stockWrite')?'':'disabled'}>修改庫存</button><button class="small" data-adj-item="${esc(i.code)}" ${can('stockWrite')?'':'disabled'}>新增調整</button></div></td>
-        </tr>`).join('')}</tbody>
-      </table></div>
-    </div>
-    <div class="card plain">
-      <div class="card-title"><h2>庫存異動紀錄</h2><span class="subtle">手動新增的庫存調整</span></div>
-      ${state.stockAdjustments.length ? `<div class="table-wrap"><table><thead><tr><th>日期</th><th>品項</th><th class="right">數量</th><th>備註</th></tr></thead><tbody>${state.stockAdjustments.slice().reverse().map(a=>`<tr><td>${esc(dateSlash(a.date))}</td><td>${esc(itemLabel(a.code))}</td><td class="right">${num(a.qty)}</td><td>${esc(a.note||'')}</td></tr>`).join('')}</tbody></table></div>` : `<div class="empty">尚無手動庫存調整。</div>`}
-    </div>`;
-  $('#addItemBtn')?.addEventListener('click',()=>openItemModal());
-  $('#exportInventoryBtn')?.addEventListener('click', exportInventoryCSV);
-  $all('[data-edit-item]').forEach(btn=>btn.addEventListener('click',()=>openItemModal(btn.dataset.editItem)));
-  $all('[data-adj-item]').forEach(btn=>btn.addEventListener('click',()=>addStockAdjustment(btn.dataset.adjItem)));
+// Read-only breakdown: mirrors the existing currentStock() arithmetic exactly.
+const inventoryView={query:'',filter:'all',open:new Set()};
+function stockReceiptQty(line){return Math.max(0,num(line.orderQty)+num(line.addQty)-num(line.returnQty));}
+function inventoryBreakdown(code){
+  const b={opening:num(getItem(code).openingStock),received:0,stockIn:0,replenish:0,returned:0,used:0,adjusted:0,pending:0,movements:[]};
+  if(isSpecialItem(code))return {...b,opening:0,current:0};
+  for(const o of state.orders){
+    for(const l of o.items||[]){
+      if(l.code!==code)continue;
+      const movement=(type,qty,date,note='')=>{if(qty)b.movements.push({code,type,qty,date,source:o.orderNo||'未編號',orderId:o.id,note});};
+      if(o.isStockOrder){
+        const qty=stockReceiptQty(l);
+        if(o.receivedDate){b.received+=qty;movement('訂庫存收貨',qty,o.receivedDate);}
+        else b.pending+=qty;
+      }
+      b.stockIn+=num(l.stockInQty);movement('其他入庫',num(l.stockInQty),o.receivedDate||o.orderDate);
+      b.replenish+=num(l.replenishQty);movement('補貨入庫',num(l.replenishQty),o.receivedDate||o.orderDate);
+      b.returned+=num(l.returnToStockQty);movement('退貨入庫',num(l.returnToStockQty),l.returnUpdatedAt||o.returnedAt||o.orderDate,l.returnNote||'');
+      b.used+=num(l.useStockQty);movement('拿庫存',-num(l.useStockQty),o.orderDate);
+    }
+  }
+  for(const a of state.stockAdjustments||[]){
+    if(a.code!==code)continue;
+    const qty=num(a.qty);b.adjusted+=qty;
+    b.movements.push({code,type:'手動調整',qty,date:a.date,source:'手動調整',note:a.note||''});
+  }
+  b.current=currentStock(code);
+  return b;
 }
-function addStockAdjustment(code){
-  const qty = num($(`.stockAdjQty[data-code="${CSS.escape(code)}"]`)?.value);
-  const note = $(`.stockAdjNote[data-code="${CSS.escape(code)}"]`)?.value || '';
-  if(!qty) return toast('請輸入調整數量，可正數或負數');
-  state.stockAdjustments.push({id:uid('STK'), date:todayInput(), code, qty, note});
-  audit('庫存調整','庫存品項',code,itemLabel(code),`數量 ${qty}｜${note||''}`);
-  save(); toast('庫存已調整'); render();
+function inventoryPendingOrders(){
+  return state.orders.filter(o=>o.isStockOrder&&!o.receivedDate&&(o.items||[]).some(l=>isGeneralItem(l.code)&&stockReceiptQty(l)>0));
+}
+function stockSigned(v){return v>0?'+'+v:String(v);}
+function inventoryBreakdownHTML(b){
+  const totals=[['期初',b.opening],['已收貨入庫',b.received],['其他入庫',b.stockIn],['補貨入庫',b.replenish],['退貨入庫',b.returned],['手動調整',b.adjusted],['拿庫存',-b.used],['現有',b.current]];
+  return `<div class="stock-breakdown">${totals.filter(([label,v])=>v||!['其他入庫','補貨入庫'].includes(label)).map(([label,v])=>`<span class="${label==='現有'?'stock-breakdown-total':''}">${label} <b>${label==='期初'||label==='現有'?v:stockSigned(v)}</b></span>`).join('')}</div>`;
+}
+function inventoryPriceWarning(i){return num(i.vendorPrice??i.price)<=0||num(i.price)<=0;}
+function renderInventory(root){
+  const items=state.settings.items.filter(i=>i.active!==false&&isGeneralItem(i));
+  const rows=items.map(i=>({i,b:inventoryBreakdown(i.code)}));
+  const positive=rows.filter(({b})=>b.current>0).length;
+  const zero=rows.filter(({b})=>b.current===0).length;
+  const negative=rows.filter(({b})=>b.current<0).length;
+  const pending=inventoryPendingOrders();
+  const missingNotes=(state.stockAdjustments||[]).filter(a=>!String(a.note||'').trim()).length;
+  const filterOpts=[['all',`全部 ${rows.length}`],['positive',`有庫存 ${positive}`],['zero',`零庫存 ${zero}`],['pending','待收貨'],['warning','待確認']];
+  root.innerHTML=`<div class="stock-page-head"><h1 class="bedding-page-heading">庫存管理</h1><div class="stock-page-actions"><button class="primary" id="addItemBtn" ${can('stockWrite')?'':'disabled'}>＋新增品項</button><button id="exportInventoryBtn">匯出庫存 CSV</button></div></div>
+    <div class="stock-stats"><div class="stock-stat"><span>管理品項</span><b>${rows.length}</b></div><div class="stock-stat"><span>有庫存</span><b>${positive}</b></div><div class="stock-stat"><span>零庫存</span><b>${zero}</b></div><button class="stock-stat stock-stat-attention" id="inventoryPendingOrders"><span>待確認收貨</span><b>${pending.length} <small>張</small></b><span class="stock-stat-link">查看單據 ›</span></button></div>
+    ${pending.length?`<div class="stock-alert"><span aria-hidden="true">ⓘ</span><span>${pending.length} 張訂庫存單尚未登記收貨，請先核對是否已手動入庫，避免重複計入。</span><button class="small" id="inventoryPendingLink">查看單據</button></div>`:''}
+    ${negative?`<div class="stock-alert stock-error">有 ${negative} 個品項為負庫存，請盤點及核對異動紀錄。</div>`:''}
+    <div class="stock-toolbar"><div class="stock-search"><input type="search" id="inventorySearch" aria-label="搜尋品項或代碼" placeholder="搜尋品項／代碼" value="${esc(inventoryView.query)}"><button id="inventoryClearSearch" ${inventoryView.query?'':'disabled'}>清除</button></div><div class="stock-filters">${filterOpts.map(([key,label])=>`<button data-inventory-filter="${key}" class="${inventoryView.filter===key?'is-selected':''}" aria-pressed="${inventoryView.filter===key}">${label}</button>`).join('')}</div><button class="stock-history-button" id="inventoryHistory">查看庫存異動${missingNotes?`（${missingNotes} 筆調整缺備註）`:''} ›</button></div>
+    <div class="card plain stock-table-card"><div class="table-wrap"><table class="stock-table"><colgroup><col style="width:34%"><col style="width:12%"><col style="width:10%"><col style="width:19%"><col style="width:12%"><col style="width:13%"></colgroup><thead><tr><th>品項</th><th>現有庫存</th><th>待收貨</th><th>廠商訂購價（未稅／含稅）</th><th>工人訂購價</th><th>操作</th></tr></thead><tbody id="inventoryRows"></tbody></table></div><div class="stock-table-footer"><span id="inventoryCount"></span><span>待收貨不計入現有庫存；特殊訂購項目不列入庫存管理。</span></div></div>`;
+  const body=$('#inventoryRows',root);
+  const redraw=()=>{
+    const q=inventoryView.query.trim().toLowerCase(),f=inventoryView.filter;
+    const visible=rows.filter(({i,b})=>(!q||[i.name,i.code,i.spec].some(x=>String(x||'').toLowerCase().includes(q)))&&({all:true,positive:b.current>0,zero:b.current===0,pending:b.pending>0,warning:b.current<0||inventoryPriceWarning(i)}[f]??true));
+    body.innerHTML=visible.map(({i,b})=>{
+      const open=inventoryView.open.has(i.code),disabled=can('stockWrite')?'':'disabled';
+      const qtyClass=b.current<0?'negative':b.current>0?'positive':'zero';
+      return `<tr class="stock-item-row"><td><button class="stock-item-toggle" data-stock-toggle="${esc(i.code)}" aria-expanded="${open}" aria-label="${open?'收合':'展開'} ${esc(i.name)}"><span class="stock-caret" aria-hidden="true"></span><span><strong>${esc(i.name)}</strong><small>${esc(i.code)}${i.spec?' ｜ '+esc(i.spec):''}</small></span></button></td><td><span class="stock-quantity ${qtyClass}"><b>${b.current}</b> ${esc(i.unit||'')}</span></td><td>${b.pending?`<b class="stock-pending-qty">${b.pending}</b>`:'<span class="muted">—</span>'}</td><td class="stock-price">${money(i.vendorPrice??i.price)} <span>/</span> ${money(vendorTaxIncludedPrice(i.vendorPrice??i.price))}</td><td><div class="stock-worker-price">${money(i.price)}${inventoryPriceWarning(i)?'<span class="stock-price-warning">價格待確認</span>':''}</div></td><td><div class="stock-row-actions"><button class="small" data-stock-history="${esc(i.code)}">異動</button><button class="small" data-adj-item="${esc(i.code)}" ${disabled}>調整</button><button class="small" data-edit-item="${esc(i.code)}" ${disabled}>設定</button></div></td></tr>${open?`<tr class="stock-detail-row"><td colspan="6">${inventoryBreakdownHTML(b)}</td></tr>`:''}`;
+    }).join('')||'<tr><td colspan="6" class="empty">沒有符合條件的庫存品項。</td></tr>';
+    $('#inventoryCount',root).textContent=`顯示 ${visible.length}／${rows.length} 個品項`;
+    $all('[data-inventory-filter]',root).forEach(btn=>{const active=btn.dataset.inventoryFilter===f;btn.classList.toggle('is-selected',active);btn.setAttribute('aria-pressed',String(active));});
+    $('#inventoryClearSearch',root).disabled=!inventoryView.query;
+  };
+  redraw();
+  $('#inventorySearch',root).addEventListener('input',e=>{inventoryView.query=e.target.value;redraw();});
+  $('#inventoryClearSearch',root).addEventListener('click',()=>{inventoryView.query='';$('#inventorySearch',root).value='';redraw();$('#inventorySearch',root).focus();});
+  $all('[data-inventory-filter]',root).forEach(btn=>btn.addEventListener('click',()=>{inventoryView.filter=btn.dataset.inventoryFilter;redraw();}));
+  body.addEventListener('click',e=>{
+    const btn=e.target.closest('button');if(!btn)return;
+    if(btn.dataset.stockToggle!==undefined){const code=btn.dataset.stockToggle;if(inventoryView.open.has(code))inventoryView.open.delete(code);else inventoryView.open.add(code);redraw();}
+    else if(btn.dataset.stockHistory!==undefined)openInventoryHistory(btn.dataset.stockHistory);
+    else if(btn.dataset.adjItem!==undefined)openStockAdjustment(btn.dataset.adjItem);
+    else if(btn.dataset.editItem!==undefined)openItemModal(btn.dataset.editItem);
+  });
+  $('#addItemBtn',root)?.addEventListener('click',()=>openItemModal());
+  $('#exportInventoryBtn',root)?.addEventListener('click',exportInventoryCSV);
+  $('#inventoryPendingOrders',root)?.addEventListener('click',openInventoryPendingOrders);
+  $('#inventoryPendingLink',root)?.addEventListener('click',openInventoryPendingOrders);
+  $('#inventoryHistory',root)?.addEventListener('click',()=>openInventoryHistory());
+}
+function openInventoryPendingOrders(){
+  const orders=inventoryPendingOrders().slice().sort((a,b)=>String(b.orderDate||'').localeCompare(String(a.orderDate||'')));
+  const rows=orders.map(o=>`<tr><td><button class="link-btn" data-stock-open-order="${esc(o.id)}">${esc(o.orderNo||'')}</button></td><td>${esc(dateSlash(o.orderDate)||'—')}</td><td>${(o.items||[]).filter(l=>isGeneralItem(l.code)&&stockReceiptQty(l)>0).map(l=>`<div>${esc(itemLabel(l.code))} ×${stockReceiptQty(l)}</div>`).join('')}</td><td><span class="stock-price-warning">尚未登記收貨</span></td></tr>`).join('');
+  showModal('待確認收貨｜'+orders.length+' 張',`<div class="stock-alert">此清單只供核對，待收貨不計入現有庫存。若曾手動調整入庫，請先核對，勿重複入庫。</div><div class="table-wrap"><table><thead><tr><th>訂購單</th><th>訂購日</th><th>待收貨品項</th><th>狀態</th></tr></thead><tbody>${rows||'<tr><td colspan="4" class="empty">目前無待確認收貨單據。</td></tr>'}</tbody></table></div>`,{width:'920px',onOpen:modal=>{ $('#cancelModalBtn',modal)?.addEventListener('click',closeModal);$all('[data-stock-open-order]',modal).forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.stockOpenOrder))); }});
+}
+function openInventoryHistory(code=''){
+  const codes=code?[code]:[...new Set([...state.settings.items.filter(i=>isGeneralItem(i)).map(i=>i.code),...(state.stockAdjustments||[]).map(a=>a.code)])];
+  const movements=codes.flatMap(c=>inventoryBreakdown(c).movements).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+  const b=code?inventoryBreakdown(code):null;
+  showModal(code?`庫存異動｜${itemLabel(code)}`:'全部庫存異動',`${b?inventoryBreakdownHTML(b):''}<div class="mini-note">依目前訂單及手動調整紀錄列示實際計入庫存的數量。歷史未填備註保留原狀；訂單異動日期未另記錄時以訂購日顯示。</div><div class="stock-history-filter"><select id="stockHistoryType" aria-label="異動類型"><option value="">全部異動</option>${['訂庫存收貨','退貨入庫','其他入庫','補貨入庫','拿庫存','手動調整'].map(x=>`<option>${x}</option>`).join('')}</select><span id="stockHistoryCount" class="muted"></span></div><div class="table-wrap"><table class="stock-history-table"><thead><tr><th>日期</th><th>品項</th><th>類型</th><th>來源</th><th>數量</th><th>備註</th></tr></thead><tbody id="stockHistoryRows"></tbody></table></div>`,{width:'1080px',onOpen:modal=>{
+    const draw=()=>{const type=$('#stockHistoryType',modal).value;const visible=movements.filter(m=>!type||m.type===type);$('#stockHistoryCount',modal).textContent=`${visible.length} 筆`;$('#stockHistoryRows',modal).innerHTML=visible.map(m=>`<tr><td>${esc(dateSlash(m.date)||'—')}</td><td>${esc(itemLabel(m.code))}</td><td>${esc(m.type)}</td><td>${m.orderId?`<button class="link-btn" data-stock-open-order="${esc(m.orderId)}">${esc(m.source)}</button>`:esc(m.source)}</td><td class="${m.qty<0?'stock-negative-text':'stock-positive-text'}"><b>${stockSigned(m.qty)}</b></td><td>${m.note?esc(m.note):m.type==='手動調整'?'<span class="stock-price-warning">未填備註</span>':'—'}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">尚無符合條件的異動。</td></tr>';};
+    draw();$('#stockHistoryType',modal).addEventListener('change',draw);$('#cancelModalBtn',modal)?.addEventListener('click',closeModal);$('#stockHistoryRows',modal).addEventListener('click',e=>{const btn=e.target.closest('[data-stock-open-order]');if(btn)openRecordDetailModal(btn.dataset.stockOpenOrder);});
+  }});
+}
+function openStockAdjustment(code){
+  if(!can('stockWrite'))return toast('目前無法修改庫存');
+  const item=state.settings.items.find(i=>i.code===code&&i.active!==false&&isGeneralItem(i));if(!item)return toast('品項已變更，請重新整理');
+  const base=currentStock(code);
+  showModal(`調整庫存｜${item.name}`,`<div class="stock-adjust-summary"><div><span>現有庫存</span><b>${base} ${esc(item.unit)}</b></div><div><span>調整後庫存</span><b id="stockAdjustedPreview">${base} ${esc(item.unit)}</b></div></div><div class="grid two"><div><label for="stockAdjustmentQty">調整數量（+入庫／-出庫）</label><input type="number" step="1" id="stockAdjustmentQty" placeholder="例如 3 或 -2" required></div><div><label for="stockAdjustmentNote">調整原因（必填）</label><input id="stockAdjustmentNote" placeholder="例如：盤點差異、補貨入庫" required></div></div><div class="mini-note" style="margin-top:12px">請確認未與訂庫存收貨或退貨入庫重複登記。調整紀錄會保留於庫存異動紀錄。</div><div class="stock-error-text" id="stockAdjustmentError" role="alert"></div>`,{width:'720px',footer:'<button id="cancelModalBtn">取消</button><button id="commitStockAdjustment" class="primary" disabled>確認調整</button>',onOpen:modal=>{
+    const qtyInput=$('#stockAdjustmentQty',modal),noteInput=$('#stockAdjustmentNote',modal),submit=$('#commitStockAdjustment',modal),error=$('#stockAdjustmentError',modal),preview=$('#stockAdjustedPreview',modal);
+    const validate=()=>{const raw=qtyInput.value.trim(),qty=Number(raw),validQty=raw!==''&&Number.isSafeInteger(qty)&&qty!==0,next=base+(validQty?qty:0);preview.textContent=`${next} ${item.unit||''}`;error.textContent=raw&&!validQty?'請輸入非零整數，正數入庫、負數出庫。':validQty&&next<0?'調整後庫存不可小於零。':'';submit.disabled=!validQty||next<0||!noteInput.value.trim();return !submit.disabled;};
+    qtyInput.addEventListener('input',validate);noteInput.addEventListener('input',validate);$('#cancelModalBtn',modal).addEventListener('click',closeModal);
+    submit.addEventListener('click',()=>{if(!validate())return;const qty=Number(qtyInput.value),note=noteInput.value.trim();if(!can('stockWrite')||remoteConflict)return toast('資料已更新或無法修改，請重新整理後再操作');if(!state.settings.items.some(i=>i.code===code&&i.active!==false&&isGeneralItem(i))||currentStock(code)!==base)return toast('庫存已變更，請關閉視窗後重新確認');if(base+qty<0)return toast('調整後庫存不可小於零');submit.disabled=true;state.stockAdjustments.push({id:uid('STK'),date:todayInput(),code,qty,note});audit('庫存調整','庫存品項',code,itemLabel(code),`調整前 ${base}｜數量 ${stockSigned(qty)}｜調整後 ${base+qty}｜${note}`);save();closeModal();toast('庫存已調整，請確認同步狀態');render();});
+    validate();qtyInput.focus();
+  }});
+}
+function confirmStockReceipt(orders){
+  const items=new Map();
+  for(const o of orders)for(const l of o.items||[]){if(!isGeneralItem(l.code))continue;const qty=stockReceiptQty(l);if(qty>0)items.set(l.code,(items.get(l.code)||0)+qty);}
+  if(!items.size)return true;
+  const summary=[...items].map(([code,qty])=>`${itemLabel(code)} +${qty}`).join('\n');
+  return confirm(`此操作將登記 ${orders.length} 張訂庫存單的收貨入庫：\n${summary}\n\n請先確認尚未以手動調整方式入庫，以免重複計算。確定要登記收貨？`);
 }
 function migrateItemCodeReferences(oldCode,newCode){
   if(!oldCode || !newCode || oldCode===newCode) return;
@@ -3565,37 +3674,33 @@ function accountingBatchHTML(batch,orders,open=false){
       </div>
       <div class="account-batch-compact-actions"><button class="accounting-action" data-download-batch-detail="${id}">下載全部訂單明細</button><button data-print-batch-detail="${id}">列印批次明細</button><button data-error-batch="${id}" ${can('accounting')&&!completed?'':'disabled'}>帳務錯誤通知</button><button class="primary" data-confirm-batch="${id}" ${can('accounting')&&!completed?'':'disabled'}>${completed?'已完成對帳':'整批確認帳款'}</button></div>
     </div>
-    <div class="batch-body" ${open?'':'hidden'}><div class="scroll-x"><table class="accounting-compact-table"><colgroup><col style="width:13%"><col style="width:7%"><col style="width:8%"><col style="width:15%"><col style="width:13%"><col style="width:11%"><col style="width:9%"><col style="width:9%"><col style="width:6%"><col style="width:9%"></colgroup><thead><tr>
-      <th>訂單／雇主／工人</th><th>支付對象</th><th>訂購日${multiDate?'／請款日':''}</th><th>購買品項</th><th>異動（庫存／退貨／加買）</th><th>原金額／調整</th><th>對帳金額</th><th>備註／錯誤</th><th>部門／承辦</th><th>操作</th>
+    <div class="batch-body" ${open?'':'hidden'}><div class="scroll-x"><table class="accounting-compact-table account-detail-table"><colgroup><col style="width:23%"><col style="width:10%"><col style="width:34%"><col style="width:17%"><col style="width:16%"></colgroup><thead><tr>
+      <th>訂單資訊</th><th>支付對象</th><th>品項／異動</th><th>對帳金額</th><th>操作／備註</th>
       </tr></thead><tbody>${orders.map(o=>accountingOrderRow(o,multiDate)).join('')}</tbody></table></div></div>
   </article>`;
 }
 function accountingOrderChangeHTML(o){
-  const changes=[['useStockQty','拿庫存','stock'],['returnQty','退貨入庫','return'],['addQty','加買','add']];
-  const active=changes.filter(([key])=>orderedLines(o.items||[]).some(l=>isGeneralItem(l.code)&&num(l[key])>0));
-  return active.length?active.map(([key,label,cls])=>`<div class="account-change ${cls}"><span class="account-change-label">${esc(label)}</span>${lineSummaryByKey(o,key,cls)}</div>`).join(''):'<span class="muted">無異動</span>';
+  const changes=[['useStockQty','拿庫存','stock'],['returnQty','退貨','return'],['addQty','加買','add']];
+  const lines=orderedLines(o.items||[]).filter(l=>isGeneralItem(l.code));
+  return changes.map(([key,label,cls])=>{
+    const chips=lines.filter(l=>num(l[key])>0).map(l=>`<span class="account-detail-chip ${cls}">${esc(label)}｜${esc(itemLabel(l.code))} <b>×${num(l[key])}</b></span>`).join('');
+    return chips;
+  }).join('');
 }
 function accountingOrderRow(o,multiDate=false){
-  const err=o.errorNotice?`<div><span class="summary-chip bad">${esc(o.errorNotice.type)}｜${esc(o.errorNotice.note||'')}</span></div>`:'';
+  const err=o.errorNotice?`<div class="account-detail-error">${esc(o.errorNotice.type)}${o.errorNotice.note?'｜'+esc(o.errorNotice.note):''}</div>`:'';
   const names=orderWorkers(o),special=isSpecialOnlyOrder(o);
   const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:`工人：${esc(names[0]||'-')}`;
-  const adjust=num(o.accountingAdjust||0);
+  const adjust=num(o.accountingAdjust||0),bedding=orderBeddingAmount(o),bike=orderBicycleAmount(o);
+  const lines=orderedLines(o.items||[]).filter(l=>num(l.orderQty)>0);
+  const products=lines.map(l=>`<span class="account-detail-chip product ${!isSpecialItem(l.code)&&num(l.returnQty)>0&&lineQty(l)<=0?'fully-returned':''}">${esc(itemLabel(l.code))} <b>×${num(l.orderQty)}</b></span>`).join('');
+  const changes=accountingOrderChangeHTML(o);
   return `<tr>
-    <td class="account-person"><div class="order-no-line"><button class="link-btn" data-account-view="${esc(o.id)}">${esc(o.orderNo)}</button></div><div class="employer-line">${esc(o.employer||'-')}</div><div class="worker-line">${people}</div></td>
-    <td>${esc(paymentTargetDisplay(o))}</td>
-    <td>${esc(dateSlash(o.orderDate)||'-')}${multiDate?`<span class="accounting-order-billing">請款：${esc(dateSlash(o.billingDate)||'未填寫')}</span>`:''}</td>
-    <td>${lineSummaryByKey(o,'orderQty')}</td>
-    <td>${accountingOrderChangeHTML(o)}</td>
-    <td class="account-original"><div><span class="mini-note">原金額</span>${orderAmountBreakdownHTML(o)}</div><div><span class="mini-note">調整</span>${adjust?`<b>${esc(adjust>0?'+':'')}${money(adjust)}</b>`:'<span class="muted">—</span>'}</div></td>
-    <td><span class="accounting-amount">${money(accountingAmount(o))}</span></td>
-    <td>${o.accountingNote?esc(o.accountingNote):'<span class="muted">無</span>'}${err}</td>
-    <td>${esc(o.dept||'-')}<br><span class="muted">${esc(o.overseasStaff||o.staff||'-')}</span></td>
-    <td><div class="account-row-actions">
-      <button class="small" data-account-edit="${esc(o.id)}" ${can('accounting')?'':'disabled'}>修改</button>
-      <button class="small" data-account-adjust="${esc(o.id)}" ${can('accounting')?'':'disabled'}>調整</button>
-      <button class="small" data-account-note="${esc(o.id)}" ${can('accounting')?'':'disabled'}>備註</button>
-      <button class="small danger" data-account-remove="${esc(o.id)}" ${can('accounting')?'':'disabled'}>刪除</button>
-    </div></td>
+    <td class="account-person"><div class="order-no-line"><button class="link-btn" data-account-view="${esc(o.id)}">${esc(o.orderNo)}</button></div><div class="employer-line">${esc(o.employer||'-')}</div><div class="worker-line">${people}</div><div class="account-detail-meta"><span>訂購 ${esc(dateSlash(o.orderDate)||'-')}</span>${multiDate?`<span>請款 ${esc(dateSlash(o.billingDate)||'未填寫')}</span>`:''}<span>${esc(o.dept||'-')} ／ ${esc(o.overseasStaff||o.staff||'-')}</span></div></td>
+    <td><span class="account-pay-chip">${esc(paymentTargetDisplay(o))}</span></td>
+    <td><div class="account-detail-products">${products||(!changes?'<span class="muted">尚未填品項</span>':'')}</div>${changes?`<div class="account-detail-changes">${changes}</div>`:''}</td>
+    <td class="account-detail-amount"><div class="accounting-amount">${money(accountingAmount(o))}</div><div class="account-detail-money-parts">${bedding?`<span>寢具及用品 ${money(bedding)}</span>`:''}${bike?`<span>腳踏車 ${money(bike)}</span>`:''}${adjust?`<span class="account-detail-adjust">原金額 ${money(orderAmount(o))} ／ 調整 ${adjust>0?'+':''}${money(adjust)}</span>`:''}</div></td>
+    <td><div class="account-row-actions"><button class="small" data-account-edit="${esc(o.id)}" ${can('accounting')?'':'disabled'}>修改</button><button class="small" data-account-adjust="${esc(o.id)}" ${can('accounting')?'':'disabled'}>調整</button><button class="small" data-account-note="${esc(o.id)}" ${can('accounting')?'':'disabled'}>備註</button><button class="small danger" data-account-remove="${esc(o.id)}" ${can('accounting')?'':'disabled'}>刪除</button></div>${o.accountingNote?`<div class="account-detail-note">${esc(o.accountingNote)}</div>`:''}${err}</td>
   </tr>`;
 }
 function confirmAccountingBatch(batch){
@@ -3798,9 +3903,9 @@ function itemStatsHTML(orders=state.orders){
 function renderVersionInfo(root){
   root.innerHTML = `
     <div class="card plain">
-      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.24｜會計對帳批次改版</span></div>
+      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.25｜庫存與對帳明細改版</span></div>
       <div class="split">
-        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.24 會計對帳緊湊總覽、請款年月篩選及可展開的完整批次明細。</p></div>
+        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.25 庫存總覽、待收貨與完整異動明細，以及簡約五欄會計對帳明細。</p></div>
         <div class="card" style="margin:0"><h3>資料提醒</h3><p class="mini-note">正式資料儲存在 Supabase，並會同步給其他開啟系統的人員。重大調整前仍建議下載備份 JSON。</p></div>
       </div>
     </div>
@@ -4653,8 +4758,8 @@ function exportRecordsCSV(){
   downloadCSV('訂購紀錄詳細_'+exportDateLabel()+'.csv',rows);
 }
 function exportInventoryCSV(){
-  const rows=[['品項代碼','品名','訂購類型','規格','單位','廠商訂購價','工人訂購價','期初庫存','目前庫存']];
-  state.settings.items.filter(i=>i.active!==false && isGeneralItem(i)).forEach(i=>rows.push([i.code,i.name,itemOrderTypeLabel(i),i.spec,i.unit,i.vendorPrice ?? i.price,i.price,i.openingStock,currentStock(i.code)]));
+  const rows=[['品項代碼','品名','訂購類型','規格','單位','廠商訂購價','工人訂購價','期初庫存','目前庫存','含稅價','待收貨','已收貨入庫','其他入庫','補貨入庫','退貨入庫','拿庫存','手動調整']];
+  state.settings.items.filter(i=>i.active!==false && isGeneralItem(i)).forEach(i=>{const b=inventoryBreakdown(i.code);rows.push([i.code,i.name,itemOrderTypeLabel(i),i.spec,i.unit,i.vendorPrice??i.price,i.price,b.opening,b.current,vendorTaxIncludedPrice(i.vendorPrice??i.price),b.pending,b.received,b.stockIn,b.replenish,b.returned,b.used,b.adjusted]);});
   downloadCSV('寢具庫存.csv',rows);
 }
 
@@ -4725,7 +4830,7 @@ downloadOrderImage=async function(orderId){
 function renderConfigError(message=''){
   $('#app').innerHTML = `<div class="auth-shell"><div class="auth-card">
     <img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購 LOGO" width="64" height="64" style="object-fit:contain;border-radius:12px;margin-bottom:10px"><h1>FOR-e 寢具訂購</h1>
-    <div class="auth-subtitle">V4.18.24 Supabase 公開共用正式版</div>
+    <div class="auth-subtitle">V4.18.25 Supabase 公開共用正式版</div>
     <div class="auth-error">${esc(message || '尚未設定 VITE_SUPABASE_URL 與 VITE_SUPABASE_ANON_KEY，請先完成 .env.local 或 Vercel 環境變數。')}</div>
   </div></div>`;
 }
