@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOR-e寢具訂購 V4.18.23</title>
+  <title>FOR-e寢具訂購 V4.18.24</title>
   <meta name="theme-color" content="#c49767" />
   <link rel="icon" href="/favicon-v41820.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-v41820-32x32.png" />
@@ -618,6 +618,80 @@ body.bedding-light .auth-error{background:#fff0eb;color:#a55749;border-color:#e5
 @media(max-width:1050px){.active-orders-grid .records-row{grid-template-columns:32px minmax(0,1fr) minmax(0,1fr)}.active-orders-grid .record-dates{grid-column:2/3}.active-orders-grid .record-items{grid-column:1/-1}.active-orders-grid .record-action-cell{grid-column:1/-1;border-top:1px solid #eee4da;padding-top:9px}.active-orders-grid .prominent-amount{grid-column:3/4;grid-row:2}.active-orders-grid .order-select-cell{grid-row:1/3}.active-orders-grid .order-action-stack{flex-direction:row;flex-wrap:wrap}.order-batch-selection{border:0;padding:0}}
 @media(max-width:600px){.order-management-top .order-search{flex:1 1 100%;max-width:none}.order-management-top select{min-width:100px;flex:1}.order-batch-bar{gap:9px;padding:9px}.order-batch-group{width:100%;gap:6px}.order-batch-group input{flex:1;max-width:155px}.order-batch-group button{white-space:normal;line-height:1.25;flex:1}.active-orders-grid .records-row{grid-template-columns:25px minmax(0,1fr) minmax(0,1fr)}.active-orders-grid .records-row>div{padding:8px 6px}.active-orders-grid .order-action-row button{font-size:12px}.order-management-status .bedding-status-tabs{gap:5px}}
 
+/* V4.18.24 compact accounting batch overview */
+.accounting-page-overview{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin-bottom:15px}
+.accounting-page-overview .bedding-page-heading{margin:0;white-space:nowrap}
+.accounting-compact-overview{display:flex;align-items:stretch;gap:9px;flex-wrap:wrap;max-width:none;margin:0;flex:1}
+.accounting-compact-overview .big-stat{min-width:130px;flex:0 1 auto;padding:10px 15px!important;border-radius:10px!important}
+.accounting-compact-overview .big-stat span{font-size:12px!important;margin-bottom:3px}
+.accounting-compact-overview .big-stat b{font-size:24px!important;white-space:nowrap}
+body.bedding-light .accounting-compact-overview .big-stat.pending-stat{background:#fff0d9;border-color:#e5cda7}
+body.bedding-light .accounting-compact-overview .big-stat.pending-stat :is(b,span){color:#895b32}
+body.bedding-light .accounting-compact-overview .big-stat.completed-stat{background:#e8eff5;border-color:#bbcbd8}
+body.bedding-light .accounting-compact-overview .big-stat.completed-stat :is(b,span){color:#496779}
+.accounting-filter-bar{display:flex;align-items:flex-end;gap:10px 14px;flex-wrap:wrap;margin-bottom:8px}
+.accounting-filter-search{display:flex;align-items:center;gap:6px;flex:1 1 290px;max-width:470px;min-width:0}
+.accounting-filter-search input{min-width:0;flex:1;min-height:36px}
+.accounting-filter-dates{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.accounting-filter-dates label{display:grid;gap:4px;margin:0;color:#79675a;font-size:12px}
+.accounting-filter-dates select{width:auto;min-width:105px;min-height:36px;font-size:14px}
+.accounting-compact-export{display:flex;gap:7px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-left:auto}
+.accounting-compact-export .export-filter{gap:5px}.accounting-compact-export .export-filter select,.accounting-compact-export .export-filter input{width:auto;min-width:100px;font-size:13px}
+.accounting-result-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:#79675a;line-height:1.5;margin:9px 0 12px}
+.accounting-result-line b{color:#49372e}.accounting-active-filter{overflow-wrap:anywhere;color:#8e5935}
+.accounting-compact-zone{padding:0!important;overflow:hidden;margin-top:15px!important;border-radius:13px!important}
+.accounting-compact-zone .accounting-zone-head{padding:11px 15px;margin:0;justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.accounting-compact-zone .accounting-zone-head h2{font-size:18px}
+.accounting-compact-zone .accounting-zone-count{font-size:13px;padding:4px 10px}
+body.bedding-light .accounting-compact-zone.pending .accounting-zone-count{background:#fff0d9;border-color:#e5cda7;color:#895b32}
+body.bedding-light .accounting-compact-zone.completed .accounting-zone-count{background:#e8eff5;border-color:#bbcbd8;color:#496779}
+.accounting-compact-zone .accounting-zone-content{padding:10px 12px}
+.accounting-compact-zone.completed .accounting-zone-content{background:rgba(255,255,255,.40)}
+.accounting-completed-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.accounting-completed-controls button{font-weight:750}
+.accounting-completed-controls button::before,.account-batch-toggle::before{content:"";display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin:0 9px 2px 2px;flex:none;transition:transform .15s}
+.accounting-completed-controls button[aria-expanded=true]::before,.account-batch-toggle[aria-expanded=true]::before{transform:rotate(45deg);margin-bottom:4px}
+.accounting-completed-list{display:grid;gap:8px;margin-top:10px}
+.accounting-compact-zone [hidden]{display:none!important}
+.account-batch-panel{min-width:0;border:1px solid #e2d4c6;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(69,47,28,.04)}
+.accounting-compact-zone.pending .account-batch-panel+.account-batch-panel{margin-top:8px}
+.accounting-compact-zone.completed .account-batch-panel{border-color:#c3cfda}
+.account-batch-compact-head{display:flex;justify-content:space-between;align-items:center;gap:8px 13px;flex-wrap:wrap;padding:9px 11px;background:#fbf8f4}
+.accounting-compact-zone.completed .account-batch-compact-head{background:#f7f9fb}
+.account-batch-panel.is-expanded .account-batch-compact-head{border-bottom:1px solid #e3d9cf}
+.account-batch-summary{display:flex;align-items:center;gap:7px 11px;flex-wrap:wrap;min-width:0;flex:1 1 520px}
+body.bedding-light button.account-batch-toggle{border:0!important;background:transparent!important;color:#49372e!important;font-weight:850;font-size:15px;display:inline-flex;align-items:center;white-space:normal;overflow-wrap:anywhere;padding:5px 3px;text-align:left}
+body.bedding-light button.account-batch-toggle:hover{color:#8e5935!important}
+.account-batch-summary .accounting-status-badge{margin:0;font-size:12px;padding:3px 8px;white-space:nowrap}
+.account-batch-summary .accounting-status-badge.error{background:#fff0eb;border-color:#e6c0b4;color:#a45748}
+.account-batch-fact{font-size:13px;color:#807166;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+.account-batch-fact b{color:#49372e;font-weight:750}
+.account-batch-fact.amount b{font-size:19px;color:#8e5935;white-space:nowrap}
+.account-batch-compact-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.account-batch-compact-actions button{font-size:12px;padding:7px 9px;min-height:32px}
+.account-batch-panel .batch-body{padding:9px 10px 10px;background:#fff}
+.accounting-compact-table{table-layout:fixed;min-width:1180px;border-radius:8px}
+.accounting-compact-table th,.accounting-compact-table td{padding:8px 8px;font-size:13px;line-height:1.48;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}
+.accounting-compact-table th{font-size:12px;font-weight:800}
+.accounting-compact-table .account-person .order-no-line button{font-size:12px;text-decoration:underline;white-space:normal;overflow-wrap:anywhere;text-align:left}
+.accounting-compact-table .account-person .employer-line{font-size:15px;font-weight:850;margin-top:3px}
+.accounting-compact-table .account-person .worker-line{font-size:12px;color:#756456;margin-top:3px;line-height:1.45}
+.accounting-compact-table .worker-line details{margin:0}.accounting-compact-table .worker-line details summary{cursor:pointer}
+.accounting-compact-table .account-change{font-size:12px;line-height:1.5}.accounting-compact-table .account-change+.account-change{margin-top:5px}
+.accounting-compact-table .account-change-label{display:block;font-size:11px;font-weight:750;color:#7c6450}
+.accounting-compact-table .account-change.return .account-change-label{color:#a55749}
+.accounting-compact-table .account-change.add .account-change-label{color:#9c682a}
+.accounting-compact-table .account-original>div+div{margin-top:6px}
+.accounting-compact-table .account-original .mini-note{font-size:11px;display:block}
+.accounting-compact-table .account-original b{font-size:13px;color:#79543a}
+.accounting-compact-table .account-original .amount-category{font-size:11px;color:#806f60;line-height:1.45}
+.accounting-compact-table .accounting-amount{font-size:16px;white-space:nowrap}
+.accounting-compact-table .account-row-actions{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.accounting-compact-table .account-row-actions button{padding:5px 3px;font-size:12px;min-width:0;width:100%}
+.accounting-order-billing{display:block;margin-top:4px;font-size:11px;color:#807166}
+@media(max-width:900px){.accounting-page-overview{display:block}.accounting-page-overview .bedding-page-heading{margin-bottom:10px}.accounting-compact-overview .big-stat{min-width:105px;flex:1 1 120px}.accounting-compact-overview .big-stat b{font-size:20px!important}.accounting-compact-export{margin-left:0;justify-content:flex-start}.account-batch-summary{flex-basis:100%}.account-batch-compact-actions{justify-content:flex-start;width:100%}.account-batch-compact-actions button{font-size:12px}}
+@media(max-width:600px){.accounting-filter-search{flex-basis:100%;max-width:none}.accounting-filter-dates{width:100%}.accounting-filter-dates label{flex:1}.accounting-filter-dates select{width:100%}.accounting-compact-zone .accounting-zone-content{padding:8px}.accounting-compact-zone .accounting-zone-head{padding:9px 10px}.account-batch-compact-head{padding:8px}.account-batch-summary{gap:6px 9px}.account-batch-fact{font-size:12px}.account-batch-compact-actions button{flex:1 1 40%;white-space:normal}.account-batch-panel .batch-body{padding:7px}}
+
   </style>
 </head>
 <body class="bedding-light">
@@ -785,6 +859,7 @@ function applyEmployerPaymentRule(modal){
 const statusOptions = ['已下單','已收貨','待請款','待對帳','對帳完成','帳務錯誤'];
 const accountingStatusOptions = ['待對帳','對帳完成','帳務錯誤'];
 const versionNotes = [
+  {version:'V4.18.24', date:'2026/12/02', title:'會計對帳緊湊批次總覽', items:['對帳總覽新增尚未與已對帳批次數及分區金額','支援請款年份、月份、清除搜尋及重設篩選','搜尋或篩選會保留符合條件訂單的完整批次，避免批次金額與實際作業不一致','尚未對帳優先，已對帳區預設收合；明細合併異動及金額欄位，原功能不變']},
   {version:'V4.18.23', date:'2026/12/02', title:'統一淺色介面與緊湊訂購管理', items:['訂購管理改為緊湊對齊的列表及雙排六個原操作按鈕','批次收貨、請款分區並顯示已選數量，未勾選不可執行','國籍移至工人資訊，入境日與訂購日獨立','所有分頁統一暖白奶茶色，載入頁顯示原有可愛 LOGO']},
   {version:'V4.18.22', date:'2026/12/02', title:'訂購紀錄緊湊清單及訂單明細改版', items:['依訂購年份、月份篩選，支援雇主與入境日雙向排序','顯示目前和全部筆數，可清除搜尋或重設篩選','每筆訂單顯示品項及有效數量，退貨／加買有異動才顯示，可展開個別明細','訂單明細採摘要及雙欄資訊，原有操作及資料同步防護不變']},
   {version:'V4.18.21', date:'2026/12/02', title:'淺色訂購介面與批次工人訂購改版', items:['寢具訂購與訂購紀錄改為暖白卡片式介面','新增訂購單加入段落導覽及即時訂購摘要','工人寢具可批次套用，清單直接顯示實際品項與數量','個別調整及完整品項矩陣皆使用簡約數字輸入，保留原訂單儲存結構']},
@@ -1074,7 +1149,7 @@ function parseCompanyInvoiceSettings(text){
 
 const defaultState = () => ({
   currentPage:'orders',
-  filters:{orders:'', ordersSort:'order-desc', records:'', recordsYear:'', recordsMonth:'', recordsSort:'order-desc', accounting:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
+  filters:{orders:'', ordersSort:'order-desc', records:'', recordsYear:'', recordsMonth:'', recordsSort:'order-desc', accounting:'', accountingYear:'', accountingMonth:'', status:'全部', statsMode:'month', statsYear:String(new Date().getFullYear()), statsMonth:todayInput().slice(0,7), statsStart:'', statsEnd:'', exportMode:'month', exportYear:String(new Date().getFullYear()), exportMonth:todayInput().slice(0,7), exportDay:todayInput(), exportStart:'', exportEnd:'', showInactiveItems:false},
   settings:{
     departments:['一部','二部'],
     staff:['貝貝','阿金','明明'],
@@ -1803,7 +1878,7 @@ function render(){
     <div class="app">
       <header class="app-header">
         <div class="brandbar">
-          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.23 Supabase 公開共用版</small></div></div>
+          <div class="brand"><img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購系統 LOGO"><div class="brand-copy"><strong>FOR-e 寢具訂購</strong><small>V4.18.24 Supabase 公開共用版</small></div></div>
           <div class="rolebar">
             <span class="sync-dot" id="syncDot"></span><span class="sync-label" id="syncLabel">已同步</span>
             <span class="version-badge">免登入｜全部功能</span>
@@ -3226,38 +3301,92 @@ function openItemModal(code){
   });
 }
 
+const accountingView={key:null,completedOpen:false,openBatches:new Set()};
+function groupAccountingBatches(orders){
+  const grouped=new Map();
+  for(const o of orders){if(!o.accountingBatch)continue;const key=String(o.accountingBatch);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(o);}
+  return [...grouped.entries()].sort((a,b)=>b[0].localeCompare(a[0]));
+}
+function accountingBatchFilter(batches,f){
+  const q=String(f.accounting||'').trim().toLowerCase(),year=String(f.accountingYear||''),month=String(f.accountingMonth||'');
+  return batches.filter(([batch,orders])=>orders.some(o=>{
+    const date=recordDateKey(o.billingDate);
+    if(year&&date.slice(0,4)!==year)return false;
+    if(month&&date.slice(5,7)!==month)return false;
+    if(!q)return true;
+    const historyItems=(o.items||[]).filter(positiveLineQty).map(l=>itemLabel(l.code));
+    return [batch,o.orderNo,o.dept,o.staff,o.overseasStaff,o.employer,o.worker,...orderWorkers(o),o.nationality,o.companyTitle,o.paymentTarget,paymentTargetDisplay(o),o.accountingStatus,o.accountingBy,o.billingDate,dateSlash(o.billingDate),o.orderDate,dateSlash(o.orderDate),itemSummary(o),...historyItems,o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
+  }));
+}
+function accountingBatchTotals(list){
+  const rows=list.flatMap(([,orders])=>orders);
+  return {batches:list.length,orders:rows.length,amount:rows.reduce((sum,o)=>sum+accountingAmount(o),0)};
+}
+function accountingZoneHTML(kind,title,list,view){
+  const totals=accountingBatchTotals(list),completed=kind==='completed';
+  const cards=list.map(([batch,orders])=>accountingBatchHTML(batch,orders,view.openBatches.has(batch))).join('');
+  return `<section class="accounting-zone accounting-compact-zone ${kind}">
+    <div class="accounting-zone-head"><h2>${title}</h2><span class="accounting-zone-count">${totals.batches} 批 · ${money(totals.amount)}</span></div>
+    <div class="accounting-zone-content">${list.length?(completed?`<div class="accounting-completed-controls"><button id="toggleCompletedBatches" aria-controls="completedBatchesList" aria-expanded="${view.completedOpen}">${view.completedOpen?'收合已對帳批次':'展開已對帳批次'}</button><span class="mini-note">已完成對帳紀錄可依需展開查看。</span></div><div class="accounting-completed-list" id="completedBatchesList" ${view.completedOpen?'':'hidden'}>${cards}</div>`:cards):`<div class="accounting-zone-empty">目前沒有${title}資料</div>`}</div>
+  </section>`;
+}
 function renderAccounting(root){
-  const q = (state.filters.accounting || '').trim().toLowerCase();
-  const grouped = {};
-  state.orders.filter(o=>o.accountingBatch).filter(o=>{
-    if(!q) return true;
-    return [o.accountingBatch,o.orderNo,o.dept,o.staff,o.employer,o.worker,o.nationality,o.companyTitle,o.paymentTarget,o.accountingStatus,o.accountingBy,o.billingDate,o.orderDate,itemSummary(o),o.isStockOrder?'訂庫存':'工人訂購'].some(v=>String(v||'').toLowerCase().includes(q));
-  }).forEach(o=>{
-    grouped[o.accountingBatch] = grouped[o.accountingBatch] || [];
-    grouped[o.accountingBatch].push(o);
+  const f=state.filters;
+  const allBatches=groupAccountingBatches(state.orders),batches=accountingBatchFilter(allBatches,f);
+  const totals=accountingBatchTotals(batches),allTotals=accountingBatchTotals(allBatches);
+  const pending=batches.filter(([,orders])=>!accountingBatchIsCompleted(orders));
+  const completed=batches.filter(([,orders])=>accountingBatchIsCompleted(orders));
+  const query=String(f.accounting||'').trim(),year=String(f.accountingYear||''),month=String(f.accountingMonth||'');
+  const active=Boolean(query||year||month);
+  const viewKey=JSON.stringify([query,year,month]);
+  if(accountingView.key!==viewKey){
+    accountingView.key=viewKey;
+    accountingView.completedOpen=active&&completed.length>0;
+    accountingView.openBatches=new Set(pending.length?[pending[0][0]]:(active&&completed.length===1?[completed[0][0]]:[]));
+  }
+  const years=[...new Set(allBatches.flatMap(([,orders])=>orders.map(o=>recordDateKey(o.billingDate).slice(0,4)).filter(Boolean)).concat(year?[year]:[]))].sort().reverse();
+  const months=Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0'));
+  const opts=(items,selected)=>items.map(([v,label])=>`<option value="${esc(v)}" ${v===selected?'selected':''}>${esc(label)}</option>`).join('');
+  const filters=[query?`搜尋：${query}`:'',year?`${year} 年`:'',month?`${Number(month)} 月`:''].filter(Boolean);
+  root.innerHTML=`<div class="accounting-page-overview"><h1 class="bedding-page-heading">會計對帳</h1><div class="accounting-overview accounting-compact-overview">
+    <div class="big-stat"><span>對帳批次</span><b>${totals.batches}</b></div><div class="big-stat"><span>對帳筆數</span><b>${totals.orders}</b></div><div class="big-stat"><span>對帳總金額</span><b>${money(totals.amount)}</b></div><div class="big-stat pending-stat"><span>尚未對帳</span><b>${pending.length} 批</b></div><div class="big-stat completed-stat"><span>已對帳</span><b>${completed.length} 批</b></div>
+    </div></div>
+    <div class="accounting-filter-bar">
+      <div class="accounting-filter-search"><input id="accountingSearch" type="search" autocomplete="off" spellcheck="false" aria-label="搜尋批次／訂單／雇主／工人" placeholder="搜尋批次／訂購單／雇主／工人／品項" value="${esc(f.accounting||'')}"><button id="clearAccountingSearch" ${f.accounting?'':'disabled'}>清除搜尋</button></div>
+      <div class="accounting-filter-dates"><label>請款年份<select id="accountingYear">${opts([['','全部年份'],...years.map(y=>[y,`${y} 年`])],year)}</select></label><label>請款月份<select id="accountingMonth">${opts([['','全部月份'],...months.map(m=>[m,`${Number(m)} 月`])],month)}</select></label></div>
+      <div class="accounting-compact-export">${exportDateFilterHTML()}<button id="exportAccountingBtn">匯出對帳 CSV</button></div>
+    </div>
+    <div class="accounting-result-line"><div>顯示 <b>${totals.batches}</b> 批／共 <b>${allTotals.batches}</b> 批${filters.length?`　<span class="accounting-active-filter">｜${esc(filters.join(' ／ '))}</span>`:''}</div><div class="mini-note">篩選以請款日及搜尋條件判斷，符合任一筆即顯示完整批次。匯出日期為獨立條件。 ${active?'<button class="small ghost" id="resetAccountingFilters">重設篩選</button>':''}</div></div>
+    ${accountingZoneHTML('pending','尚未對帳區',pending,accountingView)}${accountingZoneHTML('completed','已對帳區',completed,accountingView)}`;
+  bindStableSearchInput('accountingSearch','accounting',renderAccounting,root,saveRecordView);
+  const refresh=()=>{saveRecordView();renderAccounting(root);};
+  $('#clearAccountingSearch',root)?.addEventListener('click',()=>{f.accounting='';refresh();$('#accountingSearch',root)?.focus();});
+  $('#resetAccountingFilters',root)?.addEventListener('click',()=>{Object.assign(f,{accounting:'',accountingYear:'',accountingMonth:''});refresh();});
+  for(const [id,key] of [['accountingYear','accountingYear'],['accountingMonth','accountingMonth']]) $('#'+id,root)?.addEventListener('change',e=>{f[key]=e.target.value;refresh();});
+  $('#toggleCompletedBatches',root)?.addEventListener('click',e=>{
+    accountingView.completedOpen=!accountingView.completedOpen;
+    e.currentTarget.setAttribute('aria-expanded',String(accountingView.completedOpen));
+    e.currentTarget.textContent=accountingView.completedOpen?'收合已對帳批次':'展開已對帳批次';
+    const list=$('#completedBatchesList',root);if(list)list.hidden=!accountingView.completedOpen;
   });
-  const batches = Object.entries(grouped).sort((a,b)=>b[0].localeCompare(a[0]));
-  const allRows = batches.flatMap(([,orders])=>orders);
-  const overviewTotal = allRows.reduce((s,o)=>s+accountingAmount(o),0);
-  const completedBatches = batches.filter(([,orders])=>accountingBatchIsCompleted(orders));
-  const pendingBatches = batches.filter(([,orders])=>!accountingBatchIsCompleted(orders));
-  const zoneHTML=(kind,title,list)=>`<section class="accounting-zone ${kind}"><div class="accounting-zone-head"><h2>${title}</h2><span class="accounting-zone-count">${list.length} 批</span></div>${list.length?list.map(([batch,orders])=>accountingBatchHTML(batch,orders)).join(''):`<div class="accounting-zone-empty">目前沒有${title}資料</div>`}</section>`;
-  root.innerHTML = `
-    <div class="accounting-overview"><div class="big-stat"><span>對帳批次</span><b>${batches.length}</b></div><div class="big-stat"><span>對帳筆數</span><b>${allRows.length}</b></div><div class="big-stat"><span>對帳總金額</span><b>${money(overviewTotal)}</b></div></div>
-    <div class="toolbar"><div class="toolbar-left"><input id="accountingSearch" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋批次 / 訂購單 / 訂購日 / 雇主 / 工人 / 品項" value="${esc(state.filters.accounting||'')}"><span class="subtle">批次可展開 / 收起；明細顯示訂購日與請款日。</span></div><div class="toolbar-right">${exportDateFilterHTML()}<button id="exportAccountingBtn">匯出對帳 CSV</button></div></div>
-    ${batches.length ? `${zoneHTML('pending','尚未對帳區',pendingBatches)}${zoneHTML('completed','已對帳區',completedBatches)}` : `<div class="empty">尚未有符合條件的請款批次。請先在「寢具訂購」勾選資料後按「請款 / 轉會計對帳」。</div>`}`;
-  bindStableSearchInput('accountingSearch','accounting',renderAccounting,root);
-  $('#exportAccountingBtn')?.addEventListener('click', exportAccountingCSV);
-  $all('[data-download-batch-detail]').forEach(btn=>btn.addEventListener('click',()=>downloadAccountingBatchDetail(btn.dataset.downloadBatchDetail)));
-  $all('[data-print-batch-detail]').forEach(btn=>btn.addEventListener('click',()=>printAccountingBatchDetail(btn.dataset.printBatchDetail)));
-  bindExportDateFilter(renderAccounting, root);
-  $all('[data-confirm-batch]').forEach(btn=>btn.addEventListener('click',()=>confirmAccountingBatch(btn.dataset.confirmBatch)));
-  $all('[data-error-batch]').forEach(btn=>btn.addEventListener('click',()=>openAccountingErrorModal(btn.dataset.errorBatch)));
-  $all('[data-account-edit]').forEach(btn=>btn.addEventListener('click',()=>openAccountingEditModal(btn.dataset.accountEdit)));
-  $all('[data-account-adjust]').forEach(btn=>btn.addEventListener('click',()=>openAccountingEditModal(btn.dataset.accountAdjust, true)));
-  $all('[data-account-note]').forEach(btn=>btn.addEventListener('click',()=>openAccountingNoteModal(btn.dataset.accountNote)));
-  $all('[data-account-remove]').forEach(btn=>btn.addEventListener('click',()=>removeFromAccounting(btn.dataset.accountRemove)));
-  $all('[data-account-view]').forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.accountView)));
+  $all('[data-toggle-account-batch]',root).forEach(btn=>btn.addEventListener('click',()=>{
+    const batch=btn.dataset.toggleAccountBatch,open=!accountingView.openBatches.has(batch);
+    if(open)accountingView.openBatches.add(batch);else accountingView.openBatches.delete(batch);
+    const panel=btn.closest('.account-batch-panel');panel?.classList.toggle('is-expanded',open);
+    const body=panel?.querySelector('.batch-body');if(body)body.hidden=!open;
+    btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',`${open?'收合':'展開'}批次 ${batch}`);
+  }));
+  $('#exportAccountingBtn',root)?.addEventListener('click',exportAccountingCSV);
+  bindExportDateFilter(renderAccounting,root);
+  $all('[data-download-batch-detail]',root).forEach(btn=>btn.addEventListener('click',()=>downloadAccountingBatchDetail(btn.dataset.downloadBatchDetail)));
+  $all('[data-print-batch-detail]',root).forEach(btn=>btn.addEventListener('click',()=>printAccountingBatchDetail(btn.dataset.printBatchDetail)));
+  $all('[data-confirm-batch]',root).forEach(btn=>btn.addEventListener('click',()=>confirmAccountingBatch(btn.dataset.confirmBatch)));
+  $all('[data-error-batch]',root).forEach(btn=>btn.addEventListener('click',()=>openAccountingErrorModal(btn.dataset.errorBatch)));
+  $all('[data-account-edit]',root).forEach(btn=>btn.addEventListener('click',()=>openAccountingEditModal(btn.dataset.accountEdit)));
+  $all('[data-account-adjust]',root).forEach(btn=>btn.addEventListener('click',()=>openAccountingEditModal(btn.dataset.accountAdjust,true)));
+  $all('[data-account-note]',root).forEach(btn=>btn.addEventListener('click',()=>openAccountingNoteModal(btn.dataset.accountNote)));
+  $all('[data-account-remove]',root).forEach(btn=>btn.addEventListener('click',()=>removeFromAccounting(btn.dataset.accountRemove)));
+  $all('[data-account-view]',root).forEach(btn=>btn.addEventListener('click',()=>openRecordDetailModal(btn.dataset.accountView)));
 }
 function accountingAmount(o){ return orderAmount(o) + num(o.accountingAdjust || 0); }
 function accountingOrderIsCompleted(o){ return !!String(o?.accountingBy||'').trim() || ['對帳完成','已對帳'].includes(o?.accountingStatus); }
@@ -3414,44 +3543,54 @@ function lineSummaryByKey(o, key, cls=''){
   });
   return rows.length ? rows.join('') : '<span class="muted">-</span>';
 }
-function accountingBatchHTML(batch, orders){
-  const total = orders.reduce((s,o)=>s+accountingAmount(o),0);
-  const completed = accountingBatchIsCompleted(orders);
-  const status = completed ? '已對帳' : (orders.some(o=>o.accountingStatus==='帳務錯誤') ? '帳務錯誤' : '尚未對帳');
-  const accountBySummary = Array.from(new Set(orders.map(o=>o.accountingBy).filter(Boolean))).join('、') || '-';
-  const billingDateSummary = Array.from(new Set(orders.map(o=>dateSlash(o.billingDate)).filter(Boolean))).join('、') || '-';
-  return `<details class="card account-batch ${completed?'batch-completed':'batch-pending'}" ${completed?'':'open'}>
-    <summary>
-      <div class="card-title" style="margin:0">
-        <div><h2>${esc(batch)}<span class="accounting-status-badge ${completed?'completed':'pending'}">${esc(status)}</span></h2><div class="batch-hero">${orders.length} 筆｜對帳總金額 ${money(total)}</div><div class="batch-account-meta"><span>對帳狀況：<b>${esc(status)}</b></span><span>對帳人：<b>${esc(accountBySummary)}</b></span><span>請款日：<b>${esc(billingDateSummary)}</b></span></div><div class="batch-toggle">點此可展開 / 收起批次明細</div></div>
-        <div class="actions"><button onclick="event.stopPropagation()" class="accounting-action" data-download-batch-detail="${esc(batch)}">下載全部訂單明細</button><button onclick="event.stopPropagation()" data-print-batch-detail="${esc(batch)}">列印批次明細</button><button onclick="event.stopPropagation()" data-error-batch="${esc(batch)}" ${can('accounting')&&!completed?'':'disabled'}>帳務錯誤通知</button><button onclick="event.stopPropagation()" class="primary" data-confirm-batch="${esc(batch)}" ${can('accounting')&&!completed?'':'disabled'}>${completed?'已完成對帳':'整批確認帳款'}</button></div>
+function accountingBatchHTML(batch,orders,open=false){
+  const total=orders.reduce((s,o)=>s+accountingAmount(o),0);
+  const completed=accountingBatchIsCompleted(orders);
+  const status=completed?'已對帳':(orders.some(o=>o.accountingStatus==='帳務錯誤')?'帳務錯誤':'尚未對帳');
+  const names=[...new Set(orders.map(o=>String(o.accountingBy||'').trim()).filter(Boolean))];
+  const dates=[...new Set(orders.map(o=>dateSlash(o.billingDate)).filter(Boolean))];
+  const accountDates=[...new Set(orders.map(o=>dateSlash(o.accountingDate)).filter(Boolean))];
+  const id=esc(batch);
+  const multiDate=dates.length>1||orders.some(o=>!o.billingDate);
+  return `<article class="account-batch-panel ${open?'is-expanded':''}">
+    <div class="account-batch-compact-head">
+      <div class="account-batch-summary">
+        <button class="account-batch-toggle" data-toggle-account-batch="${id}" aria-label="${open?'收合':'展開'}批次 ${id}" aria-expanded="${open}">${id}</button>
+        <span class="accounting-status-badge ${completed?'completed':status==='帳務錯誤'?'error':'pending'}">${esc(status)}</span>
+        <span class="account-batch-fact">請款日：<b>${esc(dates.join('、')||'未填寫')}</b></span>
+        <span class="account-batch-fact">對帳人：<b>${esc(names.join('、')||'—')}</b></span>
+        ${completed&&accountDates.length?`<span class="account-batch-fact">對帳日：<b>${esc(accountDates.join('、'))}</b></span>`:''}
+        <span class="account-batch-fact">筆數：<b>${orders.length} 筆</b></span>
+        <span class="account-batch-fact amount">對帳總額：<b>${money(total)}</b></span>
       </div>
-    </summary>
-    <div class="batch-body">
-      <div class="scroll-x"><table class="accounting-detail-table adaptive-table"><thead><tr>
-        <th class="order-person-cell">訂購單 / 雇主 / 工人</th><th class="payment-target-col font-plus-two">支付對象</th><th class="order-date-col font-plus-two">訂購日</th><th class="money-col">對帳金額</th><th class="account-item-col font-plus-two">購買品項</th><th class="account-item-col font-plus-two">拿庫存</th><th class="account-item-col font-plus-two">退貨入庫</th><th class="account-item-col font-plus-two">加買</th><th class="original-col font-plus-two">原金額</th><th class="adjust-col font-plus-two">調整</th><th class="note-col font-plus-two">備註 / 錯誤</th><th class="dept-staff-col font-plus-two">部門 / 承辦</th><th class="action-col">操作</th>
-      </tr></thead><tbody>
-        ${orders.map(o=>accountingOrderRow(o)).join('')}
-      </tbody></table></div>
+      <div class="account-batch-compact-actions"><button class="accounting-action" data-download-batch-detail="${id}">下載全部訂單明細</button><button data-print-batch-detail="${id}">列印批次明細</button><button data-error-batch="${id}" ${can('accounting')&&!completed?'':'disabled'}>帳務錯誤通知</button><button class="primary" data-confirm-batch="${id}" ${can('accounting')&&!completed?'':'disabled'}>${completed?'已完成對帳':'整批確認帳款'}</button></div>
     </div>
-  </details>`;
+    <div class="batch-body" ${open?'':'hidden'}><div class="scroll-x"><table class="accounting-compact-table"><colgroup><col style="width:13%"><col style="width:7%"><col style="width:8%"><col style="width:15%"><col style="width:13%"><col style="width:11%"><col style="width:9%"><col style="width:9%"><col style="width:6%"><col style="width:9%"></colgroup><thead><tr>
+      <th>訂單／雇主／工人</th><th>支付對象</th><th>訂購日${multiDate?'／請款日':''}</th><th>購買品項</th><th>異動（庫存／退貨／加買）</th><th>原金額／調整</th><th>對帳金額</th><th>備註／錯誤</th><th>部門／承辦</th><th>操作</th>
+      </tr></thead><tbody>${orders.map(o=>accountingOrderRow(o,multiDate)).join('')}</tbody></table></div></div>
+  </article>`;
 }
-function accountingOrderRow(o){
+function accountingOrderChangeHTML(o){
+  const changes=[['useStockQty','拿庫存','stock'],['returnQty','退貨入庫','return'],['addQty','加買','add']];
+  const active=changes.filter(([key])=>orderedLines(o.items||[]).some(l=>isGeneralItem(l.code)&&num(l[key])>0));
+  return active.length?active.map(([key,label,cls])=>`<div class="account-change ${cls}"><span class="account-change-label">${esc(label)}</span>${lineSummaryByKey(o,key,cls)}</div>`).join(''):'<span class="muted">無異動</span>';
+}
+function accountingOrderRow(o,multiDate=false){
   const err=o.errorNotice?`<div><span class="summary-chip bad">${esc(o.errorNotice.type)}｜${esc(o.errorNotice.note||'')}</span></div>`:'';
+  const names=orderWorkers(o),special=isSpecialOnlyOrder(o);
+  const people=o.isStockOrder?'庫存訂購':special?'特殊訂購項目':names.length>1?`<details class="bedding-order-people"><summary>工人 ${names.length} 位</summary><div>${esc(names.join('、'))}</div></details>`:`工人：${esc(names[0]||'-')}`;
+  const adjust=num(o.accountingAdjust||0);
   return `<tr>
-    <td class="order-person-cell"><div class="order-no-line"><button class="link-btn" data-account-view="${esc(o.id)}">${esc(o.orderNo)}</button></div><div class="employer-line person-name">${esc(o.employer||'-')}</div><div class="worker-line person-name">${o.isStockOrder?'庫存訂購':(isSpecialOnlyOrder(o)?'特殊訂購項目':`工人：${esc(orderWorkers(o).join('、')||'-')}`)}</div></td>
-    <td class="fit-col payment-target-col font-plus-two">${esc(paymentTargetDisplay(o))}</td>
-    <td class="fit-col order-date-col font-plus-two">${esc(dateSlash(o.orderDate)||'-')}</td>
-    <td class="money-col"><span class="accounting-amount">${money(accountingAmount(o))}</span></td>
-    <td class="account-item-col font-plus-two">${lineSummaryByKey(o,'orderQty')}</td>
-    <td class="account-item-col font-plus-two">${lineSummaryByKey(o,'useStockQty','warn')}</td>
-    <td class="account-item-col font-plus-two">${lineSummaryByKey(o,'returnQty','bad')}</td>
-    <td class="account-item-col font-plus-two">${lineSummaryByKey(o,'addQty','ok')}</td>
-    <td class="fit-col original-col font-plus-two prominent-amount">${orderAmountBreakdownHTML(o)}</td>
-    <td class="fit-col adjust-col font-plus-two prominent-amount">${num(o.accountingAdjust||0) ? money(o.accountingAdjust) : '<span class="muted">-</span>'}</td>
-    <td class="note-col font-plus-two">${o.accountingNote?esc(o.accountingNote):'<span class="muted">無</span>'}${err}</td>
-    <td class="dept-staff-col font-plus-two">${esc(o.dept||'-')}<br><span class="muted">${esc(o.overseasStaff || o.staff || '-')}</span></td>
-    <td class="fit-col action-col"><div class="actions">
+    <td class="account-person"><div class="order-no-line"><button class="link-btn" data-account-view="${esc(o.id)}">${esc(o.orderNo)}</button></div><div class="employer-line">${esc(o.employer||'-')}</div><div class="worker-line">${people}</div></td>
+    <td>${esc(paymentTargetDisplay(o))}</td>
+    <td>${esc(dateSlash(o.orderDate)||'-')}${multiDate?`<span class="accounting-order-billing">請款：${esc(dateSlash(o.billingDate)||'未填寫')}</span>`:''}</td>
+    <td>${lineSummaryByKey(o,'orderQty')}</td>
+    <td>${accountingOrderChangeHTML(o)}</td>
+    <td class="account-original"><div><span class="mini-note">原金額</span>${orderAmountBreakdownHTML(o)}</div><div><span class="mini-note">調整</span>${adjust?`<b>${esc(adjust>0?'+':'')}${money(adjust)}</b>`:'<span class="muted">—</span>'}</div></td>
+    <td><span class="accounting-amount">${money(accountingAmount(o))}</span></td>
+    <td>${o.accountingNote?esc(o.accountingNote):'<span class="muted">無</span>'}${err}</td>
+    <td>${esc(o.dept||'-')}<br><span class="muted">${esc(o.overseasStaff||o.staff||'-')}</span></td>
+    <td><div class="account-row-actions">
       <button class="small" data-account-edit="${esc(o.id)}" ${can('accounting')?'':'disabled'}>修改</button>
       <button class="small" data-account-adjust="${esc(o.id)}" ${can('accounting')?'':'disabled'}>調整</button>
       <button class="small" data-account-note="${esc(o.id)}" ${can('accounting')?'':'disabled'}>備註</button>
@@ -3659,9 +3798,9 @@ function itemStatsHTML(orders=state.orders){
 function renderVersionInfo(root){
   root.innerHTML = `
     <div class="card plain">
-      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.23｜統一淺色與訂購管理改版</span></div>
+      <div class="card-title"><h2>版本更新資訊</h2><span class="subtle">目前版本 V4.18.24｜會計對帳批次改版</span></div>
       <div class="split">
-        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.23 統一全站暖白奶茶色、緊湊訂購管理、國籍與日期分開、品牌載入畫面。</p></div>
+        <div class="card" style="margin:0"><h3>目前版本重點</h3><p class="mini-note">V4.18.24 會計對帳緊湊總覽、請款年月篩選及可展開的完整批次明細。</p></div>
         <div class="card" style="margin:0"><h3>資料提醒</h3><p class="mini-note">正式資料儲存在 Supabase，並會同步給其他開啟系統的人員。重大調整前仍建議下載備份 JSON。</p></div>
       </div>
     </div>
@@ -4586,7 +4725,7 @@ downloadOrderImage=async function(orderId){
 function renderConfigError(message=''){
   $('#app').innerHTML = `<div class="auth-shell"><div class="auth-card">
     <img src="/brand-logo-v41820.png" alt="FOR-e 寢具訂購 LOGO" width="64" height="64" style="object-fit:contain;border-radius:12px;margin-bottom:10px"><h1>FOR-e 寢具訂購</h1>
-    <div class="auth-subtitle">V4.18.23 Supabase 公開共用正式版</div>
+    <div class="auth-subtitle">V4.18.24 Supabase 公開共用正式版</div>
     <div class="auth-error">${esc(message || '尚未設定 VITE_SUPABASE_URL 與 VITE_SUPABASE_ANON_KEY，請先完成 .env.local 或 Vercel 環境變數。')}</div>
   </div></div>`;
 }
